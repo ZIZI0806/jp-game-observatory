@@ -24,7 +24,7 @@
 
 window.OBSERVATORY_MAP = {
   meta: {
-    asOf: "2026-11-28",
+    asOf: "2026-11-29",
     count: 100,
     onMap: 90,
     outsideTokyo: 10,
