@@ -24,11 +24,11 @@
 
 window.OBSERVATORY_MAP = {
   meta: {
-    asOf: "2026-11-29",
-    count: 100,
-    onMap: 90,
+    asOf: "2026-11-30",
+    count: 101,
+    onMap: 91,
     outsideTokyo: 10,
-    hqPlotted: 100,   // 全国地図（本社位置）に打点できる社数
+    hqPlotted: 101,   // 全国地図（本社位置）に打点できる社数
     tileCredit: "地図タイル：国土地理院（淡色地図）",
     geoCredit: "住所検索：国土地理院 住所検索API",
     note: "ピンの位置は本社ビルの所在地（街区レベル）。【首都圏】表示は本社が道府県外の社を東京拠点の位置に打点し、その旨をカード内に表示する。【全国】表示は全社を本社位置（hqLat/hqLng）に打点する。破線リングは所在地が都道府県・市区町村レベルまでの確認にとどまる社。"
@@ -1366,6 +1366,19 @@ window.OBSERVATORY_MAP = {
       match: ["BEEWORKS", "ビーワークス"],
       top: {"t":"なめこ栽培キット","b":"シリーズ累計 3,800 万 DL 超の看板作"},
       eq: [],
+    },
+    {
+      id: "walker", name: "株式会社ウォーカー（MukashiGames）", short: "MukashiGames",
+      tier: "small", color: "#b8a06a",
+      addr: "東京都文京区湯島3-14-8 加田湯島ビル5F", pref: "東京都",
+      lat: 35.705132, lng: 139.76973, hqLat: 35.705132, hqLng: 139.76973, precision: "block",
+      officeKind: "hq", officeLabel: "本社",
+      logo: null, games: 4,
+      match: ["ウォーカー", "MukashiGames", "昔ゲームス"],
+      top: {"t":"まるまれ！ダンゴロ","b":"ゲームブランド MukashiGames の最新第 4 作（2026-11-19 配信）"},
+      eq: [
+        {"rel":"note","name":"非上場（システム開発会社の自社ゲームブランド）"},
+      ],
     },
   ],
   edges: [
