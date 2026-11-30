@@ -16,7 +16,7 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-11-30T09:20:00+08:00",
+    updatedAt: "2026-11-30T19:05:00+08:00",
     edition: "2026-11-30",
     window: "2026-09-30 ~ 2026-11-30（滚动最近 2 个月）",
     sources: [
@@ -1308,16 +1308,16 @@ window.OBSERVATORY = {
       companyJp: "株式会社HONEY∞PARADE GAMES（マーベラスグループ）",
       bucket: "new",
       platformClass: "multi",
-      announceDate: "2026-11-21（公式番組でサービス開始日 11-29・11-28 事前ダウンロード開始を発表）",
+      announceDate: "2026-11-29（ストア審査未完でサービス開始を延期すると公式告知）",
       capturedAt: "2026-11-30",
       title: { jp: "シノビNEXUS –閃乱カグラ–", cn: "忍者NEXUS -闪乱神乐-", en: "Shinobi NEXUS -Senran Kagura-" },
       genre: "コマンド RPG（ハイパーシノビバトル）",
       platforms: ["iOS", "Android", "Windows 11（DMM GAMES）"],
-      release: "2026-11-29（配信予定日／11-30 朝時点でもサービス開始の一次告知なし）",
+      release: "2026-11-29（予定日だったが同日に配信延期を公式告知／新たな開始日時は未発表）",
       releasePrecision: "日",
-      caution: "11-30 09:20 時点で公式サイト（hpgames.jp/shinovi-nexus）はトップの表記が「事前登録受付中」のままで、サービス開始を伝える告知は確認できていない。11-29 の予定日を過ぎても開始の一次告知が出ていない状態が継続している。Google Play の更新情報には「正式サービス開始」の記載があるとされ、情報が割れているため、本場でも配信開始を断定しない。次場で公式の告知を再確認する。",
+      caution: "11-29 に運営チームが公式 X で、ストア審査が完了していないためサービス開始を延期すると告知した（4Gamer 報道）。新たな開始日時は審査通過後に発表し、延期に伴うお詫び配布の内容も検討中としている。11-30 の進捗報告でも審査待ちが続いている旨のみで、次回報告は 12-01 11:00 頃の予定。開始日の見通しは立っておらず、本場でも配信開始は断定しない。",
       summary: "HONEY∞PARADE GAMES 的《闪乱神乐》系列新作手游，2026 年 8 月 14 日在 Google Play 开启事前登录，iOS 与 DMM GAMES（Windows 11 64bit）版同步受理。2026-11-21 的官方节目「シノビNEXUS スペシャル 2026」上公布服务开始日为 11 月 29 日（周日），11-28 起开放事前下载，具体开服时刻将在官方 X 另行告知。开服纪念向全体玩家发放 1,500 忍魂（相当于 10 连）与 SR 卡「紅姫（忍転身）」，教程后还有可重抽的 10 连扭蛋。故事舞台设定在前作《忍者大师 闪乱神乐 NEW LINK》三年后，描写忍者学生们在善与恶交错之中各自背负信念、直面残酷命运的成长过程。战斗是洗练的指令式 RPG 与忍法结合的「超忍战斗」，角色表现采用卡通渲染 3D，并延续该工作室惯有的「换装、交流、立体场景」功能。角色设计仍由系列元老八重樫南担任。",
-      highlight: "【開始告知なしが継続】11-29 の予定日を過ぎた 11-30 朝の時点でも、公式サイトは「事前登録受付中」の表記のままでサービス開始の一次告知は確認できていない。　系列新作回归手机端，前作三年后的全新忍者少女阵容，指令制 RPG＋忍法战斗。",
+      highlight: "【11-29 配信延期を公式告知】ストア審査が完了せず、サービス開始を延期。新たな開始日時は審査通過後に発表し、お詫び配布を検討中。　系列新作回归手机端，前作三年后的全新忍者少女阵容，指令制 RPG＋忍法战斗。",
       mobile: {
         status: "事前登録受付中",
         os: ["iOS", "Android"],
@@ -1341,6 +1341,7 @@ window.OBSERVATORY = {
         { source: "Yomimono（電ファミニコゲーマー発の報道：10-07 の新情報映像と 11 月の情報番組）", url: "https://www.yomimono.id/honey-parade-games-details-shinobi-nexus-senran-kagura" },
         { source: "ファミ通（11-21 サービス開始日が 11-29 に決定・11-28 事前ダウンロード開始）", url: "https://www.famitsu.com/article/202611/94710" },
         { source: "AppBank（11-21 HONEY∞PARADE GAMES 発表・開始記念で忍魂 1,500 と SR「紅姫」配布）", url: "https://www.appbank.net/2026/11/21/game/3174111.php" },
+        { source: "Yomimono（4Gamer 報道の要約：11-29 ストア審査未完でサービス開始を延期すると公式告知）", url: "http://yomimono.id/shinobi-nexus-senran-kagura-postpones-launch-as-store-review-stalls" },
       ],
       videos: [
         { label: "タイトル発表PV", platform: "YouTube", url: "https://youtu.be/_avt71u1eZc" },
@@ -13679,17 +13680,18 @@ window.OBSERVATORY = {
       companyJp: "株式会社バンダイナムコエンターテインメント",
       bucket: "new",
       platformClass: "mobile",
-      announceDate: "2026-11-09（正式発表・事前登録開始）",
-      capturedAt: "2026-11-09",
+      announceDate: "2026-11（タイ・米国・カナダなど一部地域でソフトローンチ開始）",
+      capturedAt: "2026-11-30",
       title: { jp: "僕のヒーローアカデミア ULTRA RUMBLE モバイル（ウルモバ）", cn: "我的英雄学院 ULTRA RUMBLE 手游版（官方未公布简中译名）", en: "My Hero Ultra Rumble Mobile" },
       genre: "バトルロイヤル（オンラインマルチ対戦アクション）",
       platforms: ["iOS", "Android"],
-      release: "配信日未定",
+      release: "配信日未定（2026-11 下旬よりタイ・米国・カナダなど一部地域でソフトローンチ／日本は事前登録受付中）",
       releasePrecision: "未定",
-      summary: "万代南梦宫娱乐把 2023 年 9 月开服的免费对战游戏《我的英雄学院 ULTRA RUMBLE》搬到手机端，作为独立运营的手游版重新设计。玩法仍是 8 队 × 3 人＝24 人的大逃杀，但单局时间比主机版更短、操作针对触屏重做：个性技能一键发动，场上散落的「个性技卡牌」能进一步强化角色能力，救助被困市民的方式按职责区分并直接影响胜负。首发即收录主机版全部角色，主机版后续追加的新角色也会同步上线。iOS 与 Android 之间可以互联对战，但与主机、PC 版不支持跨平台对战与跨存档。2026-11-09 正式发表并开启事前登录，配信日期与价格未定，基本免费＋道具课金。",
-      highlight: "【11-09 正式発表・事前登録開始】バンダイナムコエンターテインメントが『僕のヒーローアカデミア ULTRA RUMBLE モバイル』を発表し、App Store／Google Play で事前登録を開始した。　8チーム×3人＝24人のバトルロイヤルをスマホ向けに再設計して試合時間を短縮し、30万人達成で緑谷出久・爆豪勝己・轟焦凍・オールマイトの「1億部記念コスチューム」とガシャチケット最大200枚を配布する（モバイル版限定）。配信日は未定。",
+      caution: "ソフトローンチの開始日は運営の一次告知で特定できておらず、11 月下旬の海外メディア報道で確認した範囲。日本国内は未配信で、App Store の日本ページに「2027-02-06」の予定日が表示されているとの報道があるが、バンダイナムコからの公式発表ではない。ソフトローンチ中の対応言語は地域ごとに限定されている。",
+      summary: "万代南梦宫娱乐把 2023 年 9 月开服的免费对战游戏《我的英雄学院 ULTRA RUMBLE》搬到手机端，作为独立运营的手游版重新设计。玩法仍是 8 队 × 3 人＝24 人的大逃杀，但单局时间比主机版更短、操作针对触屏重做：个性技能一键发动，场上散落的「个性技卡牌」能进一步强化角色能力，救助被困市民的方式按职责区分并直接影响胜负。首发即收录主机版全部角色，主机版后续追加的新角色也会同步上线。iOS 与 Android 之间可以互联对战，但与主机、PC 版不支持跨平台对战与跨存档。2026-11-09 正式发表并开启事前登录，2026-11 下旬起在泰国、美国、加拿大等部分地区的 App Store／Google Play 开启软启动（先行配信），对象地区已可事前下载；日本国内仍未配信、仅受理事前登录，配信日期与价格未定，基本免费＋道具课金。",
+      highlight: "【11 月下旬 ソフトローンチ開始】タイ・米国・カナダなど一部地域で先行配信が始まり、対象地域では事前ダウンロードが可能になった。日本は未配信で、事前登録は引き続き受付中。　8チーム×3人＝24人のバトルロイヤルをスマホ向けに再設計して試合時間を短縮し、30万人達成で緑谷出久・爆豪勝己・轟焦凍・オールマイトの「1億部記念コスチューム」とガシャチケット最大200枚を配布する（モバイル版限定）。",
       mobile: {
-        status: "事前登録受付中（配信日未定）",
+        status: "事前登録受付中（日本）／一部地域でソフトローンチ中",
         os: ["iOS", "Android"],
         monetization: "基本無料（アイテム課金制）",
         preReg: {
@@ -13699,7 +13701,7 @@ window.OBSERVATORY = {
         },
         developer: "株式会社バンダイナムコエンターテインメント",
         publisher: "株式会社バンダイナムコエンターテインメント",
-        region: "日本（App Store／Google Play は日本ストアで受付中）",
+        region: "日本（未配信・App Store／Google Play の日本ストアで事前登録受付中）／タイ・米国・カナダなど一部地域でソフトローンチ中",
         distribution: "App Store／Google Play（ダウンロード無料＋アプリ内課金）",
         payment: [],
         ipSource: "漫画『僕のヒーローアカデミア』（堀越耕平／集英社・僕のヒーローアカデミア製作委員会）。家庭用・PC版『僕のヒーローアカデミア ULTRA RUMBLE』のモバイル版",
@@ -13719,7 +13721,9 @@ window.OBSERVATORY = {
         { source: "Gematsu（ティザー映像公開・事前登録開始・ストア説明文）", url: "https://www.gematsu.com/2026/11/my-hero-ultra-rumble-mobile-teaser-trailer" },
         { source: "公式サイト（SPEC：配信日未定・基本プレイ無料・クロスプレイ非対応）", url: "https://mhaur.bn-ent.net/mobile/" },
         { source: "App Store（日本ストア・事前予約ページ）", url: "https://apps.apple.com/jp/app/id6761741781" },
-        { source: "Google Play（日本ストア・事前登録ページ）", url: "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_jp" }
+        { source: "Google Play（日本ストア・事前登録ページ）", url: "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_jp" },
+        { source: "Enduins（ソフトローンチ開始・事前ダウンロード・ストア URL 付き）", url: "https://www.enduins.com/news/my-hero-ultra-rumble-mobile-pre-download-opens-in-selected-regions" },
+        { source: "GamingOnPhone（タイ・米国でソフトローンチ開始）", url: "https://gamingonphone.com/news/my-hero-ultra-rumble-makes-its-way-to-mobile-with-quirk-powered-battle-royale-action-now-in-soft-launch-for-select-regions" }
       ],
       videos: [
         { label: "ティザーPV（公式サイト MOVIE）", platform: "公式サイト", url: "https://mhaur.bn-ent.net/mobile/" },
@@ -16170,20 +16174,20 @@ window.OBSERVATORY = {
    * D. 期待榜 — Famitsu 读者期待榜（2026-09-13 发表）
    * ------------------------------------------------------- */
   mostWanted: {
-    asOf: "2026-11-22",
-    source: "Famitsu 週刊ファミ通 読者期待榜",
-    url: "https://nintendoeverything.com/famitsus-most-wanted-games-november-22-2026/",
+    asOf: "2026-11-29",
+    source: "Famitsu 週刊ファミ通 読者期待榜（11-29 号・投票期間 2026-11-11〜11-17）",
+    url: "https://inkfallgame.com/famitsu-mostwanted-chart-nov-29-2026-metroid-ravenous-cracks-top-ten",
     list: [
-      { rank: 1, title: "Pokemon Winds / Waves", platform: "NS2", votes: 594 },
-      { rank: 2, title: "Dragon Quest Monsters: The Withered World", platform: "NS2", votes: 466 },
-      { rank: 3, title: "Persona 6", platform: "PS5", votes: 413 },
-      { rank: 4, title: "Final Fantasy 7 Revelation", platform: "PS5", votes: 368 },
-      { rank: 5, title: "Persona 4 Revival", platform: "PS5", votes: 366 },
-      { rank: 6, title: "Xenoblade Genesis", platform: "NS2", votes: 212 },
-      { rank: 7, title: "Professor Layton and the New World of Steam", platform: "NS2", votes: 198 },
-      { rank: 8, title: "Dragon Quest Monsters: The Withered World", platform: "NSW", votes: 198 },
-      { rank: 9, title: "Persona 6", platform: "NS2", votes: 157 },
-      { rank: 10, title: "Monster Hunter Wilds", platform: "NS2", votes: 154 },
+      { rank: 1, title: "Pokemon Winds / Waves", platform: "NS2", votes: 684 },
+      { rank: 2, title: "Persona 6", platform: "PS5", votes: 488 },
+      { rank: 3, title: "Dragon Quest Monsters: The Withered World", platform: "NS2", votes: 482 },
+      { rank: 4, title: "Final Fantasy 7 Revelation", platform: "PS5", votes: 445 },
+      { rank: 5, title: "Persona 4 Revival", platform: "PS5", votes: 429 },
+      { rank: 6, title: "Resident Evil Veronica", platform: "PS5", votes: 217 },
+      { rank: 7, title: "Xenoblade Genesis", platform: "NS2", votes: 209 },
+      { rank: 8, title: "Metroid Ravenous", platform: "NS2", votes: 201 },
+      { rank: 9, title: "Professor Layton and the New World of Steam", platform: "NS2", votes: 198 },
+      { rank: 10, title: "Dragon Quest Monsters: The Withered World", platform: "NSW", votes: 186 },
     ]
   },
 
@@ -16228,8 +16232,24 @@ window.OBSERVATORY = {
   /* ---------------------------------------------------------
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */  digest: {
-    headline: "11-30 朝の部：増分区間（11-29 19:00〜11-30 09:20）に新作発表・配信開始はゼロ。漏収補完で MukashiGames（株式会社ウォーカー）の 4 本を新規収録し 269 → 273。『シノビNEXUS』は開始告知がなく据え置き。",
+    headline: "11-30 夜の部：増分区間（11-30 09:20〜19:00）に国内スマホの新作発表・配信開始はゼロ。『シノビNEXUS』がストア審査未完で配信延期を公式告知、バンダイナムコ『ウルモバ』は一部地域でソフトローンチ開始。期待榜は 11-29 号に更新。",
     history: [
+      {
+        at: "2026-11-30 19:00",
+        scene: "定時巡検（11-30 夜の部・実実行 19:00）",
+        items: [
+          "【結論】増分区間＝11-30 09:20（前回コミット 890125b の実実行時刻）〜19:00。この区間に国内スマホの新作タイトル発表・事前登録開始・配信開始はゼロ。条目は 273 のまま（新規 0／更新 2）。",
+          "【更新・スマホ】『シノビNEXUS –閃乱カグラ–』＝11-29 に運営チームが公式 X で、ストア審査が完了していないためサービス開始を延期すると告知したと 4Gamer が報道。新たな開始日時は審査通過後に発表、延期に伴うお詫び配布も検討中。11-30 の進捗報告も審査待ちのままで、次回報告は 12-01 11:00 頃。前場まで「情報が割れている」としていた状態は公式の延期告知で解消したため、release と caution を差し替えた。",
+          "【更新・スマホ】バンダイナムコ『僕のヒーローアカデミア ULTRA RUMBLE モバイル』＝11 月下旬からタイ・米国・カナダなど一部地域でソフトローンチ（先行配信）を開始し、対象地域では事前ダウンロードが可能になった。日本は未配信で事前登録は継続中。ソフトローンチの開始日は運営の一次告知で特定できず、日付を断定せず「11 月下旬」と記載した。11-09 の発表以降この動きがどの場次でも拾われていなかったため、本場で補完した。",
+          "【見送り・紅線／資本境界】中国資本の新作スマホ、中国系パブリッシャーが関与する移植作、台湾・香港法人発行の案件、韓国資本の新作はいずれも対象外（社名・作品名とも不記載）。",
+          "【見送り・稼働中／他機種】稼働中タイトルのイベント・ガチャ・シーズン更新、および家庭用・PC タイトルの更新情報は、いずれも条目を動かさない。",
+          "【漏収核查】呪術廻戦・ブルーロック・僕のヒーローアカデミア・鬼滅の刃・ポケモンの 5 IP を日英中で照合 → 日方主導の未収録スマホ新作はゼロ。ただし『ウルモバ』のソフトローンチは上記のとおり補完した。",
+          "【期待榜】ファミ通 11-29 号（投票期間 11-11〜11-17）を反映。1 位 Pokemon Winds / Waves 684 票、2 位 Persona 6（PS5）488 票、3 位 Dragon Quest Monsters: The Withered World（NS2）482 票。Metroid Ravenous が 8 位に初登場し、先週 9 位だった Monster Hunter Wilds は圏外へ。",
+          "【会社地図】新規条目不成立で games の増減ゼロ。101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）の住所・座標・officeKind・hqLat/hqLng に変更なし。meta.asOf は既に 2026-11-30 のため map.js は無変更。geo-check は 111 件で要確認 0 件（exit 0）。",
+          "【次場】12-01 コロプラ『ウィズジェネレーション』開服（予定）、『シノビNEXUS』の新開始日時発表、『ウルモバ』日本配信日の公式発表。"
+        ]
+      },
+
       {
         at: "2026-11-30 09:20",
         scene: "定時巡検（11-30 朝の部・実実行 09:20）",
@@ -16243,21 +16263,6 @@ window.OBSERVATORY = {
           "【期待榜】ファミ通期待榜は Nintendo Everything の最新記事が 11-22 号（投票期間 11-05〜11-10）のままで、11-29 号のプラットフォーム別内訳が未掲載。mostWanted は asOf 2026-11-22 を据え置き、次場で 11-29 号の一次確認を行う。",
           "【会社地図】新規に株式会社ウォーカー（東京都文京区湯島3-14-8 加田湯島ビル 5F）を extra へ追加したことに伴い、地図も 100 → 101 社に更新（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）。座標は国土地理院 住所検索 API で取得（35.705132／139.76973、「東京都文京区湯島三丁目１４番８号」を目視確認）。既存 100 社の住所・座標・officeKind・hqLat/hqLng に変更なし。",
           "【次場】12-01 コロプラ『ウィズジェネレーション』開服、『シノビNEXUS』開服の一次告知、ファミ通 11-29 号のプラットフォーム別内訳。"
-        ]
-      },
-
-      {
-        at: "2026-11-29 19:00",
-        scene: "定時巡検（11-29 夜の部・実実行 19:00）",
-        items: [
-          "【結論】増分区間＝11-29 09:40（前回コミット a9ce15a・朝の部の実実行時刻）〜19:00。この区間に国内スマホの新作タイトル発表・事前登録開始・配信開始はゼロ。条目は 269 のまま（新規 0／更新 1）。",
-          "【更新・スマホ】『シノビNEXUS –閃乱カグラ–』＝本日が予定配信日だが、19:00 時点で公式サイトは「事前登録受付中」表記のままで、サービス開始を伝える一次告知を確認できていない。Google Play の更新情報には「正式サービス開始」の記載がある一方、海外の集約メディアはストア審査未完による当日見送りと報じており情報が割れている。断定を避け、release を「配信予定日・開始の一次告知は本場時点で未確認」に改め、caution 付きで記録した。開始時刻は公式 X で告知される予定。",
-          "【見送り・紅線】香港法人が発行する SNK ライセンスの新作スマホ RPG は、原作が中国資本の既存作の日本語版であるため引き続き対象外（社名・作品名とも不記載）。",
-          "【見送り・海外版／稼働中】『陰の実力者になりたくて！ Master of Garden』の Crunchyroll Games による英語版配信開始（国内版は 2022 年から稼働中）、『DIGIMON ALYSION』の配信継続、稼働中タイトルのイベント・ガチャは、いずれも条目を動かさない。",
-          "【漏収核查】呪術廻戦・ブルーロック・東京リベンジャーズ・鬼滅の刃・ポケモンの 5 IP を日英両表記で照合 → 日方主導の未収録スマホ新作はゼロ（稼働中タイトルのイベント、または資本境界の案件のみ）。ブルーロック・東京リベンジャーズ・鬼滅の刃は観測窓内に日方主導の新作スマホがなく、条目なしのまま据え置く。",
-          "【期待榜】ファミ通 11-28 号の数値（Pokemon Winds / Waves 684 票など）は朝の部で記録済み。プラットフォーム別内訳の一次確認が取れていないため mostWanted 表は引き続き据え置き、次場で照合する。",
-          "【会社地図】本場に新規条目不成立、games の増減ゼロ。100 社（hq 79／branch 11／out 10）の住所・座標・officeKind・hqLat/hqLng に変更なし、geo-check は 110 件で要確認 0 件（exit 0）。",
-          "【次場】11-30 朝の部で『シノビNEXUS』の開服確定、12-01 コロプラ『ウィズジェネレーション』開服、ファミ通期待榜のプラットフォーム別一次照合。"
         ]
       }
     ]
