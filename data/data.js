@@ -16,9 +16,9 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-01T19:06:00+08:00",
-    edition: "2026-12-01",
-    window: "2026-10-01 ~ 2026-12-01（滚动最近 2 个月）",
+    updatedAt: "2026-12-02T09:16:00+08:00",
+    edition: "2026-12-02",
+    window: "2026-10-02 ~ 2026-12-02（滚动最近 2 个月）",
     sources: [
       { name: "Famitsu (週刊ファミ通)", url: "https://www.famitsu.com/" },
       { name: "AppBank ゲーム", url: "https://www.appbank.net/category/game" },
@@ -2970,39 +2970,45 @@ window.OBSERVATORY = {
       companyJp: "任天堂株式会社 / 株式会社ハル研究所",
       bucket: "update",
       platformClass: "console",
-      announceDate: "2026-09-09",
-      capturedAt: "2026-09-15",
+      announceDate: "2026-12-01（発売日 2027-03-04 決定）",
+      capturedAt: "2026-12-02",
       title: { jp: "カービィ ワールドビヨンド", cn: "星之卡比 World Beyond", en: "Kirby and the World Beyond" },
       genre: "3D 开放区域平台动作",
       platforms: ["Nintendo Switch 2"],
-      release: "2027年春",
-      releasePrecision: "季",
-      summary: "Nintendo Direct 9/9 压轴公布，为系列 35 周年作品。天空出现裂痕，卡比在帝帝帝大王的帮助下击穿天幕，坠入「World Beyond」。相较《探索发现》(2022) 的关卡制，本作相机可自由旋转、场景互联，呈开放区域结构；追加新伙伴角色，复制能力与 Super Ability 回归，并可与场景互动破坏（预告中出现大师之剑）。",
-      highlight: "卡比系列首次真正意义上的开放区域探索，被安排在 Direct 压轴位。",
+      release: "2027-03-04（パッケージ 9,980 円／ダウンロード 8,980 円・税込）",
+      releasePrecision: "日",
+      summary: "Nintendo Direct 9/9 压轴公布的系列 35 周年作品，12-01 正式定档 2027-03-04：Switch 2 单平台，实体（钥匙卡）9,980 日元、下载版 8,980 日元（均含税），同日还推出 Joy-Con 2「星之卡比」配色版（10,980 日元）。故事从天空出现裂痕开始，卡比在帝帝帝大王帮助下击穿天幕坠入「World Beyond」；相较《探索发现》(2022) 的关卡制，本作相机可自由旋转、场景互联，呈开放区域结构，复制能力与 Super Ability 回归。12-01 公开的第二支预告里，神秘少女セレシア说出「卡比一直被骗着」的台词，把叙事重心推向系列此前少见的悬疑方向。",
+      highlight: "【2026-12-01 発売日決定】任天堂が『星のカービィ ワールドビヨンド』を 2027-03-04 に発売すると発表した。　Nintendo Switch 2 単独で、パッケージ版（キーカード）9,980 円、ダウンロード版 8,980 円（いずれも税込）。同日に Joy-Con 2（L）（R）の『星のカービィ』エディション（10,980 円）も発売される。12-01 公開の 2nd トレーラーではコピー能力で冒険する姿に加え、少女セレシアの「カービィは だまされていたのよ。」という台詞が示され、物語の核心に踏み込む展開がうかがえる。",
       console: {
-        status: "2027年春 発売予定（価格・詳細は未発表／2026-09-09 の発表で告知）",
+        status: "2027-03-04 発売決定（Nintendo Switch 2 単独。パッケージ版 9,980 円／ダウンロード版 8,980 円、いずれも税込）",
         os: ["Nintendo Switch 2"],
-        monetization: "未発表（小売リストでは Price TBA と表記・小売リスト集計値）",
+        monetization: "買い切り。パッケージ版（キーカード）9,980 円、ダウンロード版 8,980 円（いずれも税込）",
         developer: "ハル研究所",
         publisher: "任天堂",
         region: "日本／北米／欧州",
-        distribution: "未発表",
-        stores: ["Nintendo eShop（予定）"],
+        distribution: "パッケージ版（キーカード）／ダウンロード版（Nintendo eShop）",
+        stores: ["Nintendo eShop"],
         features: [
-          "2026-09-09 の発表で、2027 年春の発売が告知された『カービィ』シリーズ新作",
-          "多言語対応が予定されている（EN / FR / IT / DE / ES / NL / PT / KO / ZH）",
-          "価格・ダウンロード容量・パッケージ仕様などの詳細は公式に未発表"
+          "2026-12-01 に発売日が 2027-03-04 に決定し、価格と店頭形態も公表された",
+          "Nintendo Switch 2 単独展開で、パッケージ版はキーカード、ダウンロード版は 8,980 円（税込）",
+          "同日に Joy-Con 2（L）（R）『星のカービィ』エディション（10,980 円・税込）も発売される",
+          "12-01 公開の 2nd トレーラーで、コピー能力を使った探索とセレシアの台詞が示された",
+          "多言語対応が予定されている（EN / FR / IT / DE / ES / NL / PT / KO / ZH）"
         ],
-        synopsis: "2027 年春に発売予定の『カービィ』シリーズ新作。2026-09-09 の発表ではタイトルと発売時期のみが公開され、ゲーム内容の詳細はまだ明らかにされていない。",
+        synopsis: "天空に亀裂が走り、カービィがデデデ大王の助けを得て天蓋を突き破り「ワールドビヨンド」へ落下する。2026-09-09 の発表ではタイトルと発売時期のみが示され、2026-12-01 に 2027-03-04 の発売と価格、Joy-Con 2 の限定カラーが公表された。",
         ipSource: "『星のカービィ』シリーズ（任天堂／ハル研究所）",
-        series: "開発はハル研究所。2027 年春の Nintendo Switch 2 向けラインナップとして告知された段階で、価格は未公表",
+        series: "開発はハル研究所。2027-03-04 の Nintendo Switch 2 向けラインナップとして発売が決定し、同日に Joy-Con 2 の『星のカービィ』エディションも用意される",
         cast: "未発表"
       },
       news: [
+        { source: "ファミ通.com（2026-12-01 発売日 2027-03-04・価格・Joy-Con 2 限定カラー・2nd トレーラー）", url: "https://www.famitsu.com/article/202612/95777" },
+        { source: "4Gamer.net（2026-12-01 発売日決定と最新トレーラー公開）", url: "https://www.4gamer.net/games/041/G104104/20261201067/" },
         { source: "Radio Times（公布细节）", url: "https://www.radiotimes.com/technology/gaming/kirby-a-world-beyond-revealed-nintendo-3d-platformer-release-window-confirmed-newsupdate" },
         { source: "GameTrader.SG（结构解析）", url: "https://www.gametrader.sg/blog/kirby-and-the-world-beyond-switch-2-spring-2027" }
       ],
       videos: [
+        { label: "2nd トレーラー（2026-12-01 公開／ファミ通記事内に映像・画面写真）", platform: "媒体", url: "https://www.famitsu.com/article/202612/95777" },
+        { label: "発売日決定の報道（4Gamer.net・最新トレーラー埋め込み）", platform: "媒体", url: "https://www.4gamer.net/games/041/G104104/20261201067/" },
         { label: "公布细节报道（含官方预告影像）", platform: "媒体", url: "https://www.radiotimes.com/technology/gaming/kirby-a-world-beyond-revealed-nintendo-3d-platformer-release-window-confirmed-newsupdate" },
         { label: "开放区域结构解析", platform: "媒体", url: "https://www.gametrader.sg/blog/kirby-and-the-world-beyond-switch-2-spring-2027" }
       ],
@@ -16382,6 +16388,170 @@ window.OBSERVATORY = {
         ]
       },
       tags: ["新作", "手游", "アクション", "パズル", "カジュアル", "MukashiGames", "ウォーカー", "配信中"]
+    },
+    {
+      id: "layton-tsukuyomi-kaguya",
+      company: "Level-5",
+      companyJp: "株式会社レベルファイブ",
+      bucket: "new",
+      platformClass: "console",
+      announceDate: "2026-12-01（新作発表）",
+      capturedAt: "2026-12-02",
+      title: { jp: "レイトン教授と月詠の輝夜姫", cn: "雷顿教授与月咏的辉夜姬（官方简中译名未公布）", en: "未発表（公式英題なし）" },
+      genre: "ナゾ解きアドベンチャー",
+      platforms: ["未発表"],
+      release: "未発表",
+      releasePrecision: "未発表",
+      summary: "Level-5 于 2026-12-01 在《雷顿教授与蒸汽新世界》完成披露会上闪电公布系列最新作。当日只公开三点：标题、主视觉、以及「系列首次以日本为舞台」，平台、发售日、玩法全部未发表。会上大泉洋（雷顿配音）与今田美樱（路克配音）、日野晃博社长登台；日野称「构想已经写好了」，并明确表示想以《蒸汽新世界》为起点再做一个三部曲，本作即在这条延长线上。以雷顿为主角的正传上一部正是 12-10 发售的《蒸汽新世界》，相隔 13 年，2027 年还排着初代重制版，系列重启的节奏已经排开。",
+      highlight: "【2026-12-01 電撃発表】レベルファイブが『レイトン教授と蒸気の新世界』完成披露会の場で、シリーズ最新作『レイトン教授と月詠の輝夜姫』を発表した。　公開されたのはタイトル・キービジュアル・「シリーズ初の日本舞台」の 3 点のみで、対応機種と発売日は未発表。日野晃博社長は「構想は書きました」と述べ、『蒸気の新世界』を起点に新たな 3 部作をつくりたいと構想を明かした。2027 年には第 1 作のリメイクも予定されており、シリーズ再始動の並びが固まりつつある。",
+      console: {
+        status: "発売日・対応機種ともに未発表（2026-12-01 の完成披露会でタイトルとキービジュアルのみ公開）",
+        monetization: "未発表",
+        developer: "株式会社レベルファイブ",
+        publisher: "株式会社レベルファイブ",
+        region: "日本（他地域は未発表）",
+        distribution: "未発表",
+        features: [
+          "シリーズで初めて日本を舞台にすることが明かされ、日本文化が作品の謎に取り入れられる予定",
+          "2026-12-01 の時点で公開されたのはタイトル・キービジュアル・舞台設定の 3 点のみ",
+          "日野晃博社長が『蒸気の新世界』を起点とする新たな 3 部作構想に言及し、本作はその延長線上に位置づけられた",
+          "対応機種・発売時期・価格・主要スタッフはいずれも未発表"
+        ],
+        synopsis: "『レイトン教授』シリーズの最新作。シリーズ初となる日本舞台が設定され、日本文化が作品の謎に取り入れられる。2026-12-01 に都内で開かれた『レイトン教授と蒸気の新世界』の完成披露会で、タイトルとキービジュアルのみが公開された。",
+        ipSource: "『レイトン教授』シリーズ（レベルファイブの自社 IP）",
+        series: "『レイトン教授と不思議な町』（2007）から続く自社シリーズ。レイトン教授を主人公とする作品は『レイトン教授と蒸気の新世界』（2026-12-10 発売）が 13 年ぶりで、本作はその直後に発表された最新作。2027 年には第 1 作のリメイクも予定されている",
+        caution: "タイトル・キービジュアル・「日本が舞台」以外は一次源で未発表。対応機種は家庭用機と見られるが、公式の発表はまだない。"
+      },
+      news: [
+        { source: "ファミ通.com（2026-12-01 17:10 サプライズ発表・日本舞台・3 部作構想）", url: "https://www.famitsu.com/article/202612/95738" },
+        { source: "4Gamer.net（2026-12-01 完成披露会レポート・登壇者と『蒸気の新世界』の発売日）", url: "https://www.4gamer.net/games/998/G099824/20261201063/" }
+      ],
+      videos: [
+        { label: "ファミ通.com 記事（発表の模様とキービジュアル）", platform: "媒体", url: "https://www.famitsu.com/article/202612/95738" },
+        { label: "4Gamer.net 完成披露会レポート（会場の模様）", platform: "媒体", url: "https://www.4gamer.net/games/998/G099824/20261201063/" }
+      ],
+      hype: {
+        score: 78,
+        signals: [
+          "13 年ぶりの正伝『蒸気の新世界』発売 9 日前の完成披露会で電撃発表され、国内メディアが一斉に報じた",
+          "大泉洋・今田美桜が登壇したイベントでの発表で、シリーズ再始動という文脈が明確に示された",
+          "公開された情報がタイトル・ビジュアル・舞台設定の 3 点のみで、続報が出るほど話題が積み上がる構造",
+          "ファミ通の期待ランキングには未登場（発表当日のため集計前）"
+        ]
+      },
+      tags: ["新作発表", "アドベンチャー", "レベルファイブ", "シリーズ新作", "日本舞台"]
+    },
+    {
+      id: "astercord",
+      company: "FuRyu",
+      companyJp: "株式会社フリュー",
+      bucket: "new",
+      platformClass: "pc",
+      announceDate: "2026-12-01（新作発表）",
+      capturedAt: "2026-12-02",
+      title: { jp: "アスターコード／ASTERCORD", cn: "ASTERCORD（官方简中译名未公布）", en: "ASTERCORD" },
+      genre: "ソウルライクアクション（戦うほど別れが近づく）",
+      platforms: ["PC (Steam)"],
+      release: "未発表",
+      releasePrecision: "未発表",
+      summary: "フリュー在 12-01 的 INDIE Live Expo 2026.12.1 上闪电发表的完全新作，宣传语是「越战斗，离别越近」。舞台是围绕超常能源「ディープ」分裂成两大阵营的世界：主张以ディープ推动人类进化的「ファウンデーション」战败，视之为危险并要将其消灭的「ドミニオン」获胜。玩家操作败残兵アスター，与被造兵器マリノ融合出击——枪械由アスター、刀剑由マリノ承担，切换攻击方式即切换角色。战斗取消防御，只能靠踏步闪避和「銃パリィ」：敌人出手前会闪黄光，枪击命中即可打崩，削光装甲槽后接「ラッシュ攻撃」。剧本钢屋ジン、角色设计はがわこ，Steam 页面已开放，Discord 正在招先行闭测。",
+      highlight: "【2026-12-01 電撃発表】フリューが INDIE Live Expo 2026.12.1 で完全新作『アスターコード／ASTERCORD』を発表した。　「戦うほど別れが近づくソウルライクアクション」を掲げ、敗戦国ファウンデーションの残兵アスターと人造兵器マリノの融合戦闘を描く。ガードが存在せず、敵の攻撃直前に光る黄色を見て撃つ「銃パリィ」が攻略の軸。シナリオは鋼屋ジン、キャラクターデザインははがわこ。Steam ページ開設済みで、公式 Discord では先行クローズドテストの参加者を募集している。",
+      console: {
+        status: "発売日未発表（Steam ストアページを公開済み／公式 Discord で先行クローズドテストの募集を実施）",
+        os: ["Windows（Steam）"],
+        monetization: "未発表",
+        developer: "株式会社フリュー",
+        publisher: "株式会社フリュー",
+        region: "未発表",
+        distribution: "ダウンロード（Steam）",
+        stores: ["Steam"],
+        features: [
+          "超常エネルギー「ディープ」を巡るファウンデーションとドミニオンの戦争が終結した後の世界を描く、フリューの完全新作",
+          "アスターとマリノが融合して戦い、遠距離の銃撃と近接武器を切り替えるたびに操作キャラクターも入れ替わる",
+          "ガードが存在せず、ステップ回避と「銃パリィ」の 2 つだけで敵の攻撃をいなす高難度の戦闘設計",
+          "敵の装甲ゲージを削ってダウンさせ、無敵時間つきの「ラッシュ攻撃」で大ダメージを取るのが基本の型",
+          "難度は DESOLATION／LEGION／STORY の 3 段階から選択でき、物語重視のプレイにも配慮"
+        ],
+        synopsis: "ディープと呼ばれる超常エネルギーによって人類の進化を目指すファウンデーションと、ディープを危険視して消滅させようとするドミニオンが戦い、ドミニオンの勝利で終わった世界。ファウンデーション側の敗残兵アスターは捕虜として、戦後処理という名目のゴート討伐を命じられる。相棒のマリノは人造兵器で、融合を繰り返すたびに人格が摩耗し、いずれゴートと化してアスターを襲う運命にある。",
+        ipSource: "フリューによる完全新作（既存 IP のライセンスではない）",
+        series: "フリューの新規 IP。同社は 2026 年に『アノマリス／ANOMALITH』『クライムライト／CRYMELIGHT』と家庭用タイトルを続けて発売しており、本作はその流れで発表された完全新作",
+        caution: "発売時期・価格・対応機種の詳細は一次源で未発表。現時点で確認できるプラットフォームは PC（Steam）のみ。"
+      },
+      news: [
+        { source: "4Gamer.net（2026-12-01 22:00 発表・スタッフ・Steam ページ開設）", url: "https://www.4gamer.net/games/061/G106129/20261201061/" },
+        { source: "4Gamer.net プレイレポート（銃パリィ・装甲ゲージ・武器 4 種・難度 3 段階）", url: "https://www.4gamer.net/games/061/G106129/20261125023/" },
+        { source: "公式 Discord（先行クローズドテスト募集）", url: "https://discord.gg/7PnEy7aKPb" }
+      ],
+      videos: [
+        { label: "アナウンスメントトレーラー（4Gamer 記事内に映像埋め込み）", platform: "媒体", url: "https://www.4gamer.net/games/061/G106129/20261201061/" },
+        { label: "プレイレポート（実機プレイの映像と画面写真）", platform: "媒体", url: "https://www.4gamer.net/games/061/G106129/20261125023/" }
+      ],
+      hype: {
+        score: 66,
+        signals: [
+          "INDIE Live Expo の世界初公開枠で発表され、国内メディアが同日に発表記事とプレイレポートの 2 本を出した",
+          "「美少女 × ソウルライク」に『Bloodborne』的な銃パリィを組み合わせた戦闘が話題の中心",
+          "シナリオに鋼屋ジン、キャラクターデザインにはがわこを迎えた布陣が発表時から注目された",
+          "発売時期が未発表で、現時点では期待度を測る外部指標（期待榜・予約数）が存在しない"
+        ]
+      },
+      tags: ["新作発表", "ソウルライク", "アクション", "オリジナルIP", "フリュー", "INDIE Live Expo"]
+    },
+    {
+      id: "killuminate",
+      company: "Aniplex（開発：NOVECT）",
+      companyJp: "株式会社アニプレックス（開発：ノベクト）",
+      bucket: "new",
+      platformClass: "console",
+      announceDate: "2026-12-01（正式発表・発売時期 2027 年秋）",
+      capturedAt: "2026-12-02",
+      title: { jp: "キルミネイト／KILLUMINATE", cn: "KILLUMINATE（官方简中译名未公布）", en: "KILLUMINATE" },
+      genre: "ミステリーアドベンチャー（殺し、解く推理 ADV）",
+      platforms: ["PlayStation 5", "Nintendo Switch 2", "PC (Steam)"],
+      release: "2027年秋",
+      releasePrecision: "季",
+      summary: "《Fata Morgana 之馆》开发商 NOVECT 的新作推理 ADV，由 Aniplex 发行，2027 年秋登陆 PS5／Switch 2／Steam。本作长期以「Project Code M」的名义开发，2026 年 1 月剧本家縹けいか已在个人 X 上宣布剧本完稿，12-01 的 INDIE Live Expo 上才正式定名。结构是双视角：一边是替人清理尸体的清尸工，在打扫现场的同时取证调查「侦探篇」；另一边是从事件背面逼近目标的「罪人篇」。同一桩连环杀人案，用追查者与加害者两种立场来回切换，是该作最大的叙事装置。",
+      highlight: "【2026-12-01 正式発表】アニプレックスが INDIE Live Expo 2026.12.1 で、NOVECT の新作ミステリー ADV『キルミネイト／KILLUMINATE』を 2027 年秋に PS5／Nintendo Switch 2／PC（Steam）で発売すると発表した。　長らく「Project Code M」として開発されていた作品で、2026-01 に縹けいか氏がシナリオ完稿を公表していた。死体清掃屋として現場を片づけながら調べる「探偵パート」と、事件の裏側から標的を追い詰める「罪人パート」の二視点で一つの連続殺人を描く。公式サイトとプロローグティザーも公開された。",
+      console: {
+        status: "2027 年秋 発売予定",
+        os: ["PlayStation 5", "Nintendo Switch 2", "Windows（Steam）"],
+        monetization: "未発表",
+        developer: "ノベクト（NOVECT）",
+        publisher: "株式会社アニプレックス",
+        region: "日本（他地域は未発表）",
+        distribution: "パッケージ／ダウンロード（未発表）",
+        stores: ["PlayStation Store（予定）", "Nintendo eShop（予定）", "Steam（予定）"],
+        features: [
+          "『ファタモルガーナの館』の NOVECT が手がける新作で、長らく「Project Code M」の仮名で開発されていた",
+          "死体清掃屋として現場を片づけながら証拠を集める「探偵パート」と、事件の裏側から標的を追い詰める「罪人パート」の二視点構成",
+          "同じ連続殺人事件を、追う側と追われる側の両方から体験させる推理アドベンチャー",
+          "2026-01 の時点で縹けいか氏がシナリオの完稿を公表しており、物語は完成済み",
+          "発表と同時に公式サイトとプロローグティザーが公開された"
+        ],
+        synopsis: "死体清掃屋として現場を片づけながら事件を調べる探偵と、事件の裏側からターゲットを追い詰める殺人鬼。同じ連続殺人事件を、まったく異なる 2 つの立場から描く推理アドベンチャー。",
+        ipSource: "NOVECT によるオリジナル作品（既存 IP のライセンスではない）",
+        series: "NOVECT の新作。同サークルの代表作は『ファタモルガーナの館』。本作は 2026-01 まで「Project Code M」として開発が進められていた",
+        caution: "価格・パッケージ仕様・対応言語は一次源で未発表。"
+      },
+      news: [
+        { source: "4Gamer.net（2026-12-01 22:00 正式発表・機種・発売時期・二視点の構成）", url: "https://www.4gamer.net/games/647/G064737/20261201054/" },
+        { source: "キルミネイト 公式サイト", url: "https://killuminate-official.com" },
+        { source: "4Gamer.net（2026-01-09 Project Code M としてシナリオ完稿を公表）", url: "https://www.4gamer.net/games/647/G064737/20260109081/" }
+      ],
+      videos: [
+        { label: "プロローグティザー（公式サイト内に掲載）", platform: "官方站", url: "https://killuminate-official.com" },
+        { label: "4Gamer.net 発表記事（ティザー映像を埋め込み）", platform: "媒体", url: "https://www.4gamer.net/games/647/G064737/20261201054/" }
+      ],
+      hype: {
+        score: 70,
+        signals: [
+          "『ファタモルガーナの館』の評価が高く、NOVECT の新作として発表前から海外ファンコミュニティでも追われていた",
+          "アニプレックスが発売元につき、INDIE Live Expo の世界初公開枠で紹介された",
+          "「探偵パート／罪人パート」の二視点という構造が発表記事で明確に示され、話題の焦点になっている",
+          "発売は 2027 年秋で、現時点では期待榜などの外部指標がない"
+        ]
+      },
+      tags: ["新作発表", "ミステリー", "アドベンチャー", "アニプレックス", "NOVECT", "オリジナルIP"]
     }
   ],
   /* ---------------------------------------------------------
@@ -16415,7 +16585,7 @@ window.OBSERVATORY = {
         items: [
           { name: "株式会社アトラス", short: "ATLUS", status: "covered", gameIds: ["persona-6", "persona-4-revival", "metaphor-refantazio-switch2"] },
           { name: "株式会社フロム・ソフトウェア", short: "FromSoftware", status: "covered", gameIds: ["the-duskbloods"] },
-          { name: "株式会社レベルファイブ", short: "LEVEL-5", status: "covered", gameIds: ["professor-layton-new-world-of-steam", "layton-curious-village-remake", "yokai-watch-2-hadou", "inazuma-eleven-bold-revolution", "holy-horror-mansion", "decapolice", "snack-world-reloaded", "puchipoyon-fantasy-world"], note: "9/10「LEVEL5 VISION 2026 II 夢」一次公布 10 个标题，本台为其建卡 7 件（主机/PC 6＋手游 1）" },
+          { name: "株式会社レベルファイブ", short: "LEVEL-5", status: "covered", gameIds: ["professor-layton-new-world-of-steam", "layton-curious-village-remake", "layton-tsukuyomi-kaguya", "yokai-watch-2-hadou", "inazuma-eleven-bold-revolution", "holy-horror-mansion", "decapolice", "snack-world-reloaded", "puchipoyon-fantasy-world"], note: "9/10「LEVEL5 VISION 2026 II 夢」一次公布 10 个标题，本台为其建卡 7 件（主机/PC 6＋手游 1）" },
           { name: "株式会社日本一ソフトウェア", short: "Nippon Ichi", status: "covered", gameIds: ["honogurashi-no-niwa", "gobble"], note: "《ほの暮しの庭》7/30 発売・国内累計20万本突破。社内提案制度「Project Pitch Fest」から生まれた横スクロールアクション『GOBBLE（ガブル）』を 2026-09-24 に発売した" },
           { name: "株式会社スパイク・チュンソフト", short: "Spike Chunsoft", status: "covered", gameIds: ["danganronpa-2x2"] },
           { name: "株式会社マーベラス", short: "Marvelous", status: "covered", gameIds: ["eternal-anima", "shinobi-nexus-senran-kagura", "oboromuramasa-kaikitan"], note: "子会社 HONEY∞PARADE GAMES が『シノビNEXUS –閃乱カグラ–』を企画（事前登録中）。9/10 に『朧村正怪奇譚』（ヴァニラウェア開発）を 2027-02-04 発売で発表" },
@@ -16459,7 +16629,7 @@ window.OBSERVATORY = {
         label: "IP管理・エンターテインメント・その他開発スタジオ",
         sub: "",
         items: [
-          { name: "株式会社アニプレックス", short: "Aniplex", status: "covered", focus: true, gameIds: ["fate-extra-record", "melty-blood-twi-lumina", "mahoyo-smartphone", "luna-reverse"], note: "『Fate/EXTRA Record』（2027-01-28）と『MELTY BLOOD: TWI-LUMINA』（2027-04-22、開発 FRENCH-BREAD）の発売元。TGS2026 は 4 号館 04-C04 に出展し、両作を試遊出展した。スマホ版『魔法使いの夜』（2026-11-20、買い切り 2,900 円、制作 TYPE-MOON）も発売元。2026-11-07 にはサイバードの企画・制作による新作 ADV『LunaReverse』（Nintendo Switch／Steam）の発売元を務めると発表した" },
+          { name: "株式会社アニプレックス", short: "Aniplex", status: "covered", focus: true, gameIds: ["fate-extra-record", "melty-blood-twi-lumina", "mahoyo-smartphone", "luna-reverse", "killuminate"], note: "『Fate/EXTRA Record』（2027-01-28）と『MELTY BLOOD: TWI-LUMINA』（2027-04-22、開発 FRENCH-BREAD）の発売元。TGS2026 は 4 号館 04-C04 に出展し、両作を試遊出展した。スマホ版『魔法使いの夜』（2026-11-20、買い切り 2,900 円、制作 TYPE-MOON）も発売元。2026-11-07 にはサイバードの企画・制作による新作 ADV『LunaReverse』（Nintendo Switch／Steam）の発売元を務めると発表した" },
           { name: "有限会社ノーツ", short: "Notes / TYPE-MOON", status: "watch", focus: true },
           { name: "株式会社カヤック", short: "Kayac", status: "watch" },
           { name: "株式会社トイロジック", short: "Toylogic", status: "watch" },
@@ -16516,7 +16686,7 @@ window.OBSERVATORY = {
         { name: "株式会社ハピネット", short: "Happinet", status: "covered", gameIds: ["brigandine-abyss"], note: "玩具・映像・ゲームの流通と自社パブリッシングを手がける東証プライム上場企業（東京都台東区、証券コード 7552）。『ブリガンダイン』シリーズの国内発売元で、最新作『ブリガンダイン アビス』（開発：株式会社アドグローブ）を PC（Steam）2026-08-26／家庭用機 2026-08-27 に世界同時発売した。海外発売は NIS America が担当" },
         { name: "PiXEL CO., LTD.", short: "PiXEL", status: "covered", gameIds: ["angelian-trigger"], note: "レトロ調のシューティングを自社で企画・開発・発売する日本のスタジオ（『Wing of the Asteria』など）。疑似 3D STG『アンシェリアントリガー』は 2024-12-12 に国内 Nintendo Switch 向けへ先行発売され、2026-10-05 に PC（Steam）版 2026-12-10・PlayStation 5 版 2027 年の展開が発表されたため補充監視に追加" },
         { name: "One or Eight INC.", short: "One or Eight", status: "covered", gameIds: ["pixelheroscramble-plus"], note: "東京都千代田区を拠点に自社コンテンツの企画・開発・発売を行う国内スタジオ。2026-10-07 に固定ルート型タワーディフェンス『PixelHeroScramble Plus』（PC（Steam）／Nintendo Switch、2026-12-01 発売予定）を発表し、同日から Steam で無料体験版を配信したため補充監視に追加" },
-        { name: "株式会社フリュー", short: "FURYU", status: "covered", gameIds: ["anomalith", "crymelight"], note: "東京・渋谷（鶯谷町）に本社を置く東証プライム上場の国内メーカー（2007 年にオムロンから MBO で独立）。プライズ・キャラクター商品を柱に、家庭用ゲームとアニメ事業を展開する。2026-05 に発表した自社初の本格サバイバル TPS『アノマリス/ANOMALITH』（開発：ウイニングエンターテインメントグループ＝旧ナツメアタリ、2026-10-29 発売予定）の正式体験版が 2026-10-08 に配信開始。同じ開発陣による『クライムライト/CRYMELIGHT』（2026-11-05 発売予定）も 2026-09-17 に正式体験版を配信したため、2 作を gameIds に登録した" },
+        { name: "株式会社フリュー", short: "FURYU", status: "covered", gameIds: ["anomalith", "crymelight", "astercord"], note: "東京・渋谷（鶯谷町）に本社を置く東証プライム上場の国内メーカー（2007 年にオムロンから MBO で独立）。プライズ・キャラクター商品を柱に、家庭用ゲームとアニメ事業を展開する。2026-05 に発表した自社初の本格サバイバル TPS『アノマリス/ANOMALITH』（開発：ウイニングエンターテインメントグループ＝旧ナツメアタリ、2026-10-29 発売予定）の正式体験版が 2026-10-08 に配信開始。同じ開発陣による『クライムライト/CRYMELIGHT』（2026-11-05 発売予定）も 2026-09-17 に正式体験版を配信したため、2 作を gameIds に登録した" },
         { name: "Gホールディングス株式会社（G Holdings Co., Ltd.）", short: "G Holdings", status: "covered", gameIds: ["girls-und-panzer-bokosuka-rush", "keroro-pochi-dai-shutsudo"], note: "本社・東京都新宿区西新宿（2018 年 6 月設立）の日本企業。事業内容はスマートフォンゲームの企画・制作で、グノシー（Gunosy Inc.／東証プライム 6047）の 100% 子会社。アニメ・漫画 IP のスマホゲームを手がけ、『ハイキュー!! TOUCH AND CONNECT』『弱虫ペダル レゾナンス・ペダイズム』『進撃の巨人 Brave Order』などを展開してきた。2026-10-09 にアニメ『ガールズ&パンツァー』の新作スマホアプリ『ガールズ&パンツァー ボコすかラッシュ』の開発・配信を発表したため補充監視に追加（資本は日本側のみ＝中資否認、グノシーの会社概要ページで確認）" },
         { name: "株式会社フェイズ（Phase Co., Ltd.）", short: "Phase", status: "covered", gameIds: ["karei-endless-death-match"], note: "東京都を拠点に自社タイトルの企画・開発・販売を行うゲームスタジオ。ターン制パズルローグライク『華麗 無限城の死闘』（Steam／iOS／Android、2026 年第 4 四半期予定）を自社で開発・販売し、2026-10-02 に無料体験版を 10-10 配信と発表したため補充監視に追加。TGS2026 に出展し会場で試遊を実施した" },
         { name: "株式会社エディア", short: "エディア", status: "covered", gameIds: ["project-sign-astraea", "rebirthday-song-switch", "kigetsu-night-of-the-waning-moon", "tenshi-no-uta-memorial-collection", "makendo-1-2"], note: "東証スタンダード上場（証券コード 3935）の IP・出版企業。本社は東京都千代田区一ツ橋。2025-09-30 に女性向けコンシューマーブランド「MintLip+」を設立し、Nintendo Switch 用の完全新作乙女ゲーム 2 本の制作を発表、その第 1 弾『PROJECT SIGN：Astraea』が 2026-10-13 にティザーサイトを公開した。2026-10-08 には honeybee（アリスマティック）の『Re:BIRTHDAY SONG〜恋を唄う死神〜 another record』の Nintendo Switch 移植版の発売決定と予約受付を発表している" },
@@ -16593,9 +16763,29 @@ window.OBSERVATORY = {
 
   /* ---------------------------------------------------------
    * E. 更新履歴（直近 2 回の観測のみ）
-   * ------------------------------------------------------- */  digest: {
-    headline: "12-01 夜の部：増分区間に国内スマホの新作 2 本。『薬屋のひとりごと 猫猫のマージパズル』（2027 年春）が初公開、TV アニメ IP『桃源暗鬼 Crimson Inferno』が 12-15 配信決定。『ウィズジェネレーション』と『シノビNEXUS』は正式サービス開始。",
+   * ------------------------------------------------------- */
+  digest: {
+    headline: "12-02 朝の部：増分区間に国内スマホの新作はゼロ。主机・PC は『レイトン教授と月詠の輝夜姫』が電撃発表、フリュー『アスターコード』とアニプレックス『キルミネイト』が世界初公開、『カービィ ワールドビヨンド』は 2027-03-04 に定档。",
     history: [
+      {
+        at: "2026-12-02 09:00",
+        scene: "定時巡検（12-02 朝の部・実実行 09:16）",
+        items: [
+          "【結論】増分区間＝12-01 19:11（前回コミット d112db6 の実実行時刻）〜12-02 09:16（日本時間 12-01 20:11〜12-02 10:16）。この区間に国内スマホの新作タイトル発表・事前登録開始・配信開始の一次告知はゼロ。条目は 276 → 279（新規 3／更新 1）で、新規 3 本はいずれも主机・PC。",
+          "【新規・主机PC①／漏収補完】レベルファイブ『レイトン教授と月詠の輝夜姫』＝12-01 17:10、『レイトン教授と蒸気の新世界』の完成披露会で電撃発表（ファミ通）。前場（19:00 締切＝20:11 JST）が拾えていなかった分を本場で補収した。公開されたのはタイトル・キービジュアル・「シリーズ初の日本舞台」の 3 点のみで、機種・発売日・価格は未発表。日野晃博社長は『蒸気の新世界』を起点に新たな 3 部作をつくる構想を明言した。",
+          "【新規・主机PC②】フリュー『アスターコード／ASTERCORD』＝12-01 22:00 の INDIE Live Expo 2026.12.1 で世界初公開（4Gamer）。「戦うほど別れが近づくソウルライクアクション」で、敗残兵アスターと人造兵器マリノの融合戦闘、ガードがなく敵の攻撃直前に光る黄色を撃つ「銃パリィ」が攻略の軸。シナリオは鋼屋ジン、キャラクターデザインははがわこ。PC（Steam）のストアページを開設済みで、発売日は未発表。",
+          "【新規・主机PC③】アニプレックス『キルミネイト／KILLUMINATE』＝同じ番組で正式発表（4Gamer 22:00）。NOVECT（『ファタモルガーナの館』）開発、2027 年秋に PS5／Nintendo Switch 2／PC（Steam）。死体清掃屋として現場を調べる「探偵パート」と、事件の裏側から標的を追い詰める「罪人パート」の二視点で一つの連続殺人を描く。長期の仮名「Project Code M」からの正式命名で、公式サイトとプロローグティザーを公開した。",
+          "【更新・主机PC】『カービィ ワールドビヨンド』＝12-01 23:03 に 2027-03-04 の発売が決定（ファミ通／4Gamer）。Nintendo Switch 2 単独で、パッケージ版（キーカード）9,980 円・ダウンロード版 8,980 円（いずれも税込）。同日に Joy-Con 2（L）（R）『星のカービィ』エディション（10,980 円）も発売される。2nd トレーラーでセレシアの「カービィは だまされていたのよ。」という台詞が示された。",
+          "【見送り・保留】『エストポリス伝記 I&II』（2027-04-22・海外発表）は発売元の一次確認が取れず本場は見送り、次場で国内一次源を当たる。カカオゲームズの新作 MMORPG（2027-01 リリース目標）は韓国資本のため対象外。",
+          "【見送り・紅線／資本境界】中国資本の各作（12-04 配信の新作スローライフ、三国志 SLG、Bleach 系アクション）はいずれも資本の帰属により対象外。社名・作品名とも不記載。",
+          "【見送り・資本未確定】11-26 に国内配信が始まった小規模スタジオのカジノ街アプリは、法人の資本構成を一次源で確定できず保留（社名・作品名は記載しない）。FANZA GAMES の成人向けタイトルも裁定待ちのまま据え置き。",
+          "【見送り・稼働中／その他】稼働中タイトルの新章・イベント・ガチャ・コラボ・セールは本体レベルの展開ではないため条目を動かさない。INDIE Live Expo で発表された個人開発・PC 専用の小規模作（STARIO：バベルの塔、呪物ちゃん、Little Cheese Works 等）は、国内スマホ・主要家庭用の新規タイトルではないため条目化しない。",
+          "【漏収核查】葬送のフリーレン・転生したらスライムだった件の 2 IP を日英中で照合し、PR TIMES の「スマホゲーム」タグと AppBank の 12-02 分、4Gamer の 12-01 20:00〜12-02 10:00 の新着を全件目視 → 日方主導の未収録スマホ新作はゼロ。",
+          "【期待榜】ファミ通の最新号は 11-29 号（投票期間 11-11〜11-17）で、次号は 12-03 頃のため本場は更新なし。",
+          "【会社地図】新規 3 本はいずれも extra 追加要件（日本の中堅・新興スマホ発行方）を満たさないため companies の増減なし。地図は 101 社（hq 80／branch 11／out 10）で住所・座標・officeKind・hqLat/hqLng に変更なし。条目増に伴い map.js の games フィールドを全社機械再計算し、フリュー 2→3・アニプレックス 4→5・LEVEL-5 9→10 に更新（既知ズレ 2 社＝Wright Flyer 2→0、講談社ゲームラボ 2→1 は本場起因ではなく未修正のまま）。meta.asOf を 2026-12-02 に更新し、geo-check は 111 件で要確認 0 件（exit 0）。",
+          "【次場】12-03 のファミ通次号、『桃源暗鬼』12-15 配信、『シノビNEXUS』緊急メンテナンス明け、エストポリス伝記の国内一次源、『薬屋のひとりごと 猫猫のマージパズル』の事前登録 12-09 開始を追う。"
+        ]
+      },
       {
         at: "2026-12-01 19:00",
         scene: "定時巡検（12-01 夜の部・実実行 19:00）",
@@ -16611,22 +16801,6 @@ window.OBSERVATORY = {
           "【期待榜】ファミ通の最新号は 11-29 号（投票期間 11-11〜11-17）で 11-30 夜の部に整表済み。次号は 12-03 頃のため本場は更新なし。",
           "【会社地図】新規 2 本はいずれも extra 追加要件（日本の中堅・新興スマホ発行方）を満たさないため companies の増減なし。games の増減もゼロで、地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）の住所・座標・officeKind・hqLat/hqLng に変更なし。meta.asOf は既に 2026-12-01 のため map.js は無変更。geo-check は 111 件で要確認 0 件（exit 0）。",
           "【次場】フリューの完全新作（12-01 19:00 の配信番組）、『シノビNEXUS』緊急メンテナンス明けの告知、12-03 のファミ通次号、『桃源暗鬼』12-15 配信の最終確認を追う。"
-        ]
-      },
-      {
-        at: "2026-12-01 09:00",
-        scene: "定時巡検（12-01 朝の部・実実行 09:26）",
-        items: [
-          "【結論】増分区間＝11-30 19:06（前回コミット e8b5c97 の実実行時刻）〜12-01 09:26。この区間に国内スマホの新作タイトル発表・事前登録開始・配信開始の一次告知はゼロ。条目は漏収補完 1 本で 273 → 274（新規 1／更新 3）。",
-          "【新規・主机PC 1 本／漏収補完】周辺機器メーカーのホリが Nintendo Switch 2 向けダウンロード専用ソフト『カムカム ニンジャ パーティー』を 2026-12-10 に 1,280 円（税込）で発売すると 11-30 17:00 に発表（ファミ通）。コントローラーを使わずカメラの前で全身を動かす忍者修行を 1 人または 2 人対戦で遊ぶ。別売の USB カメラが必須。前場の区間内に発表済みだったが拾えていなかったため本場で補収した。",
-          "【更新・スマホ】コロプラ『ウィズジェネレーション』＝12-01 が予定配信日。09:26 時点で公式サイトのトップは「事前登録」表記のままで、ニュース一覧の最新は 11-20 の先行体験版案内。国内一次源に開服告知は出ておらず、配信開始は断定せず release・status・caution に留保を明記した（19:00 の部で開始を確認）。",
-          "【更新・主机PC】『ハコニワデンキ』＝12-01 に予定どおり Steam で発売（通常 600 円・12-08 まで 10％オフの 540 円）。コーエーテクモゲームス『進撃の巨人3』＝12-01 に PS5 向け体験版を公開、製品版は 12-10。",
-          "【見送り・紅線／資本境界】12-04 配信予定の中国資本系の新作スローライフ、繁体字中国語対応で海外拠点のデベロッパが手がける AI 対話ノベル、韓国資本の新作、中国系パブリッシャーが関与する移植作は、いずれも資本の帰属により対象外（社名・作品名とも不記載）。",
-          "【見送り・稼働中／その他】FANZA GAMES の成人向けタイトルはユーザー裁定待ちのため引き続き見送り。稼働中タイトルのイベント・ガチャ・シーズン更新、既存作の機種追加、個人開発の Steam 小規模作は条目を動かさない。",
-          "【漏収核查】呪術廻戦・ブルーロック・鬼滅の刃・東京リベンジャーズの 4 IP を日英中で照合 → 日方主導の未収録スマホ新作はゼロ。ファミ通と 4Gamer の 11-30 17:00〜12-01 10:00 の新着を全件目視し、ホリの 1 本を補収した。",
-          "【期待榜】ファミ通の最新号は 11-29 号で前場に整表済み。次号は 12-03 頃のため本場は更新なし。",
-          "【会社地図】新規条目はいずれも extra 追加要件を満たさないため companies の増減なし。地図は 101 社で住所・座標・officeKind・hqLat/hqLng に変更なし。meta.asOf のみ 2026-12-01 に更新。geo-check は 111 件で要確認 0 件（exit 0）。",
-          "【次場】12-01 19:00 に『ウィズジェネレーション』開服の一次告知、『シノビNEXUS』の新開始日時（運営は 12-01 11:00 頃に進捗報告予定）、フリューの完全新作（12-01 19:00 の INDIE Live Expo で世界初公開）、12-03 のファミ通次号を確認する。"
         ]
       }
     ]

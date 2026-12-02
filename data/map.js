@@ -24,7 +24,7 @@
 
 window.OBSERVATORY_MAP = {
   meta: {
-    asOf: "2026-12-01",
+    asOf: "2026-12-02",
     count: 101,
     onMap: 91,
     outsideTokyo: 10,
@@ -85,7 +85,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都千代田区六番町4-5", pref: "東京都",
       lat: 35.688583, lng: 139.734894, hqLat: 35.688583, hqLng: 139.734894, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/aniplex.png", games: 4,
+      logo: "assets/logo/aniplex.png", games: 5,
       match: ["アニプレックス", "Aniplex"],
       top: {"t":"Fate/Grand Order","b":"同社ゲーム事業の最大収益源"},
       eq: [
@@ -562,7 +562,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都渋谷区鶯谷町2-3 COMSビル2F", pref: "東京都",
       lat: 35.653881, lng: 139.704636, hqLat: 35.653881, hqLng: 139.704636, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: null, games: 2,
+      logo: null, games: 3,
       match: ["フリュー", "FURYU", "FuRyu"],
       top: null,
       eq: [
@@ -630,7 +630,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都港区港南1-2-70 品川シーズンテラス6F", pref: "東京都",
       lat: 35.631985, lng: 139.743622, hqLat: 33.581654, hqLng: 130.404022, precision: "block",
       officeKind: "branch", officeLabel: "東京オフィス", hqPref: "福岡県", hqAddr: "福岡県福岡市中央区白金1-1-1",
-      logo: "assets/logo/level-5.ico", games: 9,
+      logo: "assets/logo/level-5.ico", games: 10,
       match: ["レベルファイブ", "LEVEL-5"],
       top: {"t":"妖怪ウォッチ","b":"同社最大の社会現象級ヒット"},
       eq: [
