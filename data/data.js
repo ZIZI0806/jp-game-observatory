@@ -16,7 +16,7 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-03T09:15:00+08:00",
+    updatedAt: "2026-12-03T19:05:00+08:00",
     edition: "2026-12-03",
     window: "2026-10-03 ~ 2026-12-03（滚动最近 2 个月）",
     sources: [
@@ -2606,19 +2606,19 @@ window.OBSERVATORY = {
       companyJp: "株式会社スクウェア・エニックス",
       bucket: "update",
       platformClass: "console",
-      announceDate: "2026-10-16（オンライン共闘・闘技場など第 5 報の新情報を公開）",
-      capturedAt: "2026-10-17",
-      title: { jp: "ドラゴンクエストモンスターズ 朽ちた世界", cn: "勇者斗恶龙 怪物篇 朽ちた世界", en: "Dragon Quest Monsters: The Withered World" },
+      announceDate: "2026-12-03（発売）",
+      capturedAt: "2026-12-03",
+      title: { jp: "ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ", cn: "勇者斗恶龙 怪物仙境4 枯木之国的比安卡与芙萝拉", en: "Dragon Quest Monsters: The Withered World" },
       genre: "怪物收集 RPG",
       platforms: ["Nintendo Switch", "Nintendo Switch 2", "PS5", "Xbox Series X|S", "PC"],
       release: "2026-12-03",
       releasePrecision: "日",
       summary: "《勇者斗恶龙 V》女主角 Bianca 与 Nera 担任主角的怪物收集作品，舞台为 Witherwood 王国。玩家可侦查、培育并合成怪物，Square Enix 称登场怪物超过 500 种，并计划加入线上 PvP。Demo 已配信且存档可继承至正式版。9/16 Square Enix 宣布 DQ 系列全球累计出货＋数字销量突破 1 亿套，本作是该里程碑后的首个系列新作，TGS2026 展台设有可与之合影的怪物特设区。9/25 又公开了「快速侦查（クイックスカウト）」「侦查奔跑（スカウトラン）」「共斗战斗（共闘バトル）」、NPC「アルミラ」以及新怪物等情报与截图。",
-      highlight: "【2026-10-16 オンライン要素公開】スクウェア・エニックスが『ドラゴンクエストモンスターズ 朽ちた世界』のオンライン要素と闘技場の詳細を公開した。クロスプラットフォームのオンライン共闘は一般任務が毎日入れ替わる 3 段階の難度、活動任務がシリーズ歴代の特殊モンスターで、回復・支援で共闘報酬が積み上がり全員の与ダメージと回復量が上がる。ほかにマスターランキング（7 段階）／プライベートマッチ／オンライン異界マスター、タマゴ報酬、G〜A の 7 クラスある闘技場、ランダム編成で 50 連勝に挑む「真のモンスターマスターへの道」を収録。2026-12-03 に Switch 2／Switch／PS5／Xbox Series X|S／PC（Steam は 12-04）で発売予定。　9/25 の第 4 報に続く第 5 報で、発売前の情報公開が加速している。",
+      highlight: "【12-03 本日発売】スクウェア・エニックスが『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』を本日発売した。Switch 2／Switch／PS5／Xbox Series X|S／PC で展開し、Steam 版のみ 12-04。通常版はパッケージ 8,470 円／ダウンロード 7,700 円、マスターズ版 13,310／12,540 円、超マスターズ版は 2 万 5,000 円でスクウェア・エニックス e-STORE とファミマオンラインの数量限定。発売に合わせ、CM 出演のトム・ブラウンによる「漫才つかみ篇」「モンスターじいさんの配合漫才篇」が公開され、12-04 からは乃木坂46・一ノ瀬美空の「うごく！ざんねんなまもの事典 特別篇」全 4 本が順次公開予定。　体験版のセーブは同一機種内に限り最大 8 体のモンスターを製品版へ引き継げる。",
       console: {
-        status: "2026年12月3日発売予定（Demo 配信中・セーブ引き継ぎ可）",
+        status: "2026年12月3日発売（Steam 版のみ 12-04）",
         os: ["Nintendo Switch", "Nintendo Switch 2", "PlayStation 5", "Xbox Series X|S", "PC"],
-        monetization: "7,700 円（税込・小売リスト集計値）",
+        monetization: "通常版 パッケージ 8,470 円／DL 7,700 円、マスターズ版 13,310／12,540 円、超マスターズ版 25,000 円（税込）",
         developer: "スクウェア・エニックス（開発協力：トーセ）",
         publisher: "スクウェア・エニックス",
         region: "日本",
@@ -2640,22 +2640,24 @@ window.OBSERVATORY = {
         { source: "18183（TGS2026 の実機トレーラーと共闘バトル）", url: "https://news.18183.com/yxxw/202609/9036299.html" },
         { source: "CQ-Esports（State of Play Japan）", url: "https://cq-esports.com/news/state-of-play-japan-september-2026-every-major-game-update" },
         { source: "Games Reviews（TGS 展台阵容）", url: "https://gamesreviews.com/news/09/square-enixs-tgs-2026-lineup-playable-ff7-revelation-resonance-demos-kh-collection-ports/" },
-        { source: "4Gamers（2026-10-16 のオンライン共闘・闘技場・50 連勝ローグライクの新情報）", url: "https://www.4gamers.com.tw/news/detail/82690/dragon-quest-monsters-the-withered-world-details-online-content" }
+        { source: "4Gamers（2026-10-16 のオンライン共闘・闘技場・50 連勝ローグライクの新情報）", url: "https://www.4gamers.com.tw/news/detail/82690/dragon-quest-monsters-the-withered-world-details-online-content" },
+        { source: "4Gamer（2026-12-03 本日発売・価格・トム・ブラウン CM 映像・体験版引き継ぎ）", url: "https://www.4gamer.net/games/010/G101055/20261203005/" }
       ],
       videos: [
         { label: "TGS2026 実機トレーラーの掲載元（18183）", platform: "媒体", url: "https://news.18183.com/yxxw/202609/9036299.html" },
         { label: "新情報とスクリーンショットの掲載元（GameBastion / Gematsu）", platform: "媒体", url: "https://gamebastion.com/n/dragon-quest-monsters-the-withered-world-10/522151" },
-        { label: "State of Play Japan 汇总（斗技场战斗展示）", platform: "媒体", url: "https://cq-esports.com/news/state-of-play-japan-september-2026-every-major-game-update" }
+        { label: "State of Play Japan 汇总（斗技场战斗展示）", platform: "媒体", url: "https://cq-esports.com/news/state-of-play-japan-september-2026-every-major-game-update" },
+        { label: "公式サイト（PV・商品情報）", platform: "官方站", url: "https://www.dragonquest.jp/monsters4/" }
       ],
       hype: {
         score: 80,
         signals: [
           "Famitsu 期待榜で NS2 版 212 票（第 7 位）、NSW 版 154 票（第 10 位）、PS5 版 74 票と 3 機種が圏内",
           "DQ 品牌在日本本土的号召力稳定",
-          "12/3 发售 + Demo 已配信＋9/25 の新システム公開で情報量が増加"
+          "12/3 発売当日。CM 映像（トム・ブラウン）と 12-04 からの一ノ瀬美空ショート動画で発売後の露出も継続"
         ]
       },
-      tags: ["定档", "RPG", "怪物收集", "Demo已配信"]
+      tags: ["定档", "RPG", "怪物收集", "已发售"]
     },
 
     {
@@ -3504,17 +3506,17 @@ window.OBSERVATORY = {
       companyJp: "株式会社レベルファイブ",
       bucket: "update",
       platformClass: "console",
-      announceDate: "2026-09-17（TGS2026 レベルファイブ展台 04-S01 で試遊実施）",
-      capturedAt: "2026-09-17",
+      announceDate: "2026-12-03（ファミ通クロスレビュー 32/40）",
+      capturedAt: "2026-12-03",
       title: { jp: "レイトン教授と蒸気の新世界", cn: "雷顿教授与蒸汽新世界", en: "Professor Layton and the New World of Steam" },
       genre: "解谜冒险",
       platforms: ["Nintendo Switch", "Nintendo Switch 2", "PlayStation 5", "PC (Steam)"],
       release: "2026-12-10",
       releasePrecision: "日",
       summary: "LEVEL-5 招牌解谜系列回归作。舞台为靠蒸汽文明急速成长的虚构美国城市 Steam Bison，雷顿教授与助手路克联手破解城中离奇谜团。系列标志性的情感化美术与解谜节奏回归。「LEVEL5 VISION 2026 II 夢」补充了新预告与主题曲制作花絮：主题曲《The New World》由久石让作曲、Lilas 演唱，谜题设计交由专营媒体谜题与解谜题的 QuizKnock 负责，除 Switch 外的版本支持鼠标操作。雷顿与路克分别由大泉洋、今田美桜配音。",
-      highlight: "【TGS2026 9/17】LEVEL-5 展位（4 号馆 04-S01）提供试玩 Demo，对应英・中・欧洲多语言，完成试玩赠鼠标垫，是该展位 6 款可试玩之一。　长期延宕后终于定档 12/10，并确认追加 PS5 与 Steam 版；主题曲由久石让作曲，谜题交由 QuizKnock 负责。",
+      highlight: "【ファミ通 32/40】12-03 発売の週刊ファミ通で本作のクロスレビューが 8/8/8/8 の計 32/40 で掲載された。蒸気都市スチームバイソンの街並みと、QuizKnock が設計した謎解きと物語の噛み合いを高く評価する一方、システムの骨格が従来作の踏襲で新規性は乏しいと指摘。ノート機能の使い勝手、謎解き画面への直接書き込み、段階式ヒント、インサイトコインの探知モードなど UI 面の改善も評価され、ルークについては「頼れる青年になった」と成長を認める声が上がった。　12-10 の発売を前にした最初の主要レビューで、シリーズ 13 年ぶりの本編としては及第点の出足。",
       console: {
-        status: "2026-12-10 発売予定",
+        status: "2026-12-10 発売予定（ファミ通クロスレビュー 32/40）",
         os: ["Nintendo Switch", "Nintendo Switch 2", "PlayStation 5", "PC (Steam)"],
         monetization: "未発表（公式発表に価格の記載はなし。繁体字メディアが 7,920 円と報道）",
         developer: "レベルファイブ",
@@ -3540,7 +3542,8 @@ window.OBSERVATORY = {
         { source: "GameMeca（Nintendo Direct 汇总）", url: "https://www.gamemeca.com/en/view.php?gid=1780300" },
         { source: "Legal United States", url: "https://legalunitedstates.com/nintendo-direct-september-2026/" },
         { source: "Anime News Network（Vision 2026 II 新预告・主题曲・配音阵容）", url: "https://www.animenewsnetwork.com/news/2026-09-10/professor-layton-and-the-curious-village-game-gets-remake/.241627" },
-        { source: "NintendoReporters（LEVEL-5 TGS2026 全阵容、试玩与赠品）", url: "https://www.nintendoreporters.com/en/news/general/level-5-reveals-full-tokyo-game-show-2026-lineup-and-playable-demos/" }
+        { source: "NintendoReporters（LEVEL-5 TGS2026 全阵容、试玩与赠品）", url: "https://www.nintendoreporters.com/en/news/general/level-5-reveals-full-tokyo-game-show-2026-lineup-and-playable-demos/" },
+        { source: "Nintendo Life（2026-12-03 ファミ通クロスレビュー 8/8/8/8＝32/40 の一次報道）", url: "https://www.nintendolife.com/news/2026/12/the-first-review-for-professor-layton-and-the-new-world-of-steam-is-in" }
       ],
       videos: [
         { label: "Nintendo Direct 汇总（含游戏画面）", platform: "媒体", url: "https://www.gamemeca.com/en/view.php?gid=1780300" },
@@ -3554,7 +3557,7 @@ window.OBSERVATORY = {
           "12/10 定档，年末商战窗口",
           "解谜品类受众稳定但增长有限",
           "Vision 2026 II 补上主题曲（久石让）与 TGS 试玩，9/10 追加 PS5 / Steam 版信息",
-          "TGS2026 の LEVEL-5 展台で多言語対応の試遊が用意され、クリア特典としてマウスパッドが配布される"
+          "12-03 のファミ通クロスレビューで 32/40。街並みと謎解きの噛み合いが評価される一方、新規性の乏しさも指摘された"
         ]
       },
       tags: ["定档", "解谜", "IP回归"]
@@ -16837,8 +16840,23 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    headline: "12-03 朝の部：国内スマホの新作発表はゼロ、唯一の新顔は FANTAG『ロールコール』（12-01 開服・前 3 場で漏収）。『シノビNEXUS』は配信継続を公式サイトで確認、『PROTOCOL: NOAH』は 12-10 発売決定。",
+    headline: "12-03 夜の部：国内スマホの新作発表・事前登録・配信開始はいずれもゼロ。据え置き側は『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』が本日発売、『レイトン教授と蒸気の新世界』がファミ通 32/40 で 12-10 発売へ。",
     history: [
+      {
+        at: "2026-12-03 19:00",
+        scene: "定時巡検（12-03 夜の部・実実行 19:00）",
+        items: [
+          "【結論】増分区間＝12-03 09:15（前回コミット 1fdd081 の実実行）〜12-03 19:00（日本時間 10:15〜20:00）。この区間に国内スマホの新作タイトル発表・事前登録開始・配信開始の一次告知はゼロ。条目は 280 のまま（新規 0／更新 2、いずれも据え置き側の本体レベル展開）。",
+          "【更新・据え置き①】『ドラゴンクエストモンスターズ4 枯れ木の国のビアンカ・フローラ』＝12-03 11:11、スクウェア・エニックスが本日発売（4Gamer）。Switch 2／Switch／PS5／Xbox Series X|S／PC で、Steam 版のみ 12-04。通常版はパッケージ 8,470 円／DL 7,700 円、マスターズ版 13,310／12,540 円、超マスターズ版 25,000 円。トム・ブラウンの CM ショート動画 2 本を公開、12-04 から一ノ瀬美空の「うごく！ざんねんなまもの事典 特別篇」全 4 本。日文正式名が判明したため title.jp を旧称から修正した。",
+          "【更新・据え置き②】『レイトン教授と蒸気の新世界』＝12-03、週刊ファミ通のクロスレビューが 8/8/8/8＝32/40（Nintendo Life）。街並みと QuizKnock 設計の謎解きの噛み合いを評価する一方、骨格が従来作の踏襲で新規性は乏しいと指摘。UI 改善（ノート、直接書き込み、段階式ヒント、コイン探知）も評価された。12-10 発売。",
+          "【見送り・稼働中】『モンスターハンターNow』シーズン 12（12-17 開幕）、『ぽこ あ ポケモン』拡張パス無料アプデ（12-09）、『ポケポケ』新拡張「銀海の伝説」（12-16）、『NIKKE』新バージョンは、いずれも本体在営タイトルの内容更新で条目を動かさない。",
+          "【見送り・資本境界】中国資本の多人協力アクション（12-03 10:00 初公開・PC／モバイル／コンソール）と中国資本の戦術 SRPG 新作、箱庭シミュレーションは資本の帰属により対象外。韓国資本の新作 CBT 2 件も口径どおり見送り。社名・作品名とも本記録には残さない。",
+          "【漏収核查】呪術廻戦・ブルーロック・鬼滅の刃・僕のヒーローアカデミア・薬屋のひとりごとを日英中で機械照合。日方主導の未収録スマホ新作はゼロで追加補収なし。",
+          "【期待榜】ファミ通 12-03 号（No.1974）の期待ランキングは、プラットフォーム別の内訳を一次源で確認できず mostWanted は asOf 2026-11-29 を据え置き。3 場連続の据え置きとなるため、次場で必ず再照合する。",
+          "【会社地図】新規会社・社名変更・本社移転・東京拠点の新設閉鎖・資本変動はいずれもなし。games の増減もゼロのため map.js は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で据え置き、meta.asOf も既に 2026-12-03。geo-check は 111 件で要確認 0 件（exit 0）。",
+          "【次場】12-05『雨のちハレ女』公式生放送、12-09『ラグナロク：アドベンチャーズ』開始、12-10『PROTOCOL: NOAH』『レイトン教授と蒸気の新世界』発売、12-15『桃源暗鬼 Crimson Inferno』、12-17『雨のちハレ女』配信。ファミ通期待榜の再照合を継続する。"
+        ]
+      },
       {
         at: "2026-12-03 09:00",
         scene: "定時巡検（12-03 朝の部・実実行 09:15）",
@@ -16852,23 +16870,6 @@ window.OBSERVATORY = {
           "【期待榜】ファミ通 12-03 号（No.1974）は発売されたが、期待ランキングのプラットフォーム別内訳を一次源で確認できず、mostWanted は asOf 2026-11-22 の整表を据え置き。次場で再照合する。",
           "【会社地図】新規会社・社名変更・本社移転・東京拠点の新設閉鎖はいずれもなし。FANTAG は本社住所の一次源（会社概要）を取得できていないため extra・地図とも追加せず。map.js は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で据え置き、meta.asOf のみ 2026-12-03 に更新。geo-check 111 件・要確認 0（exit 0）。",
           "【次場】12-09『ラグナロク：アドベンチャーズ』開始、12-10『PROTOCOL: NOAH』発売、12-15『桃源暗鬼 Crimson Inferno』、12-17『雨のちハレ女』。FANTAG の資本・住所の一次源確認を継続する。"
-        ]
-      },
-      {
-        at: "2026-12-02 19:00",
-        scene: "定時巡検（12-02 夜の部・実実行 19:00）",
-        items: [
-          "【結論】増分区間＝12-02 09:16（前回コミット 9c4b73c の実実行時刻）〜12-02 19:00（日本時間 10:16〜20:00）。この区間に国内スマホの新作タイトル発表・事前登録開始の一次告知はゼロ。条目は 279 のまま（新規 0／更新 3、3 本とも既存スマホの本体レベル展開）。",
-          "【更新・スマホ①】『雨のちハレ女』＝12-02 18:52、配信日が 2026-12-17 に決定（ゲームフリーク／4Gamer）。App Store・Google Play で事前予約を受付中。ジャンルは公式に「洗濯ゲーム」で、敵キャラとのバトル・パトロール・洗濯中のクイズという 3 画面を新規公開した。12-05 の公式生放送「ハレ女部ミーティング#2」でプレイ映像を初公開し、大森滋氏が出演する。",
-          "【更新・スマホ②】『僕のヒーローアカデミア ULTRA RUMBLE モバイル』＝12-02 19:51、バンダイナムコエンターテインメントが日本国内で本日リリース。8 チーム×3 人＝24 人のバトルロイヤルで、ローンチ記念ログインボーナスは 14 日で最大ガシャチケット 400 枚、記念ミッションは 2027-01-27 まで。家庭用・PC 版とのクロスプレイとデータ引き継ぎは非対応。",
-          "【更新・スマホ③】『ラグナロク：アドベンチャーズ』＝12-02 13:32、ガンホーが日本国内の正式サービス開始日を 2026-12-09 に決定。10-29 の延期（当初予定 11-04）から再設定され、Amazon ギフトカード抽選のカウントダウンキャンペーンを開始、事前登録特典に第 4 弾「ゆるだぼポリンジャージのレシピ」等を追加した。",
-          "【見送り・稼働中】稼働中タイトルの新章・楽曲追加・生放送告知・ガチャ・コラボ・セール（『刀剣乱舞ぱずぎり』第四章、『信長の野望 出陣』生放送、ポケモンの追加情報ほか）は、本体レベルの展開ではないため条目を動かさない。ポケモンの 23:00 発表も追加コンテンツの情報で、条目化の対象外とした。",
-          "【見送り・資本境界】カカオゲームズの新作 MMORPG（12-01 ティザー映像）は韓国資本。中国資本の各作（12 月配信のスローライフ、三国志 SLG、国漫 IP 系の対戦作など）は資本の帰属により対象外で、社名・作品名とも不記載。",
-          "【見送り・口径】ハンゲ『RE:チョコットランド（仮）』は新プロジェクト始動の告知のみで、機種・時期・内容が未公表のため条目化しない。オトメイト『神隷心中』（Nintendo Switch・乙女ゲーム）は公式サイトとキャスト PV が公開されたが、初出時期を一次源で確定できていないため本場は見送り、次場で確認する。",
-          "【漏収核查】呪術廻戦・ブルーロック・鬼滅の刃・僕のヒーローアカデミアの 4 IP を日英中で機械照合。日方主導の未収録スマホ新作はゼロで追加補収なし。『DIGIMON ALYSION』（11-24 世界 183 地域で配信）は既収録を確認した。",
-          "【期待榜】ファミ通の最新号は 12-03 発売のため本場は据え置き（asOf 11-29 の整表を維持）。",
-          "【会社地図】新規会社・社名変更・本社移転・東京拠点の新設閉鎖はいずれもなし。games の増減もゼロのため map.js は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で据え置き、meta.asOf も既に 2026-12-02。geo-check は 111 件で要確認 0 件（exit 0）。",
-          "【次場】『雨のちハレ女』12-05 生放送のプレイ映像、『ラグナロク：アドベンチャーズ』12-09 開始、『桃源暗鬼 Crimson Inferno』12-15 配信、12-03 のファミ通次号と『神隷心中』の初出確認を追う。"
         ]
       },
     ]
