@@ -24,7 +24,7 @@
 
 window.OBSERVATORY_MAP = {
   meta: {
-    asOf: "2026-12-03",
+    asOf: "2026-12-04",
     count: 101,
     onMap: 91,
     outsideTokyo: 10,
@@ -226,7 +226,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都豊島区東池袋3-1-4 サンシャインシティ文化会館ビル6F", pref: "東京都",
       lat: 35.727917, lng: 139.719849, hqLat: 35.727917, hqLng: 139.719849, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/idea-factory.png", games: 11,
+      logo: "assets/logo/idea-factory.png", games: 13,
       match: ["アイディアファクトリー", "Idea Factory"],
       top: {"t":"薄桜鬼","b":"ブランド「オトメイト」最大のヒット"},
       eq: [
