@@ -352,7 +352,7 @@ window.OBSERVATORY_MAP = {
       lat: 35.658768, lng: 139.731949, hqLat: 35.658768, hqLng: 139.731949, precision: "block",
       officeKind: "hq", officeLabel: "本社",
       logo: "assets/logo/wfs.ico", games: 2,
-      match: ["株式会社WFS（ライトフライヤースタジオ）"],
+      match: ["ライトフライヤースタジオ", "WFS"],
       top: {"t":"ヘブンバーンズレッド","b":"同社の直近最大級ヒット（開発は Key との共同）"},
       eq: [
         {"rel":"parent","name":"グリー","pct":"100%"},
@@ -643,8 +643,8 @@ window.OBSERVATORY_MAP = {
       addr: "東京都文京区音羽2-12-21", pref: "東京都",
       lat: 35.717751, lng: 139.727936, hqLat: 35.717751, hqLng: 139.727936, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/kodansha.png", games: 2,
-      match: ["株式会社講談社（講談社ゲームラボ）"],
+      logo: "assets/logo/kodansha.png", games: 4,
+      match: ["講談社ゲームラボ", "講談社ゲームクリエイターズラボ"],
       top: null,
       eq: [
         {"rel":"parent","name":"講談社","pct":"100%（社内レーベル）"},
