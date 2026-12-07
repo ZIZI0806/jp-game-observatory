@@ -24,7 +24,7 @@
 
 window.OBSERVATORY_MAP = {
   meta: {
-    asOf: "2026-12-04",
+    asOf: "2026-12-07",
     count: 101,
     onMap: 91,
     outsideTokyo: 10,
@@ -254,7 +254,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都千代田区丸の内1-11-1 パシフィックセンチュリープレイス丸の内", pref: "東京都",
       lat: 35.678143, lng: 139.766647, hqLat: 35.678143, hqLng: 139.766647, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/gungho.ico", games: 4,
+      logo: "assets/logo/gungho.ico", games: 6,
       match: ["ガンホー", "GungHo"],
       top: {"t":"パズル&ドラゴンズ","b":"2013 年に世界初の年商 10 億ドル超スマホゲーム"},
       eq: [
@@ -920,7 +920,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都千代田区神田錦町2-4 ダヴィンチ小川町5F", pref: "東京都",
       lat: 35.693901, lng: 139.763351, hqLat: 35.693901, hqLng: 139.763351, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/plott.png", games: 1,
+      logo: "assets/logo/plott.png", games: 2,
       match: ["Plott"],
       top: null,
       eq: [
@@ -1373,7 +1373,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都文京区湯島3-14-8 加田湯島ビル5F", pref: "東京都",
       lat: 35.705132, lng: 139.76973, hqLat: 35.705132, hqLng: 139.76973, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: null, games: 4,
+      logo: null, games: 5,
       match: ["ウォーカー", "MukashiGames", "昔ゲームス"],
       top: {"t":"まるまれ！ダンゴロ","b":"ゲームブランド MukashiGames の最新第 4 作（2026-11-19 配信）"},
       eq: [

@@ -16,9 +16,9 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-04T19:05:00+08:00",
-    edition: "2026-12-04",
-    window: "2026-10-04 ~ 2026-12-04（滚动最近 2 个月）",
+    updatedAt: "2026-12-07T16:43:00+08:00",
+    edition: "2026-12-07",
+    window: "2026-10-07 ~ 2026-12-07（滚动最近 2 个月）",
     sources: [
       { name: "Famitsu (週刊ファミ通)", url: "https://www.famitsu.com/" },
       { name: "AppBank ゲーム", url: "https://www.appbank.net/category/game" },
@@ -16834,6 +16834,374 @@ window.OBSERVATORY = {
         ]
       },
       tags: ["手游", "AI", "UGC", "新規配信", "オリジナルIP"]
+    },
+    {
+      id: "mikucolle-remarge",
+      company: "クリプトン・フューチャー・メディア",
+      companyJp: "クリプトン・フューチャー・メディア株式会社",
+      bucket: "update",
+      platformClass: "mobile",
+      announceDate: "2026-12（配信日 12-10）",
+      capturedAt: "2026-12-07",
+      title: {
+        jp: "初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge",
+        cn: "初音未来 GRAPHY COLLECTION 谜之音乐彗星 Re:Merge（官方繁中译名，简中未公布）",
+        en: "Hatsune Miku Graphy Collection: Nazo no Ongaku Suisei Re:Merge"
+      },
+      genre: "パズル（基本無料＋アイテム課金）",
+      platforms: ["iOS", "Android"],
+      release: "2026-12-10（予定）",
+      releasePrecision: "日",
+      summary: "クリプトン・フューチャー・メディア于 2026-07-22 公布、2026-08-27 开放日本区 App Store／Google Play 事前登録的初音未来新作益智游戏，是 2014 年 10 月由 COLOPL 配信、2020-06-30 结束服务的《初音ミク ぐらふぃコレクション なぞの音楽すい星》时隔六年以「Re:Merge」名义的重启。六位 Piapro 角色（初音ミク、鏡音リン、鏡音レン、巡音ルカ、MEIKO、KAITO）与神秘伙伴 Melopy 一同巡游宇宙各行星：谜之彗星令各行星的「音」碎裂，玩家通过益智关卡制作道具、完成居民心愿，逐步修复受损的乐曲并解锁原创剧情。主题曲『Mystery』由のぼる↑ 创作，主视觉由紅茶マジ太郎 绘制，通关可获得插画卡。ファミ通 12 月配信ラインナップ将配信日列为 12-10。",
+      highlight: "【12-10 配信予定】クリプトン・フューチャー・メディアの『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』が、ファミ通の 12 月配信ラインナップで 12-10 配信予定として掲載された。　2014 年版のサービス終了（2020-06-30）から 6 年ぶりの復活で、事前登録は 08-27 から日本国内のみ受付。公式サイトの表記は現在も「2026 年秋 配信予定」のままで、配信日は公式一次源では未確定。",
+      mobile: {
+        status: "配信予定（2026-12-10）",
+        os: ["iOS", "Android"],
+        monetization: "基本無料（一部有料アイテムあり）",
+        preReg: {
+          open: true,
+          since: "2026-08-27",
+          reward: "公式に達成報酬の段階設定は告知されていない（App Store／Google Play の予約受付のみ）"
+        },
+        developer: "クリプトン・フューチャー・メディア株式会社（開発体制は公表されていない）",
+        publisher: "クリプトン・フューチャー・メディア株式会社",
+        region: "日本（国内向け。海外展開は未発表）",
+        distribution: "App Store / Google Play（日本）",
+        payment: [],
+        ipSource: "ピアプロキャラクターズ（クリプトン・フューチャー・メディアが展開する初音ミク／鏡音リン・鏡音レン／巡音ルカ／MEIKO／KAITO）。漫画・アニメ原作ではなく同社の自社 IP",
+        series: "『初音ミク ぐらふぃコレクション なぞの音楽すい星』（2014 年 10 月に COLOPL が配信、2020-06-30 サービス終了）の系譜で、同シリーズ 6 年ぶりの新作",
+        features: [
+          "惑星ごとのパズルステージでアイテムを作り、住民の願いを叶えて物語を進める",
+          "パズルを進めると壊れた「音」が修復され、各惑星のオリジナル楽曲が解放される",
+          "テーマソング『Mystery』はのぼる↑ が書き下ろし、メインビジュアルは紅茶マジ太郎 が担当",
+          "クリア報酬としてピアプロキャラクターズのイラストカードを集められる",
+          "初音ミク・鏡音リン・鏡音レン・巡音ルカ・MEIKO・KAITO の 6 名に加え、不思議な仲間 Melopy が登場"
+        ],
+        synopsis: "北方の大地に突如現れた「謎の彗星」の影響で、宇宙の各惑星の大切な「音」が粉々に壊れてしまう。初音ミクたちピアプロキャラクターズ 6 人と不思議な仲間 Melopy は、失われた音を取り戻すため惑星を巡る旅に出る。旅先で住民の悩みを解決するうちに、思わぬトラブルに巻き込まれていく。",
+        cast: "公式発表なし（ピアプロキャラクターズ 6 名が登場）"
+      },
+      news: [
+        { source: "ファミ通（2026-12-06 12月配信スマホ新作まとめ・配信日 12-10／発売 クリプトン・フューチャー・メディア）", url: "https://www.famitsu.com/article/202612/95797" },
+        { source: "クリプトン・フューチャー・メディア 公式作品ページ", url: "https://www.crypton.co.jp/games/mikucolle/" },
+        { source: "XOKURA（2026-08-27 事前登録開始・ジャンルと登場キャラクター）", url: "https://xokura.com/news/hatsune-miku-graphy-collection-pre-registration" },
+        { source: "GNN 巴哈姆特（2026-08-27 繁中報道・世界観と主題歌）", url: "https://gnn.gamer.com.tw/detail.php?sn=310533" }
+      ],
+      videos: [
+        { label: "公式作品ページ（ティザー・最新情報）", platform: "官方站", url: "https://www.crypton.co.jp/games/mikucolle/" },
+        { label: "App Store 予約ページ（スクリーンショット・紹介映像）", platform: "App Store", url: "https://apps.apple.com/jp/app/id6756639889" }
+      ],
+      hype: {
+        score: 58,
+        signals: [
+          "初音ミク／ピアプロキャラクターズという国内最強クラスのキャラクター IP で、事前登録は開始直後から国内メディアに波及した",
+          "2014 年版の運営終了（2020-06-30）から 6 年ぶりの復活という文脈で、日英中のゲーム媒体が一斉に報道",
+          "クリプトンが自社パブリッシングで携帯ゲームに再参入する事例で、IP ホルダー直営として注目度が高い",
+          "一方で配信日は公式一次源で未確定のままで、事前登録の達成報酬も未告知。直前情報の薄さから期待度は中位に置いた"
+        ]
+      },
+      tags: ["手游", "パズル", "初音ミク", "クリプトン", "復活", "事前登録中"]
+    },
+    {
+      id: "karekore-mirror-rush",
+      company: "Plott",
+      companyJp: "株式会社Plott（Plott Games）",
+      bucket: "update",
+      platformClass: "mobile",
+      announceDate: "2026-12（配信時期 12月上旬）",
+      capturedAt: "2026-12-07",
+      title: {
+        jp: "混血のカレコレ ミラーラッシュ",
+        cn: "混血のカレコレ ミラーラッシュ（官方简中未公布）",
+        en: "Karekore of Mixed Blood: Mirror Rush"
+      },
+      genre: "タワーディフェンス RPG（基本無料＋アイテム課金）",
+      platforms: ["iOS", "Android"],
+      release: "2026年12月上旬（予定）",
+      releasePrecision: "期",
+      summary: "株式会社Plott 于 2026-08-14 开放日本区事前登録的自家 YouTube 短篇动画《混血のカレコレ》首款手机游戏，类型为放置型塔防 RPG。官方站点现标注「12 月上旬 リリース予定」，海外媒体此前报道的原定配信日为 2026-10-14，时间已后移。玩家以カゲチヨ、ヒサメ、シディ 等「カレコレ屋」成员编成队伍，角色自动攻击＋点击集中攻击，技能槽满即可一发释放必杀；素材靠放置累积，用于强化数值与技能，育成会解锁新语音与立绘。官方已公开第 1、2 弹 PV，事前登録 5,000 人达成即向全员发放 1,500 钻石（5 连份）。原作动画频道订阅超过 300 万，这是该 IP 首次游戏化。",
+      highlight: "【配信時期が 12 月上旬へ後退】Plott の『混血のカレコレ ミラーラッシュ』は海外メディアが 10-14 配信予定と報じていたが、公式サイトの表記は「12 月上旬 リリース予定」に変わっている（ファミ通の 12 月配信ラインナップも「12 月上旬」）。　事前登録は 08-14 から受付中で、5,000 人達成でダイヤ 1,500 個を全員配布。チャンネル登録 300 万人超の YouTube アニメ IP の初ゲーム化。",
+      mobile: {
+        status: "配信予定（2026年12月上旬）",
+        os: ["iOS", "Android"],
+        monetization: "基本プレイ無料（アイテム課金）",
+        preReg: {
+          open: true,
+          since: "2026-08-14",
+          reward: "事前登録 5,000 人達成でダイヤ 1,500 個（5 連分）を全員にプレゼント"
+        },
+        developer: "株式会社Plott",
+        publisher: "株式会社Plott",
+        region: "日本",
+        distribution: "App Store / Google Play（日本）",
+        payment: [],
+        ipSource: "YouTube ショートアニメ『混血のカレコレ』（原作：比企能博／企画・製作：株式会社Plott）。チャンネル登録者 300 万人超で、シリーズ初のスマートフォンゲーム化",
+        series: "『混血のカレコレ』（2019 年開始のショートアニメ。コミカライズ・ノベライズも展開する Plott の主力 IP）",
+        features: [
+          "カゲチヨたちの自動攻撃と、タップで敵を集中攻撃するシンプル操作の放置系タワーディフェンス",
+          "スキルゲージを溜めてワンタップで必殺スキルを発動するカットイン演出",
+          "放置で集めた素材を使ったステータス・スキル強化。育成で新ボイスやイラストが解放される",
+          "ゲームオリジナルストーリーとして、鏡の世界に囚われたカゲチヨたちの脱出劇を収録",
+          "カゲチヨ・ヒサメ・シディら 16 名のキャラクターが登場し、編成でステージを攻略する"
+        ],
+        synopsis: "鏡の世界に囚われたカゲチヨたちカレコレ屋の面々が、元の世界へ戻るため押し寄せる敵の大群と戦う。カゲチヨ、ヒサメ、シディをはじめ仲間たちを育てて編成を整え、より上のステージを目指す。",
+        cast: "公式発表なし"
+      },
+      news: [
+        { source: "公式サイト（混血のカレコレ ミラーラッシュ・PV とアプリ情報）", url: "https://karemirajp.karekore.net/game/" },
+        { source: "ファミ通（2026-12-06 12月配信スマホ新作まとめ・12月上旬／発売 Plott）", url: "https://www.famitsu.com/article/202612/95797" },
+        { source: "BBG News（事前登録開始と当初の配信予定日・Plott の発表として報道）", url: "https://bbg-news.com/karekore-of-mixed-blood-mirror-rush-lets-you-train-kagechiyo-and-battle-endless-enemy-waves-pre-registration-is-live-on-mobile-in-japan" },
+        { source: "公式 X（@karemiraJP／公式サイトに記載のアカウント）", url: "https://x.com/karemiraJP" }
+      ],
+      videos: [
+        { label: "公式 PV 第 1 弾", platform: "YouTube", url: "https://www.youtube.com/watch?v=qOx4oW762wA" },
+        { label: "公式 PV 第 2 弾", platform: "YouTube", url: "https://www.youtube.com/watch?v=pKtOyttZvcQ" },
+        { label: "公式サイト（ゲーム内容・キャラクター）", platform: "官方站", url: "https://karemirajp.karekore.net/game/" }
+      ],
+      hype: {
+        score: 54,
+        signals: [
+          "原作 YouTube チャンネルは登録者 300 万人超、シリーズ初のゲーム化として IP ファンの母数がある",
+          "事前登録は 08-14 開始で 5,000 人達成報酬（ダイヤ 1,500 個）を設定。大規模な広告展開は確認できない",
+          "PV 第 1 弾・第 2 弾を公式サイトで公開し、放送系 IP のゲーム化としては映像露出が手厚い",
+          "配信時期が 10 月中旬から 12 月上旬へ後退しており、直前情報の不確実性を差し引いて評価した"
+        ]
+      },
+      tags: ["手游", "タワーディフェンス", "Plott", "YouTube IP", "事前登録中"]
+    },
+    {
+      id: "ginji-chahan-do",
+      company: "FANY",
+      companyJp: "株式会社FANY（FANY GAMES）",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-04（配信開始）",
+      capturedAt: "2026-12-07",
+      title: {
+        jp: "銀次チャーハン道 -益々荘おもてなし生活-",
+        cn: "银次炒饭道 -益益庄的待客生活-（官方简中未公布）",
+        en: "Ginji Chahan Do: Masumasuso Omotenashi Seikatsu"
+      },
+      genre: "料理育成ゲーム（基本無料＋アイテム課金＋広告）",
+      platforms: ["iOS", "Android"],
+      release: "2026-12-04（配信開始）",
+      releasePrecision: "日",
+      summary: "株式会社FANY 于 2026-12-04 在 App Store／Google Play 上线并同日开始配信的料理育成游戏，取材自 YouTube 频道「それいけ益々荘」（カゲヤマ・益田康平 老家作为艺人合租屋的企划）中的招牌内容「銀次チャーハン」，相关视频累计播放已超过 220 万次。玩法把炒饭的三个工序（油ならし、火力、鍋振り）拆成点击与滑动操作，做好的炒饭喂给益田，体重与外形会随之变化。收录 47 种炒饭图鉴、益田真实反应收集、銀次换装与房间布置等收集养成要素，相席スタート・山添寛 与 ドンデコルテ・小橋共作 也作为角色登场。基本免费＋道具收费＋广告，iOS 仅支持 iPhone，配信区域为日本。开发由株式会社ファクトリー负责，FANY GAMES 监修。",
+      highlight: "【12-04 配信開始】FANY が YouTube チャンネル「それいけ益々荘」の「銀次チャーハン」を題材にした料理育成ゲーム『銀次チャーハン道 -益々荘おもてなし生活-』を 12-04 に配信開始（AppBank 12-07 報道）。　基本無料＋アイテム課金＋広告、iOS（iPhone のみ）／Android、開発は株式会社ファクトリー。配信記念で 12-11 23:59 までゲーム内アイテム「銀のネギ油」3 本を全員配布。",
+      mobile: {
+        status: "正式サービス中",
+        os: ["iOS", "Android"],
+        monetization: "基本プレイ無料（アイテム課金＋アプリ内広告あり）",
+        preReg: {
+          open: false,
+          since: "事前登録なし（発表と同日に配信開始）",
+          reward: "該当なし（配信記念キャンペーンとして 12-04〜12-11 23:59 にゲーム内アイテム「銀のネギ油」3 本を全員配布）"
+        },
+        developer: "株式会社ファクトリー（監修：FANY GAMES）",
+        publisher: "株式会社FANY",
+        region: "日本",
+        distribution: "App Store（iPhone） / Google Play（日本）",
+        payment: [],
+        ipSource: "YouTube チャンネル「それいけ益々荘」の企画「銀次チャーハン」（ドンデコルテ・渡辺銀次）。FANY が動画発の企画をゲーム化した自社 IP 作品",
+        series: "『それいけ益々荘』（カゲヤマ・益田康平 の実家を舞台にした芸人シェアハウス企画。チャンネル登録者数は非公開）",
+        features: [
+          "油ならし・火力・鍋振りの 3 工程をタップとスワイプで再現する料理アクション",
+          "完成したチャーハンを益田に食べさせると体重が増え、姿が変化する育成要素",
+          "全 47 品のチャーハン図鑑、益田のリアクション集め、銀次の着せかえ、部屋の飾りつけ",
+          "同居人の山添寛に加え、小橋共作が特別ゲストとして登場する",
+          "アプリ内から FANY Mall の物販ページ（銀のネギ油）へ遷移できる"
+        ],
+        synopsis: "芸人たちが暮らすシェアハウス「益々荘」を舞台に、渡辺銀次がふるまうチャーハンを作って住人をもてなす料理育成ゲーム。プレイヤーは炒飯の工程をこなし、食べた益田の体重と見た目を変化させながら、図鑑とリアクションの収集を進める。",
+        cast: "渡辺銀次（ドンデコルテ）／益田康平（カゲヤマ）／山添寛（相席スタート）／小橋共作（ドンデコルテ）"
+      },
+      news: [
+        { source: "AppBank（2026-12-07 配信開始・開発は株式会社ファクトリー／配信記念キャンペーン）", url: "https://www.appbank.net/2026/12/07/game/3191885.php" },
+        { source: "App Store（銀次チャーハン道 -益々荘おもてなし生活-）", url: "https://apps.apple.com/jp/app/id6831483491" },
+        { source: "Google Play（jp.co.fany.masumasusou）", url: "https://play.google.com/store/apps/details?id=jp.co.fany.masumasusou" }
+      ],
+      videos: [
+        { label: "Google Play ストアページ（紹介映像・スクリーンショット）", platform: "Google Play", url: "https://play.google.com/store/apps/details?id=jp.co.fany.masumasusou" },
+        { label: "YouTube「それいけ益々荘」公式チャンネル（原作企画）", platform: "YouTube", url: "https://www.youtube.com/channel/UCIJ39akbejm4YBX-XyZv-9Q" }
+      ],
+      hype: {
+        score: 41,
+        signals: [
+          "原作「銀次チャーハン」の関連動画は累計 220 万回再生で、芸人ファン層に届く企画力がある",
+          "発表と同日に配信を開始する事前登録なしの直配信型で、事前の話題形成はほぼない",
+          "4Gamer・ファミ通は未報道で、AppBank が実質的な一次報道。国内メディア露出は小さい",
+          "料理工程を触って再現する操作系と図鑑・着せかえの収集要素で、カジュアル層向けに設計されている"
+        ]
+      },
+      tags: ["手游", "料理", "FANY", "YouTube IP", "新規配信", "正式サービス中"]
+    },
+    {
+      id: "danchi-denki-tantei",
+      company: "ウォーカー（MukashiGames）",
+      companyJp: "株式会社ウォーカー",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-11-29（配信開始）",
+      capturedAt: "2026-12-07",
+      title: {
+        jp: "団地でんき探偵",
+        cn: "团地电气侦探（官方简中未公布）",
+        en: "Danchi Denki Tantei"
+      },
+      genre: "配線パズル＋ミステリー ADV（基本無料＋広告）",
+      platforms: ["iOS"],
+      release: "2026-11-29（配信開始）",
+      releasePrecision: "日",
+      summary: "株式会社ウォーカー 旗下游戏品牌 MukashiGames 的第 5 作，2026-11-29 起在 App Store（iOS 15.0 以上）配信，12-04 由公司对外发表。类型为配线解谜＋推理 ADV：舞台是筑 50 年的「ひばり台団地」，某个冬夜整栋停电，管理会社以「配线老旧有起火风险」为由通知住户拆迁；见习电工ひかる回到祖母居住的这栋楼，发现祖母房内墙中的电线没有任何烧痕，于是逐户恢复照明、追查停电真因。玩法是旋转格子的配线接通分电盘与家电，需遵守每户「被炉与微波炉要分接不同回路」之类的要求，用步数越少评价越高，卡关可用「検電器」提示一格。全 32 户（一号棟 20 户 5 章＋二号棟 12 户 4 章），章末用「推理ボード」把线索连到结论。基本免费（含广告），无广告通行证 480 日元买断、検電器 5 支 160 日元，不付费也能玩完全部内容。",
+      highlight: "【11-29 配信開始・12-04 発表】ウォーカー（MukashiGames）の第 5 作『団地でんき探偵』が App Store で配信中。　配線パズルで団地の明かりを戻しながら停電の真相を追う推理 ADV で、全 32 室。基本無料＋広告、480 円の広告なしパスあり。同ブランドは 10-10 から 11-19 までに 4 本を配信しており、本作が 5 本目にあたる。",
+      mobile: {
+        status: "正式サービス中",
+        os: ["iOS"],
+        monetization: "基本無料（広告あり）。広告なしパス 480 円（買い切り）、検電器 5 本セット 160 円",
+        preReg: {
+          open: false,
+          since: "事前登録なし（発表前に配信開始）",
+          reward: "該当なし"
+        },
+        developer: "株式会社ウォーカー（MukashiGames）",
+        publisher: "株式会社ウォーカー",
+        region: "日本",
+        distribution: "App Store（iOS 15.0 以上）",
+        payment: [],
+        ipSource: "オリジナル IP（MukashiGames の新規企画）",
+        series: "MukashiGames の第 5 作（2026-10 のブランド立ち上げから 6 週間で 4 本を配信した同ブランドの最新作）",
+        features: [
+          "マスを回して配線をつなぐ配線パズル。系統ごとの容量を超えるとブレーカーが落ちる",
+          "住人の希望（被炉と電子レンジは別系統になど）を守る制約付きのステージ設計",
+          "少ない手数で解くほど星が増え、行き詰まったときは「検電器」で 1 マスだけ正解を教えてくれる",
+          "明かりが戻ると住人の語りが解放され、停電の夜の手がかりが部屋ごとに 1 つ手に入る",
+          "章末の「推理ボード」で手がかりカードを結論につなぎ、通電させて推理を検証する",
+          "一号棟 20 室・全 5 章に加え、二号棟 12 室・全 4 章と総点検モードを収録"
+        ],
+        synopsis: "築 50 年の団地「ひばり台団地」が冬のある夜に全域停電し、管理会社は配線の老朽化を理由に取り壊しを通知する。電気工事士見習いのひかるは、祖母の部屋の壁内の配線に焼けた痕が一つもないことに気づき、一部屋ずつ明かりを戻しながら本当の原因を探りはじめる。",
+        cast: "公式発表なし"
+      },
+      news: [
+        { source: "AppBank（2026-12-06 配信中の報道・全 32 部屋／価格と課金体系）", url: "https://www.appbank.net/2026/12/06/game/3191367.php" },
+        { source: "App Store（団地でんき探偵）", url: "https://apps.apple.com/jp/app/id6836759487" },
+        { source: "MukashiGames 公式サイト（株式会社ウォーカー）", url: "https://mukashigames.walker.co.jp" }
+      ],
+      videos: [
+        { label: "App Store ストアページ（スクリーンショット・紹介映像）", platform: "App Store", url: "https://apps.apple.com/jp/app/id6836759487" },
+        { label: "MukashiGames 公式サイト（ブランド作品一覧）", platform: "官方站", url: "https://mukashigames.walker.co.jp" }
+      ],
+      hype: {
+        score: 36,
+        signals: [
+          "配線パズルと推理 ADV を組み合わせた企画で、同ブランドの既存 4 作とは毛色が異なる",
+          "配信開始から 5 日後の 12-04 にようやく発表されており、初動の露出は小さい",
+          "AppBank のみが報じており、4Gamer・ファミ通は未報道",
+          "基本無料で全 32 室を最後まで遊べる設計のため、買い切りインディーより接触機会は広い"
+        ]
+      },
+      tags: ["手游", "パズル", "ミステリー", "インディー", "MukashiGames", "ウォーカー", "配信中"]
+    },
+    {
+      id: "ragnarok-new-world",
+      company: "GungHo Online Entertainment",
+      companyJp: "ガンホー・オンライン・エンターテイメント株式会社",
+      bucket: "new",
+      platformClass: "multi",
+      announceDate: "2026-12-04（第1回CBT「再結集」参加者募集開始）",
+      capturedAt: "2026-12-07",
+      title: {
+        jp: "ラグナロク：ニューワールド",
+        cn: "仙境传说：新世界（官方简中未公布）",
+        en: "Ragnarok: The New World"
+      },
+      genre: "MMORPG（基本無料＋一部有料アイテム）",
+      platforms: ["iOS", "Android", "PC"],
+      release: "2027年上半期（予定）",
+      releasePrecision: "期",
+      summary: "ガンホー・オンライン・エンターテイメント于 2026-11-13 发布、定于 2027 年上半年在日本国内提供服务的 MMORPG，对应 iOS／Android／PC，基本免费＋部分付费道具。这是《ラグナロクオンライン》系列首款无缝开放世界作品，海外以『Ragnarok: The New World』名义展开，日本国内由ガンホー负责发行与运营，IP 权利归 Gravity 与 Lee MyoungJin（studio DTDS）。12-04 起招募第 1 回 CBT「再結集」参加者，测试期 12-16 10:00〜12-23 23:59，iOS／Android／PC 合计 1,000 名，测试数据不继承至正式服务。官方公开的画面显示有 8 系职业，玩法包含自由 Build、露店交易与 MVP Boss 战。",
+      highlight: "【12-04 CBT 応募開始】ガンホーが『ラグナロク：ニューワールド』の第 1 回 CBT「再結集」の参加募集を開始した。12-16 10:00〜12-23 23:59、iOS／Android／PC 合計 1,000 名で、応募締切は 12-15 18:00。　国内サービスは 2027 年上半期開始予定で、11-13 の発表から 3 週間で初のプレイ機会となる。",
+      mobile: {
+        status: "配信予定（2027年上半期）",
+        os: ["iOS", "Android", "PC"],
+        monetization: "基本プレイ無料（一部有料アイテムあり）",
+        preReg: {
+          open: false,
+          since: "公式発表なし（第 1 回 CBT の応募は 2026-12-04 12:00〜12-15 18:00）",
+          reward: "公式発表なし"
+        },
+        developer: "Gravity Co., Ltd. / Lee MyoungJin（studio DTDS）。日本国内の配信・運営はガンホー（開発体制の詳細は公表されていない）",
+        publisher: "ガンホー・オンライン・エンターテイメント株式会社",
+        region: "日本（国内サービス。海外では『Ragnarok: The New World』名義）",
+        distribution: "App Store / Google Play / PC（2027 年上半期予定）",
+        payment: [],
+        ipSource: "『ラグナロクオンライン』シリーズ（原作 IP は韓国 Gravity Co., Ltd. と Lee MyoungJin／studio DTDS）。ガンホーは日本国内のパブリッシングと運営を担当",
+        series: "『ラグナロクオンライン』（ガンホーが日本国内で長期運営）を筆頭に、『ラグナロク マスターズ』『ラグナロクX』『ラグナロク：アドベンチャーズ』など多数の派生作を持つシリーズ",
+        features: [
+          "シリーズ初となるシームレスなオープンワールドを採用",
+          "自由度の高いビルドと全 8 系統の職業",
+          "仲間と挑む MVP ボス戦、レアドロップ、露店システムなど『RO』の要素を継承",
+          "iOS／Android／PC のクロスプラットフォーム展開を予定",
+          "第 1 回 CBT は 12-16〜12-23 の 1,000 名規模。テストデータは正式サービスへ引き継がない"
+        ],
+        synopsis: "『ラグナロクオンライン』の遊びを、最新のグラフィックスとシームレスなオープンワールドで作り直した MMORPG。プレイヤーは自由なビルドでキャラクターを育て、露店で仲間と取引し、MVP ボスに挑む。シリーズ初の試みとして、広大な世界を継ぎ目なく歩ける設計になっている。",
+        cast: "公式発表なし"
+      },
+      news: [
+        { source: "AppBank（2026-12-06 第1回CBT 募集開始・日程と規模／基本情報）", url: "https://www.appbank.net/2026/12/06/game/3191054.php" },
+        { source: "ガンホー公式プレスリリース（2026-11-13 日本国内サービス提供決定・2027年上半期）", url: "https://www.gungho.co.jp/jp/news/ccjg5s0000000177.html" },
+        { source: "MMOHuts（GungHo announces Ragnarok: The New World for mobile and PC in Japan）", url: "https://mmohuts.com/news/gungho-announces-ragnarok-the-new-world-for-mobile-and-pc-in-japan" },
+        { source: "Game Industry Library（11-13 発表の内容・ガンホー会社概要）", url: "https://gameindustrylibrary.com/documents/open-world-mmorpg-for-smartphones-pc-ragnarok-new-world-release-in-japan-confirmed-for-the-first" }
+      ],
+      videos: [
+        { label: "第1回CBT「再結集」特設サイト（応募・テスト概要）", platform: "官方站", url: "https://gevents.ragnarokw.jp/roworldjpcbt1/" },
+        { label: "ガンホー公式 作品ページ（ラグナロク：ニューワールド）", platform: "官方站", url: "https://www.gungho.co.jp/jp/game/?anc_id=anc_newGame35" }
+      ],
+      hype: {
+        score: 72,
+        signals: [
+          "『ラグナロクオンライン』はガンホーが日本国内で 20 年以上運営してきた看板 IP で、既存ファンへの訴求が強い",
+          "シリーズ初のシームレスオープンワールドという設計転換で、日英の業界メディアが一斉に報道した",
+          "第 1 回 CBT は 1,000 名規模と小ぶりだが、応募締切 12-15 と正式サービス 2027 年上半期のロードマップが示されている",
+          "IP 権利は Gravity 側にあり、ガンホーは国内パブリッシャーという立場。開発主体が国内でない点は留意"
+        ]
+      },
+      tags: ["跨平台", "MMORPG", "ガンホー", "ラグナロク", "CBT", "2027年"]
+    },
+    {
+      id: "taskbar-and-dragons",
+      company: "GungHo Online Entertainment",
+      companyJp: "ガンホー・オンライン・エンターテイメント株式会社",
+      bucket: "new",
+      platformClass: "pc",
+      announceDate: "2026-12-07（配信日決定・ストアページ公開）",
+      capturedAt: "2026-12-07",
+      title: {
+        jp: "タスクバー＆ドラゴンズ",
+        cn: "任务栏与龙（官方简中未公布）",
+        en: "Taskbar & Dragons"
+      },
+      genre: "デスクトップ常駐型・放置ディフェンス（基本無料）",
+      platforms: ["PC (Steam)"],
+      release: "2026-12-23（早期アクセス。Steam ストア表記は 12-22）",
+      releasePrecision: "日",
+      summary: "ガンホー于 2026-12-07 宣布，桌面常驻型放置防御游戏『タスクバー＆ドラゴンズ』将于 2026-12-23 在 Steam 以抢先体验形式配信，同日开放 Steam 商店页与愿望单登录。作品让战斗在 Windows 任务栏上自动进行，不遮挡也不打扰 PC 作业；玩家通过掉落的蛋、合成与严格筛选组建最强怪物军团。Steam 商店页标注的类型为休闲／RPG／免费游玩／抢先体验，发行与开发均为 GungHo Online Entertainment，官方站为 tad.gungho.jp。Steam 商店页显示的发售日为 12-22（时区差），官方新闻稿写 12-23。",
+      highlight: "【12-07 配信日決定】ガンホーの Steam 向け常駐型放置ディフェンス『タスクバー＆ドラゴンズ』が 12-23 に早期アクセス配信決定、本日ストアページとウィッシュリスト登録を公開。　タスクバー上で戦闘が自動進行し、PC 作業を邪魔しない設計。基本無料で、開発・発売ともガンホー。",
+      news: [
+        { source: "ガンホー公式プレスリリース（2026-12-07 配信日決定・ウィッシュリスト受付開始）", url: "https://www.gungho.co.jp/jp/news/ccjg5s00000001a2.html" },
+        { source: "Steam ストアページ（タスクバー＆ドラゴンズ）", url: "https://store.steampowered.com/app/5099520/" }
+      ],
+      videos: [
+        { label: "Steam ストアページ（トレーラー・スクリーンショット）", platform: "Steam", url: "https://store.steampowered.com/app/5099520/" },
+        { label: "公式サイト（タスクバー＆ドラゴンズ）", platform: "官方站", url: "https://tad.gungho.jp/" }
+      ],
+      hype: {
+        score: 47,
+        signals: [
+          "タスクバー常駐という画面占有の小ささが差別化点で、作業用 PC との同居を狙う設計",
+          "基本無料＋早期アクセスで、12-23 という年末商戦の直前に配信を置いた",
+          "発表当日に Steam ストアページとウィッシュリストを同時公開し、導線を即時確保している",
+          "ガンホーの Steam 向けは『LET IT DIE』系などアクション寄りが中心で、放置系は新ジャンル"
+        ]
+      },
+      tags: ["PC", "Steam", "放置", "早期アクセス", "ガンホー", "2026年12月"]
     }
   ],
   /* ---------------------------------------------------------
@@ -16898,7 +17266,7 @@ window.OBSERVATORY = {
           { name: "株式会社コロプラ", short: "COLOPL", status: "covered", gameIds: ["active-cinema-rpg-369", "colopl-wiz-generation"] },
           { name: "株式会社MIXI", short: "MIXI", status: "watch" },
           { name: "株式会社ディー・エヌ・エー", short: "DeNA", status: "watch" },
-          { name: "ガンホー・オンライン・エンターテイメント株式会社", short: "GungHo", status: "covered", gameIds: ["blue-nova", "ninjala-2-uncharted-planet", "chit-chat-party", "ragnarok-adventures"] },
+          { name: "ガンホー・オンライン・エンターテイメント株式会社", short: "GungHo", status: "covered", gameIds: ["blue-nova", "ninjala-2-uncharted-planet", "chit-chat-party", "ragnarok-adventures", "ragnarok-new-world", "taskbar-and-dragons"] },
           { name: "KLab株式会社", short: "KLab", status: "covered", gameIds: ["mha-united-survival"], note: "『僕のヒーローアカデミア UNITED SURVIVAL』を gumi と共同開発（8/6 全世界配信）" },
           { name: "株式会社バンク・オブ・イノベーション", short: "Bank of Innovation", status: "watch" },
           { name: "ワンダープラネット株式会社", short: "WonderPlanet", status: "watch" },
@@ -16949,7 +17317,7 @@ window.OBSERVATORY = {
         { name: "株式会社集英社ゲームズ", short: "Shueisha Games", status: "covered", gameIds: ["unme", "jujutsu-kaisen-rumble-survivaton", "hoshin-engi-re-surrection", "atmosfar", "bakudo", "nightmare-operator"], note: "集英社のゲームパブリッシングブランド。新作『UN:Me』に加え、『呪術廻戦 RUMBLE: SURVIVATON』（開発：poncle）を 2027 年に発売延期。TGS2026 は 5 号館 05-C10 で両作の体験版を出展。2026-10-10 には、同ブランドが発行する空中サバイバル『ATMOSFAR』（開発：Apog Labs＝スウェーデン、PC 早期アクセス 2026-10-29 予定）を追記した" },
         { name: "BOUNTYKINDS SOLUTIONS INC.", short: "BOUNTYKINDS", status: "covered", gameIds: ["exe-arena"], note: "2022年設立。同名のブロックチェーンゲーム『Bountykinds』を運営。『EXE ARENA』は2026年10月リリース予定で TGS2025・2026 と2年連続出展（所在地・資本関係は未確認）" },
       { name: "CTW株式会社", short: "CTW", status: "covered", gameIds: ["shakugan-no-shana-blaze-edge", "scimagic-g123", "chiisana-mori-gochisouya"], note: "ダウンロード不要のブラウザゲームプラットフォーム「G123」を運営。アニメ IP を題材にした放置型 RPG を継続的に投入しており、9/14 に『灼眼のシャナ ブレイズエッジ』を 4 言語で同時配信開始。9/15 には G123 では珍しい自社オリジナル IP『サイマジック 魔法世界のバグ、科学で直します！』の事前登録を開始し、IP ライセンス依存からの脱却を試す" },
-      { name: "株式会社Plott", short: "Plott", status: "covered", gameIds: ["blackchannel-blaze-road"], note: "ゲームの企画・開発を手がけてきたスタジオが自社パブリッシングへ広げた事例。YouTube アニメ『ブラックチャンネル』（チャンネル登録者 130 万人超、小学館）の初のスマートフォンゲーム化を 9/14 に配信開始" },
+      { name: "株式会社Plott", short: "Plott", status: "covered", gameIds: ["blackchannel-blaze-road", "karekore-mirror-rush"], note: "ゲームの企画・開発を手がけてきたスタジオが自社パブリッシングへ広げた事例。YouTube アニメ『ブラックチャンネル』（チャンネル登録者 130 万人超、小学館）の初のスマートフォンゲーム化を 9/14 に配信開始" },
       { name: "株式会社KADOKAWA", short: "KADOKAWA", status: "covered", gameIds: ["konosuba-machisuba", "yushakei-game-of-the-goddess"], note: "指定 50 社には含まれないが、IP ホルダー自身が企画・配信を主導するスマホ新作『この素晴らしい世界に祝福を！～この愛すべき街に繁栄を！～』（まちすば、iOS・Android・PC／DMM GAMES）が窓内で発表されたため補充監視に追加。原作小説はシリーズ累計 1,000 万部超。2026-10-05 に発売時期が 2027 年 2 月へ延期された。 2026-10-10 には、同社が国内パブリッシングを担うスマホ新作『勇者刑に処す -Game of the GODDESS-』（開発：韓国の VIC GAME STUDIOS）を追記した。" },
         { name: "株式会社アートプレイ", short: "ArtPlay", status: "covered", gameIds: ["bloodstained-scarlet-engagement"], note: "『Bloodstained』シリーズを手がける五十嵐孝司（IGA）の開発スタジオ。発売は 505 Games が担当するが、IP と開発は日本側が主導しており、TGS2026 の Xbox 放送で新作のゲームプレイ映像が公開されたため補充監視に追加" },
         { name: "株式会社サンリオ（Sanrio Games）", short: "Sanrio Games", status: "covered", gameIds: ["hello-kitty-party-land", "sanrio-kawaii-me-live", "fragaria-memories-color-of-wishes"], focus: true, note: "国内最大级キャラクター IP ホルダーが 2026 年に立ち上げた自社ゲームブランド。外部ライセンスではなく自社で企画・開発を主導し、3 年で 10 タイトルを計画。家庭用『Hello Kitty パーティランド』とスマホ『Sanrio Kawaii Me Live!』『FRAGARIAMEMORIES Color of Wishes』の 3 作で TGS2026 に初出展した" },
@@ -16979,7 +17347,7 @@ window.OBSERVATORY = {
         { name: "株式会社DONUTS", short: "DONUTS", status: "covered", gameIds: ["girls-band-cry-first-riff"], note: "東京都渋谷区代々木（小田急サザンタワー）の非上場グループ。ゲーム事業として『暴走列伝 単車の虎』『D4DJ Groovy Mix』を自社運営し、ライブ配信アプリ「ミクチャ」やクラウド勤怠「ジョブカン」も展開する。東映アニメーションと共同で『ガールズバンドクライ First Riff』を企画・開発し、2026-11-03 に事前登録を開始したため補充監視に追加（本社住所・座標は同社プレスリリースの会社概要と国土地理院 API で確認済み）" },
         { name: "株式会社サイバード", short: "CYBIRD", status: "covered", gameIds: ["ikemen-series-15th", "luna-reverse"], note: "東京都品川区西五反田に本社を置く、モバイルを軸とした恋愛ゲーム／IP ライセンス企業。女性向けブランド「イケメンシリーズ」を自社で企画・運営し、累計会員数は全世界4,500万人。2026-11-07 にシリーズ15周年記念の新作アプリ（2027年内・App Store／Google Play）を発表し、同日にはアニプレックスと組んだ初のコンシューマータイトル『LunaReverse』（Nintendo Switch／Steam、発売はアニプレックス）も公表したため補充監視に追加。本社住所は同社「会社概要」、座標は国土地理院 住所検索 API で確認済み。資本関係は同社「会社概要」の財務報告方針がアエリア公式サイトへリンクされていることからアエリアグループと判断したが、登記ベースの出資比率は未確認" },
         { name: "株式会社ビーワークス（BEEWORKS GAMES）", short: "BEEWORKS", status: "covered", gameIds: ["bouken-yado-nameko-tei"], note: "『なめこ栽培キット』シリーズ（累計 3,800 万 DL 超）を自社で企画・開発・運営する国内パブリッシャー（本社：東京都港区高輪）。2026-11-27 19:00 に完全新作アプリ『冒険宿 なめこ亭 〜記憶を失いしなめことハラペコ冒険者たち〜』の事前登録を App Store／Google Play で開始し、2026 年 12 月のリリースを予定する" },
-        { name: "株式会社ウォーカー（MukashiGames）", short: "MukashiGames", status: "covered", gameIds: ["shakkin-maou-dungeon", "minarai-renkinjutsushi-zakka", "oni-noutore", "marumare-dangoro"], note: "2015 年設立の東京都文京区のシステム開発会社。2026-10 にゲームブランド「MukashiGames（昔ゲームス）」を立ち上げ、10-10 の第 1 作から 11-19 の第 4 作まで 6 週間で 4 本を配信した新規参入組" },
+        { name: "株式会社ウォーカー（MukashiGames）", short: "MukashiGames", status: "covered", gameIds: ["shakkin-maou-dungeon", "minarai-renkinjutsushi-zakka", "oni-noutore", "marumare-dangoro", "danchi-denki-tantei"], note: "2015 年設立の東京都文京区のシステム開発会社。2026-10 にゲームブランド「MukashiGames（昔ゲームス）」を立ち上げ、10-10 の第 1 作から 11-19 の第 4 作まで 6 週間で 4 本を配信した新規参入組" },
       ]
     }
   },
@@ -17047,8 +17415,27 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    headline: "12-04 夜の部：国内スマホの新規配信は大阪カスケードの AI ミニゲーム作成アプリ『JAMCADE』1 本のみ（12-03 発表分の補収）。据え置き側は『モンスターハンターワイルズ』Switch 2 版が本日発売。",
+    headline: "12-07 昼の部：前回から 3 日分をまとめて巡検、国内スマホ新作 4 本を補収——ミクコレ Re:Merge（12-10 配信）、カレミラ（12 月上旬へ後退）、銀次チャーハン道（12-04 配信）、団地でんき探偵（11-29 配信）。",
     history: [
+      {
+        at: "2026-12-07 16:43",
+        scene: "定時巡検（12-07 09:00 場・実実行 16:43／12-05・12-06 分を併せて追補）",
+        items: [
+          "【結論】増分区間＝12-04 19:16（前回コミット 85477da の実実行）〜12-07 16:43（日本時間 12-04 20:16〜12-07 17:43）。12-05・12-06 は本自动化が起動しておらず、実質 3 日分をまとめて巡検した。条目は 283 → 289（新規 6／更新 0）。内訳は純スマホ 4・跨平台 1・PC 1。",
+          "【新規・スマホ①】『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』＝クリプトン・フューチャー・メディア。2026-07-22 に発表、08-27 に日本国内で事前登録開始という経緯のため bucket は update。ファミ通の 12 月配信ラインナップで配信日 12-10 が示された。2014 年版（COLOPL 運営、2020-06-30 終了）から 6 年ぶりの復活で、公式サイトの表記はなお「2026 年秋」のまま。",
+          "【新規・スマホ②】『混血のカレコレ ミラーラッシュ』＝Plott。事前登録は 08-14 開始済み、海外メディアは当初 10-14 配信予定と報じていたが、公式サイトの表記が「12 月上旬 リリース予定」に後退しているため bucket は update。チャンネル登録 300 万人超の YouTube アニメ IP の初ゲーム化で、PV 第 1 弾・第 2 弾を公開済み。",
+          "【新規・スマホ③】『銀次チャーハン道 -益々荘おもてなし生活-』＝FANY。12-04 に発表と同日配信を開始（AppBank 12-07 報道）。開発は株式会社ファクトリー、監修 FANY GAMES。YouTube「それいけ益々荘」の企画「銀次チャーハン」（累計 220 万回再生超）のゲーム化で、炒飯の 3 工程をタップ／スワイプで再現する料理育成。基本無料＋アイテム課金＋広告、iOS は iPhone のみ。",
+          "【新規・スマホ④】『団地でんき探偵』＝ウォーカー（MukashiGames）の第 5 作。11-29 から App Store で配信、12-04 に発表。配線パズルで団地の明かりを戻しながら停電の真相を追う推理 ADV で全 32 室。直前 3 場が拾えていなかった国内単独タイトルの補収。",
+          "【新規・跨平台】『ラグナロク：ニューワールド』＝ガンホー。11-13 に 2027 年上半期の日本国内サービス提供を発表済みで、12-04 から第 1 回 CBT「再結集」の応募を開始（12-16 10:00〜12-23 23:59、iOS／Android／PC 合計 1,000 名、締切 12-15 18:00）。シリーズ初のシームレスオープンワールドで、8 系統の職業と露店・MVP ボス戦を継承する。IP 権利は Gravity 側、国内パブリッシングはガンホー。",
+          "【新規・PC】『タスクバー＆ドラゴンズ』＝ガンホー。12-07 に 12-23 の早期アクセス配信を決定し、Steam ストアページとウィッシュリストを同時公開。タスクバー上で戦闘が自動進行する常駐型の放置ディフェンスで、基本無料。",
+          "【見送り・資本境界】12-14 に世界同時配信されるオープンワールド探偵 ARPG（事前登録 3,000 万件超・リリース時刻が UTC+8 基準で、運営法人の資本構成を一次源で確定できず）、12-01 配信の中国資本パブリッシャーによる三国志ライセンス SLG、12-04 配信の中国資本のスローライフシムはいずれも対象外。香港法人発の戦国 SLG の CBT（12-05 開始）も登記住所ベースで対象外。社名・作品名とも本記録には残さない。",
+          "【見送り・口径】『Wardens of Avalon』（12-04 発表・2027-02-09 発売）は松竹ゲームズが販売を担当するが、開発はフランスの Runes Studio のため条目化しない。在営タイトルの新章・新モード（Pikmin Bloom「ひみつの洞窟」12-09、原神 Ver.7.3 12-16、ファイアーエムブレム 万紫千紅 DLC 第 2 弾 12-16、ぽこ あ ポケモン第 2 弾ほか）は本体レベル展開でないため不動。",
+          "【漏収核查】ファミ通の「12 月配信スマホ新作」まとめ（12-06）を軸に、4Gamer トップ 3 日分・AppBank 日付アーカイブ（12-05／12-06／12-07）・ファミ通トップを突き合わせた。結果、日方主導で未収録だった国内スマホ 4 本を検出し、すべて本場で条目化。3 日分を溜めた分、通常場より検出数が多い。",
+          "【期待榜】ファミ通期待ランキングのプラットフォーム別内訳を一次源で確認できず、mostWanted は asOf 2026-11-29 のまま据え置き（6 場連続）。",
+          "【会社地図】新規会社・社名変更・本社移転・東京拠点の新設閉鎖・資本変動はいずれもなし。条目増に伴い map.js の games を全社機械再計算（ガンホー 4→6、Plott 1→2、ウォーカー 4→5）。map.js は 101 社（hq 80／branch 11／out 10）で社数不変、meta.asOf を 2026-12-07 に更新。geo-check は 111 件で要確認 0 件（exit 0）。",
+          "【次場】12-09『ラグナロク：アドベンチャーズ』正式サービス開始、12-10『PROTOCOL: NOAH』『レイトン教授と蒸気の新世界』『ミクコレ Re:Merge』、12-15『桃源暗鬼 Crimson Inferno』、12-16『ラグナロク：ニューワールド』CBT 開始、12-17『雨のちハレ女』配信。"
+        ]
+      },
       {
         at: "2026-12-04 19:00",
         scene: "定時巡検（12-04 夜の部・実実行 19:05）",
@@ -17062,22 +17449,6 @@ window.OBSERVATORY = {
           "【期待榜】ファミ通の期待ランキングは 12-04 時点で 11-29 号（投票期間 11-11〜11-17）より新しい一次源を確認できず、mostWanted は asOf 2026-11-29 のまま 4 場連続の据え置き。12-04 に公開されたのは 11-23〜11-29 集計の売上ランキング（GTA VI が首位）で期待榜ではない。",
           "【会社地図】新規会社・社名変更・本社移転・東京拠点の新設閉鎖・資本変動はいずれもなし。新規条目 JAMCADE の発行元カスケードは 50 社リスト外の AI 事業者で、ゲーム専業の発行方ではないため extra・地図には加えない判断。games の社別件数に変動はなく map.js は 101 社（hq 80／branch 11／out 10）で据え置き、meta.asOf も既に 2026-12-04。geo-check は 111 件で要確認 0 件（exit 0）。",
           "【次場】12-05『雨のちハレ女』公式生放送（プレイ映像初公開）、12-09『ラグナロク：アドベンチャーズ』正式サービス開始、12-10『PROTOCOL: NOAH』『レイトン教授と蒸気の新世界』発売、12-15『桃源暗鬼 Crimson Inferno』、12-17『雨のちハレ女』配信。ファミ通期待榜の再照合を最優先で継続する。"
-        ]
-      },
-      {
-        at: "2026-12-04 09:00",
-        scene: "定時巡検（12-04 朝の部・実実行 09:16）",
-        items: [
-          "【結論】増分区間＝12-03 19:08（前回コミット 2611a96 の実実行）〜12-04 09:16（日本時間 12-03 20:08〜12-04 10:16）。この区間に国内スマホの新作タイトル発表・事前登録開始・配信開始の一次告知はゼロ。条目は 280 → 282（新規 2／更新 1、いずれも据え置き側）。",
-          "【新規・据え置き①】オトメイト（アイディアファクトリー）『神隷心中』＝12-02、Nintendo Switch 向け女性向け恋愛 ADV の公式サイトとキャスト発表 PV を公開。昼夜逆転の疑似世界で、怪物「虚玉」と戦う「神隷」と彼らを癒やす巫女を描く。攻略対象 6 人のキャストは福山潤・木村良平・佐藤拓也・梶原岳人・阿座上洋平・前野智昭。発売は 2027 年予定、通常版 8,580 円／特装版 10,780 円。2025-09 の「オトメイトパーティー2025」で初公開された企画のため bucket は update。",
-          "【新規・据え置き②】オトメイト『絢しき灯幻鏡のアリアス』＝12-02 の「オトメイト コネクト #05」で発売日 2027-05-27 が決定。Nintendo Switch 向け恋愛 ADV、通常版 8,580 円／特装版 10,780 円。攻略対象は石川界人・江口拓也・古川慎・小林千晃・土岐隼一。2026-09-13 の「オトメイトパーティー2026」で発表済みのため bucket は update。",
-          "【更新・据え置き】『Fate/EXTRA Record』＝12-04、体験版を 12-18 に配信すると発表（4Gamer 07:00・ファミ通）。冒頭から第 1 回戦の終わりまでをプレイでき、セーブデータは製品版へ引き継げる。製品版は 2027-01-28 発売予定。",
-          "【見送り・資本境界】12-03 に新作アクションを発表した中国資本のスタジオ、12-03 に CBT を開始した韓国資本 2 件（Smilegate 傘下スタジオ／WEBZEN）はいずれも資本の帰属により対象外。香港資本の戦国 SLG CBT（12-05 開始）も同様。社名・作品名とも本記録には残さない。",
-          "【見送り・口径】『アコルニア：ミラーワールド』は 12-04 に Switch 2／PS5 版の発売日 2027-03-04 が決定したが、開発はフランスの Splashteam で日本側は国内発売元のみのため条目化しない。Steam 早期アクセス開始の海外インディー、TGA 2026 での新情報予告も同様に見送り。在営タイトルの新拡張・新シーズン（ポケポケ「銀海の伝説」12-16、ぽこ あ ポケモン 12-09 無料アプデ、NIKKE 新 SSR ほか）は本体レベル展開でないため不動。",
-          "【漏収核查】AppBank 日付アーカイブ（12-03／12-04）・4Gamer トップ・ファミ通トップ・ファミ通App・PR TIMES「スマホゲーム」タグを目視。日方主導の未収録スマホ新作はゼロ。『僕のヒーローアカデミア ULTRA RUMBLE モバイル』（12-02 配信開始）は既収録で、AppBank の 12-04 記事は後追い報道。",
-          "【期待榜】ファミ通期待ランキングのプラットフォーム別内訳を一次源で確認できず、mostWanted は asOf 2026-11-29 のまま据え置き。",
-          "【会社地図】新規会社・社名変更・本社移転・東京拠点の新設閉鎖・資本変動はいずれもなし。条目増に伴い map.js の games を全社機械再計算し、アイディアファクトリー 11 → 13 のみ更新（他社ドリフト 0、既知ズレ 2 社は据え置き）。map.js は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）、meta.asOf を 2026-12-04 に更新。",
-          "【次場】12-05『雨のちハレ女』公式生放送、12-09『ラグナロク：アドベンチャーズ』正式サービス開始、12-10『PROTOCOL: NOAH』『レイトン教授と蒸気の新世界』発売、12-15『桃源暗鬼 Crimson Inferno』、12-17『雨のちハレ女』配信。ファミ通期待榜の再照合を継続する。"
         ]
       },
     ]
