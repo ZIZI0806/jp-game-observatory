@@ -1,7 +1,7 @@
 /* ============================================================
  * 日本ゲーム観測台 / Japan Game Observatory
  * 数据文件 — 由每日自动巡检任务维护
- * 最后更新: 2026-12-04
+ * 最后更新: 2026-12-07
  *
  * 数据结构:
  *   meta    — 元信息与数据源清单
@@ -16,7 +16,7 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-07T16:43:00+08:00",
+    updatedAt: "2026-12-07T19:00:00+08:00",
     edition: "2026-12-07",
     window: "2026-10-07 ~ 2026-12-07（滚动最近 2 个月）",
     sources: [
@@ -17202,6 +17202,203 @@ window.OBSERVATORY = {
         ]
       },
       tags: ["PC", "Steam", "放置", "早期アクセス", "ガンホー", "2026年12月"]
+    },
+    {
+      id: "laila-arcane-quarry",
+      company: "Code and DESIGN",
+      companyJp: "株式会社Code and DESIGN",
+      bucket: "new",
+      platformClass: "multi",
+      announceDate: "2026-12-05（iPhone・iPad 版配信／本体の Steam 版は 2026-11-05 発売）",
+      capturedAt: "2026-12-07",
+      title: {
+        jp: "ライラの魔晶鉱店",
+        cn: "莱拉的魔晶矿店（官方简中未公布，Steam 简中界面沿用英文名）",
+        en: "Laila's Arcane Quarry"
+      },
+      genre: "採掘×放置 RPG（インクリメンタル採掘／買い切り）",
+      platforms: [
+        "iOS",
+        "Android",
+        "PC"
+      ],
+      release: "2026-11-05（Steam）／2026-12-05（iPhone・iPad）／Android 版は配信中",
+      releasePrecision: "已发售",
+      summary: "株式会社 Code and DESIGN 的像素风采矿放置 RPG：Steam 版 2026-11-05 先行发售，iPhone・iPad 版 12-05 上线（与 Mac 通用购买），Android 版亦在配信。玩法是拖动画面上的魔法阵，阵内岩石各挂一把镐自动敲击，单次采矿 15 秒起，会心、连击、宝石、宝箱会让矿石整屏飞散。矿石精炼为「エッセンス」投入 88 节点研究树，解锁连锁雷击、黏岩炸药、等离子球、火炎瓶；装备为 12 把魔晶杖，每开新矿场可在 5 张契约卡中选 2。素材在工房做成 18 种魔道具，交付委托板订单换金币与口碑、提升店铺等级。全 9 处矿场由 6×6 扩至 12×12，机关各异；解锁「使い魔採掘隊」后关闭应用也能累积最多 8 小时收益。主线约 8 小时，买断制、无广告无内购（iOS 500 日元／Steam 420 日元／Android 470 日元），支持 11 种语言。",
+      highlight: "【12-05 iPhone・iPad 版配信／本体の Steam 版は 11-05 発売】Code and DESIGN の採掘×放置 RPG『ライラの魔晶鉱店』が iPhone・iPad と Mac の共通購入で配信開始、これで iOS／Android／Steam の 3 系統が出揃った。　魔法陣を指でなぞる 15 秒採掘、88 ノードの研究ツリー、9 採掘場・12 本の魔晶杖。買い切り 500 円（iOS）で広告もアプリ内課金もなし。同社にとって 10 月以降 4 本目の配信となる。",
+      mobile: {
+        status: "正式サービス中（2026-11-05 Steam 版発売／2026-12-05 iPhone・iPad 版配信）",
+        os: [
+          "iOS",
+          "Android"
+        ],
+        monetization: "買い切り（広告・アプリ内課金なし）：iPhone・iPad 500 円、Android 470 円、Steam 420 円。iPhone・iPad は Mac 版と共通購入",
+        preReg: {
+          open: false,
+          since: "事前登録なし（Steam 版 2026-11-05 発売後にモバイル版を順次配信）",
+          reward: "該当なし"
+        },
+        developer: "株式会社Code and DESIGN",
+        publisher: "株式会社Code and DESIGN",
+        region: "日本",
+        distribution: "App Store（iOS・iPadOS 15.0 以上）／Google Play／Steam",
+        payment: [],
+        ipSource: "オリジナル IP",
+        series: "Code and DESIGN の買い切り系タイトル（『URANUS — To Tomorrow's Sky —』『Pixel Invisible』『廻帰廊』に続く 4 本目）",
+        features: [
+          "魔法陣を指でなぞるだけで、範囲内の岩にツルハシが付いて自動で掘り進む 15 秒採掘",
+          "砕いた鉱石をエッセンスに精錬し、88 ノードの研究ツリーで連鎖雷・ダイナマイト・プラズマ球・火炎瓶を解放",
+          "性能と装備効果が異なる 12 本の魔晶杖と、新採掘場ごとに 5 枚から 2 枚を選ぶ「魔導契約」",
+          "工房で 18 種類の魔道具を作り、依頼掲示板へ納品してゴールドと評判、店のランクを上げる経営パート",
+          "6×6 から 12×12 まで広がる全 9 採掘場。使い魔採掘隊を解放すると閉じている間も最大 8 時間ぶん採掘"
+        ],
+        synopsis: "母から急に受け継いだ魔法店は、棚も空でお金もない。16 歳の魔導士見習いライラは、使い魔の猫ミィと一緒に素材を自分で掘り、魔道具を作って依頼に納品しながら店を立て直していく。",
+        cast: "公式発表なし"
+      },
+      news: [
+        {
+          source: "AppBank（2026-12-07 付・iPhone・iPad 版 12-05 配信と価格体系）",
+          url: "https://www.appbank.net/2026/12/07/game/3192420.php"
+        },
+        {
+          source: "App Store（ライラの魔晶鉱店 – 採掘×放置RPG）",
+          url: "https://apps.apple.com/jp/app/id6816263112"
+        },
+        {
+          source: "Steam ストア（Laila's Arcane Quarry／2026-11-05 発売）",
+          url: "https://store.steampowered.com/app/5480440/"
+        },
+        {
+          source: "Google Play（ライラの魔晶鉱店／Android 版）",
+          url: "https://play.google.com/store/apps/details?id=com.cad.lyla"
+        }
+      ],
+      videos: [
+        {
+          label: "Steam ストアページ（トレーラー 2 本）",
+          platform: "Steam",
+          url: "https://store.steampowered.com/app/5480440/"
+        },
+        {
+          label: "App Store ストアページ（スクリーンショット）",
+          platform: "App Store",
+          url: "https://apps.apple.com/jp/app/id6816263112"
+        }
+      ],
+      hype: {
+        score: 34,
+        signals: [
+          "同社は 10 月以降『URANUS — To Tomorrow's Sky —』『Pixel Invisible』『廻帰廊』に続く 4 本目で、告知は AppBank の単独報道にとどまる",
+          "Steam 発売から約 1 か月で iPhone・iPad／Mac の共通購入まで展開し、11 言語に対応している",
+          "買い切り・広告なし・アカウント登録不要の設計で、事前登録や達成報酬型のキャンペーンを持たない",
+          "ファミ通・4Gamer とも未報道で、国内の話題量は小さい"
+        ]
+      },
+      tags: [
+        "手游",
+        "跨平台",
+        "放置",
+        "採掘",
+        "買い切り",
+        "インディー",
+        "Code and DESIGN",
+        "配信中"
+      ]
+    },
+    {
+      id: "seikimatsu-gakkou",
+      company: "世紀末学校運営",
+      companyJp: "世紀末学校運営",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-05（App Store で予約受付開始・配信日 12-11 決定）",
+      capturedAt: "2026-12-07",
+      title: {
+        jp: "世紀末学校",
+        cn: "世纪末学校（官方简中未公布）",
+        en: "Seikimatsu Gakkou: School Defense vs. Zombies"
+      },
+      genre: "ゾンビ世界の廃校運営ローグライト（買い切り＋ステージ追加課金）",
+      platforms: [
+        "iOS"
+      ],
+      release: "2026-12-11（App Store／iPhone）",
+      releasePrecision: "日",
+      summary: "日本独立开发方「世紀末学校運営」的像素风僵尸塔防 Roguelite，2026-12-11 于 App Store（iPhone）上线，现开放预约。玩家在僵尸横行的世界里守住一所废校，按「每月从 3 张卡里选 1 张」推进：选卡强化学生与教室，卡面与房间搭配还能成立连携（如「忍術道場」放「手裏剣部」与「師範」触发「忍者コンビ」），一次拉高学力与经验。战斗为配置型自动战：前排学生挡住「歩くゾンビ」，后排击落「走るゾンビ」「飛ぶゾンビ」，守到冬季即过关。全 10 关，自「はじめの学校」经忍者隐居村、海底巨蛋学园、星见魔法学园、雪中寄宿舍、轨道站学园、勇者城塞学院、高原农业高校、赤月学园到「中央学園 本校」，每关有专属机关与 4 种僵尸，Boss 共 10 体，可招募学生与教师 42 人。第 1〜3 关免费，第 4〜10 关 580 日元一次性解锁，无广告。",
+      highlight: "【12-05 App Store 予約受付開始／12-11 配信】ゾンビに囲まれた学校を春から冬まで 1 年守り抜くローグライト『世紀末学校』が予約受付中。　毎月 3 択のカードで生徒を育て、前衛で歩くゾンビを止め後衛で走る・飛ぶゾンビを撃つ配置型の戦闘。全 10 ステージ・ボス 10 体・生徒と教師 42 人を収録し、1〜3 は無料、4〜10 を 580 円の 1 回購入で解放、広告なし。",
+      mobile: {
+        status: "事前登録受付中（2026-12-11 配信予定・App Store で予約注文を受付中）",
+        os: [
+          "iOS"
+        ],
+        monetization: "ステージ 1〜3 は無料、ステージ 4〜10 の解放に 580 円（1 回の購入）。広告なし",
+        preReg: {
+          open: true,
+          since: "2026-12-05（App Store の予約注文受付開始）",
+          reward: "予約特典の記載なし（配信日に自動で入手）"
+        },
+        developer: "世紀末学校運営",
+        publisher: "世紀末学校運営",
+        region: "日本",
+        distribution: "App Store（iPhone／iOS 16.4 以上）",
+        payment: [],
+        ipSource: "オリジナル IP",
+        series: "シリーズなし（単独作）",
+        features: [
+          "毎月 3 枚のカードから 1 枚を選び、生徒や教室を強化して春から冬までの 1 年を守り切るローグライト",
+          "カードと部屋の組み合わせでコンボが成立し、学力と経験値がまとめて伸びる（忍術道場×手裏剣部×師範など）",
+          "前衛が歩くゾンビを止め、後衛が走るゾンビと飛ぶゾンビを撃つ、配置ベースの自動戦闘",
+          "忍者の隠れ里から軌道ステーション、赤い月の学園まで、ギミックの異なる全 10 ステージと 10 体のボス",
+          "生徒と教師は 42 人。1〜3 は無料、4〜10 は 580 円の 1 回購入で解放、広告なし"
+        ],
+        synopsis: "ゾンビが溢れる世界で、閉鎖された学校を 1 年間守り抜く運営ローグライト。プレイヤーは毎月配られる 3 枚のカードから 1 枚を選び、生徒を教室に置いて育てながら、押し寄せるゾンビの群れを校門で受け止める。",
+        cast: "公式発表なし",
+        caution: "運営名義「世紀末学校運営」は法人格・資本構成が公式サイトに明記されておらず、日本語の公式サイトと App Store の日本向け予約ページ以外に一次源がない。国外資本の関与を示す情報は確認していないが、法人登記は未確認。"
+      },
+      news: [
+        {
+          source: "Anime News Network プレスリリース（2026-12-05・配信日 12-11 と予約受付開始）",
+          url: "https://m.animenewsnetwork.com/press-release/2026-12-05/seikimatsu-gakkou-a-school-defense-vs-zombies-roguelite-launches-december-11-on-iphone-pre-orders-/.244489"
+        },
+        {
+          source: "公式サイト（世紀末学校／10 ステージ・ボス・生徒と教師の一覧）",
+          url: "https://seikimatsu.appsagashi.com/"
+        },
+        {
+          source: "App Store（世紀末学校／予約注文）",
+          url: "https://apps.apple.com/jp/app/id6837569117"
+        }
+      ],
+      videos: [
+        {
+          label: "公式トレーラー（YouTube・プレスリリース掲載）",
+          platform: "YouTube",
+          url: "https://www.youtube.com/watch?v=B0VQPPUsIKk"
+        },
+        {
+          label: "公式サイト（PV 縦 34 秒・フルトレーラー 100 秒ほか計 6 本）",
+          platform: "官方站",
+          url: "https://seikimatsu.appsagashi.com/"
+        }
+      ],
+      hype: {
+        score: 30,
+        signals: [
+          "配信は 12-11 で、現時点は App Store の予約注文のみ。事前登録の達成報酬は告知されていない",
+          "国内メディアではプレスリリース（ANN 掲載）以外に報道が見当たらず、4Gamer・ファミ通とも未報道",
+          "全 10 ステージ・ボス 10 体・生徒と教師 42 人と内容量は確保し、580 円の買い切りで広告なし",
+          "「学校運営×ゾンビ×ローグライト」という企画の独自性は高いが、ソーシャル要素は持たない"
+        ]
+      },
+      tags: [
+        "手游",
+        "ローグライト",
+        "タワーディフェンス",
+        "ゾンビ",
+        "買い切り",
+        "インディー",
+        "配信予定"
+      ]
     }
   ],
   /* ---------------------------------------------------------
@@ -17356,20 +17553,20 @@ window.OBSERVATORY = {
    * D. 期待榜 — Famitsu 读者期待榜（2026-09-13 发表）
    * ------------------------------------------------------- */
   mostWanted: {
-    asOf: "2026-11-29",
-    source: "Famitsu 週刊ファミ通 読者期待榜（11-29 号・投票期間 2026-11-11〜11-17）",
-    url: "https://inkfallgame.com/famitsu-mostwanted-chart-nov-29-2026-metroid-ravenous-cracks-top-ten",
+    asOf: "2026-12-06",
+    source: "Famitsu 週刊ファミ通 読者期待榜（12-06 付・投票期間 2026-11-18〜11-24）",
+    url: "https://inkfallgame.com/xenoblade-genesis-hits-top-five-on-famitsu-wanted-chart",
     list: [
-      { rank: 1, title: "Pokemon Winds / Waves", platform: "NS2", votes: 684 },
-      { rank: 2, title: "Persona 6", platform: "PS5", votes: 488 },
-      { rank: 3, title: "Dragon Quest Monsters: The Withered World", platform: "NS2", votes: 482 },
-      { rank: 4, title: "Final Fantasy 7 Revelation", platform: "PS5", votes: 445 },
-      { rank: 5, title: "Persona 4 Revival", platform: "PS5", votes: 429 },
-      { rank: 6, title: "Resident Evil Veronica", platform: "PS5", votes: 217 },
-      { rank: 7, title: "Xenoblade Genesis", platform: "NS2", votes: 209 },
-      { rank: 8, title: "Metroid Ravenous", platform: "NS2", votes: 201 },
-      { rank: 9, title: "Professor Layton and the New World of Steam", platform: "NS2", votes: 198 },
-      { rank: 10, title: "Dragon Quest Monsters: The Withered World", platform: "NSW", votes: 186 },
+      { rank: 1, title: "Pokemon Winds / Waves", platform: "NS2", votes: 641 },
+      { rank: 2, title: "Persona 6", platform: "PS5", votes: 453 },
+      { rank: 3, title: "Persona 4 Revival", platform: "PS5", votes: 416 },
+      { rank: 4, title: "Final Fantasy 7 Revelation", platform: "PS5", votes: 387 },
+      { rank: 5, title: "Xenoblade Genesis", platform: "NS2", votes: 265 },
+      { rank: 6, title: "Professor Layton and the New World of Steam", platform: "NS2", votes: 233 },
+      { rank: 7, title: "Metroid Ravenous", platform: "NS2", votes: 212 },
+      { rank: 8, title: "Persona 6", platform: "NS2", votes: 201 },
+      { rank: 9, title: "Kirby and the World Beyond", platform: "NS2", votes: 180 },
+      { rank: 10, title: "Monster Hunter Wilds", platform: "NS2", votes: 164 }
     ]
   },
 
@@ -17415,8 +17612,23 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    headline: "12-07 昼の部：前回から 3 日分をまとめて巡検、国内スマホ新作 4 本を補収——ミクコレ Re:Merge（12-10 配信）、カレミラ（12 月上旬へ後退）、銀次チャーハン道（12-04 配信）、団地でんき探偵（11-29 配信）。",
+    headline: "12-07 夜の部：国内スマホの未収録 2 本を補収——『ライラの魔晶鉱店』（Code and DESIGN・iPhone/iPad 版 12-05 配信）と『世紀末学校』（12-11 配信・予約受付中）。ファミ通期待榜も 12-06 付に更新。",
     history: [
+      {
+        at: "2026-12-07 19:00",
+        scene: "定時巡検（12-07 夜の部・実実行 19:00）",
+        items: [
+          "【結論】増分区間＝12-07 16:43（前回コミット df4c363 の実実行）〜19:00（日本時間 17:43〜20:00）の約 2 時間ぶん＋本場の漏収核查。条目は 289 → 291（新規 2／更新 0）。内訳は純スマホ 1・跨平台 1。bucket new 175 → 177。",
+          "【新規・スマホ】『世紀末学校』＝運営名義「世紀末学校運営」。12-05 に App Store で予約注文の受付を開始し、12-11 配信を告知した。ゾンビに囲まれた学校を春から冬まで 1 年守る運営ローグライトで、毎月 3 択のカードで生徒を育て、前衛が歩くゾンビを止め後衛が走る・飛ぶゾンビを撃つ配置型の自動戦闘。全 10 ステージ・ボス 10 体・生徒と教師 42 人、1〜3 は無料で 4〜10 を 580 円の 1 回購入で解放、広告なし。汎用検索では拾えていなかった国内小規模作の補収。",
+          "【新規・跨平台】『ライラの魔晶鉱店』＝株式会社 Code and DESIGN。本体の Steam 版が 11-05 に発売済みで、12-05 に iPhone・iPad 版（Mac 版と共通購入）を配信、Android 版も配信中。魔法陣を指でなぞる 15 秒採掘と 88 ノードの研究ツリー、全 9 採掘場・12 本の魔晶杖、工房での 18 種の魔道具づくり。買い切りで iOS 500 円／Steam 420 円／Android 470 円、広告・アプリ内課金なし。本体の初回発売が 11-05 と窗口内のため bucket は new。",
+          "【見送り・資本境界】12-14 に世界同時配信される中国資本の探偵オープンワールド ARPG、12-07 発表の上海拠点スタジオによるレーシング RPG、香港法人発の戦国 SLG の CBT（12-05 開始）、12-17 に全平台公測を迎える中国資本の IP 格闘作はいずれも対象外。社名・作品名とも本記録には残さない。",
+          "【見送り・口径】円谷プロのブラウザ向け恋愛シミュレーション第 3 弾（12-07 配信・PC／スマホのブラウザで 2027-01 末まで無料）は、アプリ配信のない販促ミニゲームのため条目化しない。hololive の二次創作ブラウザ推理ゲーム（12-01〜12-31、unityroom）は権利者公認の同人作で厂商自研でないため対象外。12-07 に 777TOWN へ追加されたパチスロ機シミュレーター、在営タイトルの新章・周年・ガチャ・コラボ（逆転オセロニア 11 周年、ヘブンバーンズレッドのユニゾンガチャ、アナザーエデン×サガ、原神 Ver.7.3、ファイアーエムブレム 万紫千紅 DLC 第 2 弾 12-16、Pikmin Bloom のまち歩き追加）は本体レベル展開でないため不動。",
+          "【漏収核查】AppBank のゲーム分類 12-07 更新分（全約 40 本）を機械照合し、4Gamer・PR TIMES・ファミ通も突き合わせた。IP 別では ポケモン（Pokémon Champions 収録済み）、呪術廻戦（RUMBLE: SURVIVATON 収録済み・12-07 の新情報なし）、ホロライブ（麻雀／dreams 収録済み）、僕のヒーローアカデミア（ULTRA RUMBLE Mobile 収録済み）、ブルーロック、東京リベンジャーズを照合。日方主導で未収録だったのは上記 2 本のみで、いずれも本場で条目化した。",
+          "【期待榜】ファミ通の読者期待榜が 12-06 付（投票期間 11-18〜11-24）で更新。海外アグリゲータ 2 社の数字が一致したため mostWanted を 5 場ぶりに差し替えた。首位 Pokemon Winds / Waves 641 票、2 位 Persona 6（PS5）453 票、5 位に Xenoblade Genesis 265 票が初のトップ 5 入り。誌面の一次源は未取得。",
+          "【会社地図】新規会社・社名変更・本社移転・東京拠点の新設閉鎖・資本変動はいずれもなし。本場の新規 2 本の発行元はいずれも地図の母集団（50 社＋extra 52 家）外で、既存社の games 件数にも変動なし → data/map.js は無変更（101 社＝hq 80／branch 11／out 10、meta.asOf は 2026-12-07 のまま）。geo-check は 111 件で要確認 0 件（exit 0）。",
+          "【次場】12-08 20:00 コーエーテクモ「Winning Post」シリーズ新作発表番組、12-09『ラグナロク：アドベンチャーズ』正式サービス開始、12-10『PROTOCOL: NOAH』『レイトン教授と蒸気の新世界』『ミクコレ Re:Merge』、12-11『世紀末学校』、12-16『ファイアーエムブレム 万紫千紅』DLC 第 2 弾、12-17『雨のちハレ女』。"
+        ]
+      },
       {
         at: "2026-12-07 16:43",
         scene: "定時巡検（12-07 09:00 場・実実行 16:43／12-05・12-06 分を併せて追補）",
@@ -17434,21 +17646,6 @@ window.OBSERVATORY = {
           "【期待榜】ファミ通期待ランキングのプラットフォーム別内訳を一次源で確認できず、mostWanted は asOf 2026-11-29 のまま据え置き（6 場連続）。",
           "【会社地図】新規会社・社名変更・本社移転・東京拠点の新設閉鎖・資本変動はいずれもなし。条目増に伴い map.js の games を全社機械再計算（ガンホー 4→6、Plott 1→2、ウォーカー 4→5）。map.js は 101 社（hq 80／branch 11／out 10）で社数不変、meta.asOf を 2026-12-07 に更新。geo-check は 111 件で要確認 0 件（exit 0）。",
           "【次場】12-09『ラグナロク：アドベンチャーズ』正式サービス開始、12-10『PROTOCOL: NOAH』『レイトン教授と蒸気の新世界』『ミクコレ Re:Merge』、12-15『桃源暗鬼 Crimson Inferno』、12-16『ラグナロク：ニューワールド』CBT 開始、12-17『雨のちハレ女』配信。"
-        ]
-      },
-      {
-        at: "2026-12-04 19:00",
-        scene: "定時巡検（12-04 夜の部・実実行 19:05）",
-        items: [
-          "【結論】増分区間＝12-04 09:16（前回コミット 210aa4b の実実行）〜12-04 19:00（日本時間 10:16〜20:00）。この区間に国内スマホの新作タイトル発表・事前登録開始・配信開始の一次告知はゼロ。条目は 282 → 283（新規 1／更新 1）。新規分は 12-03 発表の未収録作を本場で補収したもの。",
-          "【新規・スマホ】『JAMCADE（ジャムケード）』＝大阪の株式会社カスケードが 12-03 に配信開始を発表。AI とチャットするだけでルール・画像・BGM・効果音まで揃った数十秒のミニゲームを作り、縦スワイプのフィードに公開できるスマホアプリ。2D 19 種＋3D 3 種の画風、公開／限定公開／非公開、AI による全年齢・13+・18+ 区分。遊ぶのは無料、作成はクレジット制（約 1 クレジット＝1 円）で Standard 月額 980 円・Pro 月額 3,000 円。Google Play 11-16／App Store 11-28 に事前登録なしで直接配信済み。",
-          "【更新・据え置き】『モンスターハンターワイルズ』Switch 2 版＝12-04 に発売（4Gamer 17:42／カプコン公式リリース）。序章体験版とデジタル予約は 10-19 PT から先行展開済みで、セーブデータは製品版へ引き継ぎ可能。大型拡張「Ascendance」は 2027 年配信予定のまま。release を発売済みに、子块 status を発売中に更新した。",
-          "【見送り・資本境界】12-04 に世界同時配信された中国資本の生活シム（PC／iOS／Android・事前登録 1,000 万件超）、韓国資本のマージパズル RPG のグローバル CBT（12-02〜12-09）、韓国資本が原作 IP を取得して再始動させるキャラクター収集 RPG の事前登録連動イベント（12-04）はいずれも資本の帰属により対象外。社名・作品名とも本記録には残さない。",
-          "【見送り・口径】『でびるコネクショん でびネコ♡エディショん』のスマホブラウザ配信（12-02）は成人向け作品のため従来どおり対象外。『雀魂』の雀育プロジェクト、『ウマ娘』ライスシャワーのキャストドール、『スターセイヴァー』年末イベント、『メイプルストーリーM』雪あかりの祭典は、いずれも在営タイトルの内容更新・派生商品で条目を動かさない。『A列車で行こう9 PRIME LINE』の OP 映像・新規マップ公開と 12-04 20:00 の先行プレイ配信も本体レベル展開でないため不動。",
-          "【漏収核查】呪術廻戦・ブルーロック・鬼滅の刃の 3 IP を日英中で機械照合したが、日方主導の未収録スマホ新作はゼロ（検索で出るのは中国国内向けの無断商用アプリのみで対象外）。4Gamer RSS 当日 100 件・AppBank ゲーム分類・PR TIMES ゲームタグの 3 系統を照合し、日方主導の新規スマホ告知は JAMCADE 以外になし。",
-          "【期待榜】ファミ通の期待ランキングは 12-04 時点で 11-29 号（投票期間 11-11〜11-17）より新しい一次源を確認できず、mostWanted は asOf 2026-11-29 のまま 4 場連続の据え置き。12-04 に公開されたのは 11-23〜11-29 集計の売上ランキング（GTA VI が首位）で期待榜ではない。",
-          "【会社地図】新規会社・社名変更・本社移転・東京拠点の新設閉鎖・資本変動はいずれもなし。新規条目 JAMCADE の発行元カスケードは 50 社リスト外の AI 事業者で、ゲーム専業の発行方ではないため extra・地図には加えない判断。games の社別件数に変動はなく map.js は 101 社（hq 80／branch 11／out 10）で据え置き、meta.asOf も既に 2026-12-04。geo-check は 111 件で要確認 0 件（exit 0）。",
-          "【次場】12-05『雨のちハレ女』公式生放送（プレイ映像初公開）、12-09『ラグナロク：アドベンチャーズ』正式サービス開始、12-10『PROTOCOL: NOAH』『レイトン教授と蒸気の新世界』発売、12-15『桃源暗鬼 Crimson Inferno』、12-17『雨のちハレ女』配信。ファミ通期待榜の再照合を最優先で継続する。"
         ]
       },
     ]
