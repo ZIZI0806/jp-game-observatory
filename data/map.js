@@ -24,7 +24,7 @@
 
 window.OBSERVATORY_MAP = {
   meta: {
-    asOf: "2026-12-08",
+    asOf: "2026-12-09",
     count: 101,
     onMap: 91,
     outsideTokyo: 10,
@@ -112,7 +112,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都千代田区九段北4-1-34 九段明善堂ビル", pref: "東京都",
       lat: 35.692951, lng: 139.740631, hqLat: 35.508327, hqLng: 139.614151, precision: "block",
       officeKind: "branch", officeLabel: "市ヶ谷事業所", hqPref: "神奈川県", hqAddr: "神奈川県横浜市港北区新横浜2-6-1",
-      logo: "assets/logo/koei-tecmo.ico", games: 8,
+      logo: "assets/logo/koei-tecmo.ico", games: 9,
       match: ["コーエーテクモ", "Koei Tecmo"],
       top: {"t":"無双（Warriors）シリーズ","b":"シリーズ累計が同社最大級"},
       eq: [
