@@ -55,7 +55,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都渋谷区南平台町16-17 渋谷ガーデンタワー", pref: "東京都",
       lat: 35.65398, lng: 139.693634, hqLat: 35.65398, hqLng: 139.693634, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/cygames.png", games: 1,
+      logo: "assets/logo/cygames.png", games: 2,
       match: ["Cygames"],
       top: {"t":"グランブルーファンタジー","b":"同社の長期主力（『ウマ娘』と並ぶ看板）"},
       eq: [
@@ -99,7 +99,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都新宿区西新宿2-1-1 新宿三井ビル", pref: "東京都",
       lat: 35.691662, lng: 139.693924, hqLat: 34.687443, hqLng: 135.511459, precision: "block",
       officeKind: "branch", officeLabel: "東京支社", hqPref: "大阪府", hqAddr: "大阪府大阪市中央区内平野町3-1-3",
-      logo: "assets/logo/capcom.ico", games: 6,
+      logo: "assets/logo/capcom.ico", games: 9,
       match: ["カプコン", "Capcom"],
       top: {"t":"モンスターハンター: ワールド","b":"同社史上最大の単作ヒット（世界 2,000 万本超）"},
       eq: [
@@ -179,7 +179,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都港区芝5-37-8 バンダイナムコ未来研究所", pref: "東京都",
       lat: 35.643997, lng: 139.745132, hqLat: 35.643997, hqLng: 139.745132, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/bandai-namco.png", games: 14,
+      logo: "assets/logo/bandai-namco.png", games: 16,
       match: ["バンダイナムコ", "Bandai Namco"],
       top: {"t":"ELDEN RING","b":"販売元として世界累計 3,000 万本超（2025 年発表）"},
       eq: [
@@ -575,7 +575,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都新宿区北新宿2-21-1 新宿フロントタワー", pref: "東京都",
       lat: 35.696228, lng: 139.689133, hqLat: 35.696228, hqLng: 139.689133, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: null, games: 1,
+      logo: null, games: 2,
       match: ["フロム・ソフトウェア", "FromSoftware"],
       top: {"t":"ELDEN RING","b":"同社史上最大、世界累計 3,000 万本超"},
       eq: [

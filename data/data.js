@@ -16,7 +16,7 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-11T09:45:00+08:00",
+    updatedAt: "2026-12-11T19:40:00+08:00",
     edition: "2026-12-11",
     window: "2026-10-11 ~ 2026-12-11（滚动最近 2 个月）",
     sources: [
@@ -45,8 +45,8 @@ window.OBSERVATORY = {
       companyJp: "Com2uS（コンポーザス／韓国）",
       bucket: "new",
       platformClass: "multi",
-      announceDate: "2026-12-10（物語・声優陣を公開）",
-      capturedAt: "2026-12-10",
+      announceDate: "2026-12-11（パーティ編成・育成システムを公開）",
+      capturedAt: "2026-12-11",
       title: {
         jp: "桃源暗鬼 Crimson Inferno",
         cn: "桃源暗鬼 Crimson Inferno",
@@ -61,7 +61,7 @@ window.OBSERVATORY = {
       release: "2026-12-15（予定）",
       releasePrecision: "日",
       summary: "Com2uS Japan 于 2026-12-10 公开《桃源暗鬼 Crimson Inferno》的剧情内容与配音阵容，作品定于 12-15 在 iOS／Android／PC（Google Play Games／DMM GAMES／animate Games Online 等渠道）上线，基本免费＋道具收费。主线为全 6 章，既可追体验 TV 动画剧情，也收录游戏原创支线；在「商店街」与角色对话、赠礼提升亲密度，可解锁角色专属支线、特别背景与称号，另有派遣角色获取报酬的「商店街巡り」。配音沿用动画阵容，一ノ瀬四季＝浦和希、無陀野無人＝神谷浩史、皇后崎迅＝西山宏太朗、屏風ヶ浦帆稀＝石見舞菜香、桃宮唾切＝岸尾だいすけ、桃草蓬＝伊瀬茉莉也。事前登录自 10 月开放，已突破 40 万人。",
-      highlight: "【12-10 物語と声優陣を公開】配信を 12-15 に控えた『桃源暗鬼 Crimson Inferno』が、メインストーリー全 6 章とキャストを公開した。　一ノ瀬四季＝浦和希、無陀野無人＝神谷浩史、皇后崎迅＝西山宏太朗、屏風ヶ浦帆稀＝石見舞菜香ほか TV アニメの布陣。商店街での交流で親密度を上げるとキャラ別サブストーリーが解放される。　アニメのキャラクターを 3D で再現したターン制バトルが軸。",
+      highlight: "【12-11 パーティ編成と育成を公開】配信を 12-15 に控えた『桃源暗鬼 Crimson Inferno』が、戦闘と援護を組み合わせるパーティ編成、育成システム、バトルコンテンツの内容を公開した。　【12-10 物語と声優陣を公開】配信を 12-15 に控えた『桃源暗鬼 Crimson Inferno』が、メインストーリー全 6 章とキャストを公開した。　一ノ瀬四季＝浦和希、無陀野無人＝神谷浩史、皇后崎迅＝西山宏太朗、屏風ヶ浦帆稀＝石見舞菜香ほか TV アニメの布陣。商店街での交流で親密度を上げるとキャラ別サブストーリーが解放される。　アニメのキャラクターを 3D で再現したターン制バトルが軸。",
       mobile: {
         status: "配信予定（2026-12-15）",
         os: [
@@ -100,7 +100,11 @@ window.OBSERVATORY = {
         {
           source: "公式サイト（桃源暗鬼 Crimson Inferno）",
           url: "https://tougenanki-crimsoninferno.com/"
-        }
+        },
+        {
+          source: "AppBank（2026-12-11 付・パーティ編成と育成システム／12-15 リリース）",
+          url: "https://www.appbank.net/2026/12/11/game/3199510.php"
+        },
       ],
       videos: [
         {
@@ -2672,15 +2676,15 @@ window.OBSERVATORY = {
       companyJp: "株式会社スクウェア・エニックス",
       bucket: "update",
       platformClass: "console",
-      announceDate: "2026-09-17（TGS2026 初日：KH IV と Collection の Switch 2 版を確認）",
-      capturedAt: "2026-09-17",
+      announceDate: "2026-12-11（TGA2026 で最新トレーラー公開／2027 年後期発売予定）",
+      capturedAt: "2026-12-11",
       title: { jp: "キングダム ハーツ IV", cn: "王国之心 IV", en: "KINGDOM HEARTS IV" },
       genre: "动作 RPG",
       platforms: ["Nintendo Switch 2", "PS5", "Xbox Series X|S", "PC"],
       release: "2027年后期",
       releasePrecision: "期",
       summary: "系列正统编号新作，延续 Sora 在神秘都市 Quadratum 的旅程，Switch 2 版与其他平台同日推出。TGS2026 Square Enix 展台将以「仅展示、不可试玩」形式出展。系列累计出货量已突破 3900 万套，另有由野村哲也参与的同名动画系列在开发中。9/17 的 TGS2026 首日，Square Enix 确认《Kingdom Hearts IV》与《Kingdom Hearts Collection I–III》双双推出 Nintendo Switch 2 原生版本并在展台同步公开最新发售窗口；KH IV 本身仍维持仅展示、不可试玩。",
-      highlight: "【TGS2026 9/17】Square Enix 于首日确认《KH IV》与《KH Collection I–III》均推出 Switch 2 原生版本，并同步公开最新发售窗口；KH IV 在展台维持仅展示、不可试玩。　TGS 采取「看得到摸不到」的展出策略，属刻意维持悬念的宣发手法。",
+      highlight: "【12-11 TGA2026 で最新トレーラー】スクウェア・エニックスが『キングダム ハーツ IV』の最新トレーラーを公開。ホーンテッドマンションとズートピアの世界が登場し、『FFVII』のヴィンセントの姿も確認できる。発売は 2027 年後期の予定。　【TGS2026 9/17】Square Enix 于首日确认《KH IV》与《KH Collection I–III》均推出 Switch 2 原生版本，并同步公开最新发售窗口；KH IV 在展台维持仅展示、不可试玩。　TGS 采取「看得到摸不到」的展出策略，属刻意维持悬念的宣发手法。",
       console: {
         status: "2027年後半発売予定。価格未発表。TGS2026 は「展示のみ」で試遊不可",
         os: ["Nintendo Switch 2", "PlayStation 5", "Xbox Series X|S", "PC"],
@@ -2701,7 +2705,15 @@ window.OBSERVATORY = {
       },
       news: [
         { source: "Games Reviews（TGS 展台阵容）", url: "https://gamesreviews.com/news/09/square-enixs-tgs-2026-lineup-playable-ff7-revelation-resonance-demos-kh-collection-ports/" },
-        { source: "Eurogamer", url: "https://www.eurogamer.net/everything-announced-at-sonys-state-of-play-september-2026" }
+        { source: "Eurogamer", url: "https://www.eurogamer.net/everything-announced-at-sonys-state-of-play-september-2026" },
+        {
+          source: "4Gamer.net（2026-12-11 最新トレーラーと収録ワールド）",
+          url: "https://www.4gamer.net/games/015/G101577/20261211023/"
+        },
+        {
+          source: "AppBank（2026-12-11 付・最新トレーラー／2027 年後期発売予定）",
+          url: "https://www.appbank.net/2026/12/11/game/3199596.php"
+        },
       ],
       videos: [
         { label: "Eurogamer State of Play 汇总（含官方影像）", platform: "媒体", url: "https://www.eurogamer.net/everything-announced-at-sonys-state-of-play-september-2026" },
@@ -3360,19 +3372,27 @@ window.OBSERVATORY = {
       companyJp: "株式会社フロム・ソフトウェア",
       bucket: "update",
       platformClass: "console",
-      announceDate: "2026-10-29（発売期を 2026 年から 2027 年へ変更）",
-      capturedAt: "2026-10-30",
+      announceDate: "2026-12-11（発売日 2027-03-18 決定／限定版・コレクターズエディション・amiibo を発表）",
+      capturedAt: "2026-12-11",
       title: { jp: "The Duskbloods", cn: "The Duskbloods", en: "The Duskbloods" },
       genre: "多人动作（PvPvE）",
       platforms: ["Nintendo Switch 2"],
-      release: "2027年（時期未定）",
-      releasePrecision: "年",
+      release: "2027-03-18",
+      releasePrecision: "日",
       summary: "FromSoftware 面向 Switch 2 独占开发的全新多人游戏，最多 8 人同场，各角色拥有基于血液的独特能力。官方在 Direct 环节表示正筹备 2026 年夏季的封闭网络测试，具体发售日未定。",
-      highlight: "【2026-10-29 発売期を 2026 年から 2027 年へ変更】フロム・ソフトウェアの Nintendo Switch 2 専用タイトル『The Duskbloods』について、発売期が 2026 年から 2027 年に変更された。4Gamer とファミ通.com が同日に報じており、変更の理由や具体的な発売日は示されていない。　FromSoftware が手がける PvPvE 型のマルチプレイ作品で、Nintendo Switch 2 向けの専用タイトルとして 2025 年に発表された。2026 年 9 月にはネットワークテストが実施されている。",
+      highlight: "【12-11 発売日が 2027-03-18 に決定】Nintendo Switch 2 専用『The Duskbloods』の発売日が 2027 年 3 月 18 日に決まり、同日発売の限定版・コレクターズエディション・amiibo も発表された。　【2026-10-29 発売期を 2026 年から 2027 年へ変更】フロム・ソフトウェアの Nintendo Switch 2 専用タイトル『The Duskbloods』について、発売期が 2026 年から 2027 年に変更された。4Gamer とファミ通.com が同日に報じており、変更の理由や具体的な発売日は示されていない。　FromSoftware が手がける PvPvE 型のマルチプレイ作品で、Nintendo Switch 2 向けの専用タイトルとして 2025 年に発表された。2026 年 9 月にはネットワークテストが実施されている。",
       news: [
         { source: "ファミ通.com（フロム新作の 2027 年発売延期を報道）", url: "https://www.famitsu.com/article/202610/92543" },
         { source: "4Gamer.net（発売期 2026 年→2027 年への変更を報道）", url: "https://www.4gamer.net/games/897/G089770/20261029067/" },
-        { source: "sisinagoya（Nintendo Direct 汇总）", url: "https://sisinagoya.github.io/?live-news-11540141-2026-06-10-nintendo-direct-2026-from-new-xenoblade-game-to-zelda-ocarina-of-time-remake-eve" }
+        { source: "sisinagoya（Nintendo Direct 汇总）", url: "https://sisinagoya.github.io/?live-news-11540141-2026-06-10-nintendo-direct-2026-from-new-xenoblade-game-to-zelda-ocarina-of-time-remake-eve" },
+        {
+          source: "4Gamer.net（2026-12-11 発売日 2027-03-18 決定）",
+          url: "https://www.4gamer.net/games/897/G089770/20261211024/"
+        },
+        {
+          source: "Nintendo Everything（限定版・コレクターズエディション・amiibo の発表）",
+          url: "https://nintendoeverything.com/nintendo-switch-2-the-duskbloods-limited-edition-revealed-collectors-edition-amiibo/"
+        },
       ],
       videos: [
         { label: "Nintendo Direct 汇总（网络测试与玩法说明）", platform: "媒体", url: "https://sisinagoya.github.io/?live-news-11540141-2026-06-10-nintendo-direct-2026-from-new-xenoblade-game-to-zelda-ocarina-of-time-remake-eve" },
@@ -4639,15 +4659,15 @@ window.OBSERVATORY = {
       companyJp: "株式会社カプコン",
       bucket: "new",
       platformClass: "console",
-      announceDate: "2026-09-17（TGS2026 カプコン展台で日本初の一般試遊を実施）",
-      capturedAt: "2026-09-17",
+      announceDate: "2026-12-11（発売日発表番組「Rockman Anniversary Special」12-17 配信決定）",
+      capturedAt: "2026-12-11",
       title: { jp: "ロックマン デュアルオーバーライド", cn: "洛克人 Dual Override", en: "Mega Man: Dual Override" },
       genre: "2D 横版动作（经典系列）",
       platforms: ["Nintendo Switch 2", "Nintendo Switch", "PlayStation 5", "PlayStation 4", "Xbox Series X|S", "Xbox One", "PC (Steam / Epic Games Store)"],
       release: "2027 年春",
       releasePrecision: "季",
       summary: "《洛克人》经典横版系列的最新作，2025 年 TGA 首次公开，2026-09-09 的 Nintendo Direct 上把发售窗口收窄到 2027 年春，并确认布鲁斯（Proto Man）成为第二名可操作角色。布鲁斯以盾牌为主的近身格斗和回旋镖式攻击作战，与洛克人的远程洛克炮形成两套完全不同的打法。「客制化晶片（Custom Chips）」可自由混装，把连射、护盾泡泡、悬停等能力挂到两个角色身上；战斗中攒满「超载（Override）」槽还能短时解除机体限幅器大幅提升输出，代价是效果结束后部分能力会暂时失效或削弱。2026 年 Gamescom 已公开新机器头目「Twinkle Girl」以及来自《洛克人 8》的天文人的回归。随游戏同步推出洛克人与布鲁斯的 amiibo。",
-      highlight: "【TGS2026 9/17】Capcom 展台（7 号馆）提供日本首次一般试玩；9/19「ファミ通×電撃」DAY01 直播安排与《Monster Hunter Wilds: Ascendance》同段的专门段落。　等了 8 年的《洛克人》正统续作，用「双主角＋客制化晶片＋超载形态」重做经典横版骨架；9/16 Spotlight 已公开布鲁斯实战演示并宣布与《Pragmata》互换联动 DLC 免费上线。",
+      highlight: "【12-11 発売日発表番組は 12-17 7:00】カプコンが「Rockman Anniversary Special」を 12 月 17 日 7:00 から約 16 分にわたって配信し、『ロックマン：デュアル オーバーライド』の発売日などの新情報とシリーズのスペシャル映像を公開すると発表した。　【TGS2026 9/17】Capcom 展台（7 号馆）提供日本首次一般试玩；9/19「ファミ通×電撃」DAY01 直播安排与《Monster Hunter Wilds: Ascendance》同段的专门段落。　等了 8 年的《洛克人》正统续作，用「双主角＋客制化晶片＋超载形态」重做经典横版骨架；9/16 Spotlight 已公开布鲁斯实战演示并宣布与《Pragmata》互换联动 DLC 免费上线。",
       console: {
         status: "2027 年春発売予定（ウィッシュリスト登録を受付中）",
         os: ["Nintendo Switch 2", "Nintendo Switch", "PlayStation 5", "PlayStation 4", "Xbox Series X|S", "Xbox One", "PC（Steam / Epic Games Store）"],
@@ -4675,7 +4695,15 @@ window.OBSERVATORY = {
         { source: "Final Weapon（ブルース参戦と amiibo の同時発売）", url: "https://finalweapon.net/2026/09/09/mega-man-dual-override-amiibo-launch-spring-2027" },
         { source: "Vandal（開発陣インタビュー：8 年ぶり復活の経緯と 40 周年）", url: "https://vandal.elespanol.com/noticia/2026243021/capcom-explica-por-que-mega-man-ha-tardado-ocho-anos-en-regresar-con-dual-override/" },
         { source: "Gfinity Esports（Direct での発表内容まとめ）", url: "https://www.gfinityesports.com/article/mega-man-dual-override-gets-spring-2027-release-proto-man-gameplay-revealed" },
-        { source: "Quest Board.JP（ファミ通×電撃 TGS2026 特别直播 DAY01 阵容）", url: "https://quest-board.jp/en/quests/19-20-tgs2026-and-000020126-000007006" }
+        { source: "Quest Board.JP（ファミ通×電撃 TGS2026 特别直播 DAY01 阵容）", url: "https://quest-board.jp/en/quests/19-20-tgs2026-and-000020126-000007006" },
+        {
+          source: "4Gamer.net（2026-12-11 配信決定・発売日などを発表へ）",
+          url: "https://www.4gamer.net/games/968/G096894/20261211082/"
+        },
+        {
+          source: "Nintendo Everything（Mega Man Anniversary Special と発売日発表）",
+          url: "https://nintendoeverything.com/mega-man-anniversary-special-happening-next-week-dual-override-release-date-to-be-announced/"
+        },
       ],
       videos: [
         { label: "ブルース（Proto Man）実機トレーラー（Nintendo Direct 2026-09-09 公開）", platform: "YouTube", url: "https://www.youtube.com/watch?v=ac-c2InQQtY" },
@@ -18328,6 +18356,414 @@ window.OBSERVATORY = {
         ]
       },
       tags: ["手游", "野球", "育成シミュレーション", "オリジナルIP", "新規配信"]
+    },
+    {
+      id: "lost-order",
+      company: "Cygames",
+      companyJp: "株式会社Cygames",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-11（The Game Awards 2026 で再始動を発表）",
+      capturedAt: "2026-12-11",
+      title: {
+        jp: "LOST ORDER",
+        cn: "LOST ORDER",
+        en: "LOST ORDER"
+      },
+      genre: "RPG（基本無料／課金形態は未発表）",
+      platforms: ["iOS", "Android"],
+      release: "2027年（予定）",
+      releasePrecision: "年",
+      summary: "Cygames 在 2026-12-11 的 The Game Awards 2026 上宣布《LOST ORDER》重启，画面全面翻新，目标 2027 年内上线，对应 iOS／Android。本作最初于 2016 年发表，2017 年做过封闭 β 测试后长期没有下文，本次以「游戏性大幅改动、世界观延续」的形式重新出发，开发仍由松野泰己（剧本）与吉田明彦（美术）参与，制作人为冈田佑次。官方同时放出重启版预告片与三人访谈，但收费形态、上线日期、事前登录均未公布。",
+      highlight: "【12-11 TGA2026 で再始動を発表】Cygames の『LOST ORDER』が約 10 年の時を経て再始動し、2027 年内の配信を予定すると発表された。　松野泰己・吉田明彦・岡田佑次が引き続き参加し、グラフィックスを一新。2016 年発表・2017 年クローズドβという経緯を持つオリジナル RPG が、ゲーム性を大きく変えて戻ってくる。",
+      mobile: {
+        status: "配信予定（2027年）",
+        os: ["iOS", "Android"],
+        monetization: "未発表",
+        preReg: {
+          open: false,
+          since: "未開始",
+          reward: "未発表"
+        },
+        developer: "Cygames",
+        publisher: "Cygames",
+        region: "日本（日本語版）",
+        distribution: "App Store / Google Play（予定）",
+        payment: [],
+        ipSource: "オリジナル IP",
+        series: "2016 年に発表され、2017 年にクローズドβテストを実施した Cygames のオリジナル RPG。約 10 年の空白を経て再始動する",
+        features: ["松野泰己（シナリオ）と吉田明彦（アート）が引き続き開発に参加するオリジナル RPG", "再始動にあたりグラフィックスを一新し、ゲーム性も大きく変わったとされる", "The Game Awards 2026 でアナウンストレーラーを公開し、公式サイトと開発陣インタビューを同時展開", "対応機種は iOS／Android。課金形態・配信日・事前登録は本時点で未発表"],
+        synopsis: "2016 年に発表されながら長く続報のなかった Cygames のオリジナル RPG を、グラフィックスとゲーム性を作り直して再始動させた作品。一新された世界で、松野泰己の物語と吉田明彦のアートによるファンタジーを遊ぶことになる。",
+        cast: "公式発表なし"
+      },
+      news: [
+        {
+          source: "4Gamer.net（2026-12-11 Cygames 発表・再始動と 2027 年内配信）",
+          url: "https://www.4gamer.net/games/386/G038618/20261211009/"
+        },
+        {
+          source: "4Gamer.net インタビュー（岡田佑次・松野泰己・吉田明彦／再始動の経緯）",
+          url: "https://www.4gamer.net/games/386/G038618/20261209033/"
+        },
+        {
+          source: "公式サイト（LOST ORDER）",
+          url: "https://lostorder.jp/"
+        }
+      ],
+      videos: [
+        {
+          label: "『LOST ORDER』Announcement Trailer（4Gamer 記事内に埋め込み）",
+          platform: "媒体",
+          url: "https://www.4gamer.net/games/386/G038618/20261211009/"
+        }
+      ],
+      hype: {
+        score: 82,
+        signals: ["The Game Awards 2026 の発表枠で世界初公開され、当日に 4Gamer が速報と開発陣インタビューを同時掲載した", "松野泰己・吉田明彦という著名スタッフの続投が、発表直後から国内外のメディアで言及されている", "2016 年の初発表から約 10 年越しの再始動で、Cygames ファンの関心が再点火した"]
+      },
+      tags: ["新作", "手游", "RPG", "Cygames", "TGA2026", "再始動"]
+    },
+    {
+      id: "line-doubutsu-kaiwai",
+      company: "LINEヤフー",
+      companyJp: "LINEヤフー株式会社",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-08（配信開始）",
+      capturedAt: "2026-12-11",
+      title: {
+        jp: "LINE どうぶつ界隈",
+        cn: "LINE 动物圈子",
+        en: "LINE Doubutsu Kaiwai"
+      },
+      genre: "放置型ポイ活ゲーム（基本無料）",
+      platforms: ["iOS", "Android"],
+      release: "2026-12-08（配信開始済み）",
+      releasePrecision: "日",
+      summary: "LINEヤフー 于 2026-12-11 宣布，旗下「LINE ポイゲ」平台的新作放置型ポイ活游戏《LINE どうぶつ界隈》已于 12-08 在 Google Play 上线，支持 iPhone／Android，免费。玩家把动物当作见习网红送出旅行，等它们带回日本 47 都道府县的旅拍照与土产；等待期间「コインタンク」随时间累积金币，金币可兑换 LINE 积分。旅拍照可一键投稿到游戏内 SNS「ZOO」，收获点赞与评论、涨粉，也能分享到 LINE 与 X。开发为アプリファクトリーはるni，运营为 LINEヤフー，仅日语、日本地区。",
+      highlight: "【12-08 配信開始／12-11 国内発表】LINEヤフーが「LINE ポイゲ」で放置型ポイ活ゲーム『LINE どうぶつ界隈』を 12 月 8 日に配信開始したと発表した。　どうぶつを旅に送り、47 都道府県の写真とおみやげを集める。コインは LINE ポイントに交換でき、旅先の写真はゲーム内 SNS「ZOO」に投稿できる。",
+      mobile: {
+        status: "正式サービス中",
+        os: ["iOS", "Android"],
+        monetization: "基本無料（アプリ内課金の有無は未確認／コインは LINE ポイントに交換可能）",
+        preReg: {
+          open: false,
+          since: "事前登録なし（直接配信）",
+          reward: "なし"
+        },
+        developer: "アプリファクトリーはるni株式会社",
+        publisher: "LINEヤフー株式会社",
+        region: "日本（日本語のみ）",
+        distribution: "Google Play（App Store 版は本時点で確認できず）",
+        payment: [],
+        ipSource: "オリジナル IP",
+        series: "「LINE ポイゲ」向けの放置型ポイ活ゲーム",
+        features: ["どうぶつを旅に送り出し、帰りを待つ放置型の進行。旅の時間が長いほど遠くへ出かける", "日本 47 都道府県の旅写真とご当地のおみやげを集めるコレクション要素", "待機中も「コインタンク」にコインが貯まり、LINE ポイントへ交換できる", "旅先の写真を投稿できるゲーム内 SNS「ZOO」。いいねやコメントでフォロワーが増える"],
+        synopsis: "駆け出しインフルエンサーのどうぶつたちを日本各地へ旅立たせ、帰りを待つ放置型ゲーム。旅先の写真とおみやげ、コインを持ち帰り、コインは LINE ポイントに交換できる。写真はゲーム内 SNS「ZOO」に投稿して楽しむ。",
+        cast: "公式発表なし"
+      },
+      news: [
+        {
+          source: "AppBank（2026-12-11 付・LINEヤフー発表／12-08 配信開始と遊び方）",
+          url: "https://www.appbank.net/2026/12/11/game/3199574.php"
+        },
+        {
+          source: "Google Play（LINE どうぶつ界隈）",
+          url: "https://play.google.com/store/apps/details?id=com.linecorp.LGSDK24"
+        }
+      ],
+      videos: [
+        {
+          label: "Google Play ストアページ（ゲーム画面を掲載）",
+          platform: "Google Play",
+          url: "https://play.google.com/store/apps/details?id=com.linecorp.LGSDK24"
+        }
+      ],
+      hype: {
+        score: 42,
+        signals: ["LINE ポイントに交換できるポイ活系として、LINE ヤフーのプラットフォーム導線を持つ", "配信済みの状態で国内報道が出た小規模タイトルで、事前登録などの指標は存在しない", "4Gamer などゲーム専門媒体は未報道で、AppBank の 1 本が実質的な国内一次報道"]
+      },
+      tags: ["手游", "放置", "ポイ活", "LINE", "新規配信"]
+    },
+    {
+      id: "ace-attorney-next-chapter",
+      company: "Capcom",
+      companyJp: "株式会社カプコン",
+      bucket: "new",
+      platformClass: "console",
+      announceDate: "2026-12-11（The Game Awards 2026 で制作決定を発表）",
+      capturedAt: "2026-12-11",
+      title: {
+        jp: "逆転裁判 シリーズ完全新作",
+        cn: "逆转裁判 系列完全新作",
+        en: "Ace Attorney: Next Chapter"
+      },
+      genre: "法廷バトルアドベンチャー",
+      platforms: ["Nintendo Switch 2", "PlayStation 5", "Xbox Series X|S", "PC (Steam)"],
+      release: "未発表",
+      releasePrecision: "未定",
+      summary: "Capcom 在 The Game Awards 2026 上宣布《逆转裁判》系列完全新作制作决定，由系列生父巧舟担任监督与剧本，长期负责美术的涂和也等原班开发阵容集结。这是 2017 年《大逆转裁判2》以来相隔约 9 年的系列新作，对应 Nintendo Switch 2／PS5／Xbox Series X|S／Steam，各平台将陆续开放愿望单页面，正式标题与发售日未公布。发表影像中成步堂龙一（CV 梶裕贵）与审判长（CV 杉田智和）登场，另有一位「谜之バーマン」（CV 佐藤拓也），片尾以英文「异议あり！」收束。",
+      highlight: "【12-11 TGA2026 制作決定】カプコンが『逆転裁判』シリーズ完全新作の制作を発表。巧舟が監督・脚本を担当し、2017 年『大逆転裁判2』以来の新作となる。　対応機種は Nintendo Switch 2／PS5／Xbox Series X|S／Steam。映像には成歩堂龍一（CV.梶裕貴）と裁判長（CV.杉田智和）が登場した。",
+      console: {
+        status: "制作決定（発売日未発表）",
+        os: ["Nintendo Switch 2", "PlayStation 5", "Xbox Series X|S", "PC（Steam）"],
+        monetization: "未発表",
+        developer: "カプコン",
+        publisher: "カプコン",
+        region: "日本／北米／欧州（予定）",
+        distribution: "パッケージ版・ダウンロード版（未確定）",
+        stores: ["Nintendo eShop", "PlayStation Store", "Microsoft Store", "Steam"],
+        features: ["シリーズ生みの親・巧舟が監督と脚本を担当する完全新作", "アートディレクター経験者の塗和也ら、シリーズを支えてきた開発陣が集結", "対応機種は Nintendo Switch 2／PS5／Xbox Series X|S／Steam", "各ストアで順次ウィッシュリスト登録ページを公開予定"],
+        synopsis: "弁護士となって無実の罪を着せられた依頼人を救う法廷バトルアドベンチャーの完全新作。成歩堂龍一と裁判長が映像に登場し、シリーズの新章が始まることを示した。",
+        ipSource: "『逆転裁判』シリーズ（カプコン）。2001 年の第 1 作からシリーズ累計 1,500 万本",
+        series: "2017 年『大逆転裁判2 -成歩堂龍ノ介の覺悟-』以来の新作"
+      },
+      news: [
+        {
+          source: "4Gamer.net（2026-12-11 カプコン発表・シリーズ完全新作を発表）",
+          url: "https://www.4gamer.net/games/999/G999901/20261211055/"
+        },
+        {
+          source: "Nintendo Everything（Ace Attorney: Next Chapter として報道）",
+          url: "https://nintendoeverything.com/capcom-announces-ace-attorney-next-chapter-for-nintendo-switch-2/"
+        },
+        {
+          source: "公式サイト（逆転裁判 シリーズ）",
+          url: "https://www.ace-attorney.com/ja/"
+        }
+      ],
+      videos: [
+        {
+          label: "「逆転裁判」シリーズ完全新作 制作決定映像（カプコン公式）",
+          platform: "YouTube",
+          url: "https://www.youtube.com/watch?v=dPbQknMhgf8"
+        }
+      ],
+      hype: {
+        score: 79,
+        signals: ["The Game Awards 2026 の発表枠で公開され、国内・海外メディアが同日に一斉報道した", "シリーズ生みの親・巧舟の復帰と、2017 年以来 9 年ぶりの完全新作という話題性", "法廷ものという独自性でシリーズ累計 1,500 万本、舞台・実写・アニメ化など派生展開も多い"]
+      },
+      tags: ["新作発表", "アドベンチャー", "カプコン", "TGA2026", "逆転裁判"]
+    },
+    {
+      id: "tales-of-the-abyss-reprize",
+      company: "Bandai Namco",
+      companyJp: "株式会社バンダイナムコエンターテインメント",
+      bucket: "new",
+      platformClass: "console",
+      announceDate: "2026-12-11（The Game Awards 2026 で 2027 年発売を発表）",
+      capturedAt: "2026-12-11",
+      title: {
+        jp: "テイルズ オブ ジ アビス リプリゼ",
+        cn: "深渊传说 Reprize",
+        en: "Tales of the Abyss Reprize"
+      },
+      genre: "RPG（リメイク）",
+      platforms: ["Nintendo Switch 2", "PlayStation 5", "Xbox Series X|S", "PC (Steam)"],
+      release: "2027年（予定）",
+      releasePrecision: "年",
+      summary: "万代南梦宫在 The Game Awards 2026 上发表《深渊传说》重制版《テイルズ オブ ジ アビス リプリゼ》，预定 2027 年登陆 PC／Nintendo Switch 2／PS5／Xbox Series X|S。原作为 2005 年 12 月发售的系列 10 周年纪念作，本次以翻新画面重制，发表影像中主角卢克以新的渲染风格登场。价格、具体发售日、以及是否收录当年追加要素均未公布。",
+      highlight: "【12-11 TGA2026 発表】バンダイナムコエンターテインメントが『テイルズ オブ ジ アビス リプリゼ』を 2027 年に発売すると発表した。　2005 年 12 月発売のシリーズ 10 周年記念作のリメイクで、対応機種は PC／Nintendo Switch 2／PS5／Xbox Series X|S。映像では主人公ルークが一新されたグラフィックスで描かれていた。",
+      console: {
+        status: "2027 年発売予定（詳細未発表）",
+        os: ["Nintendo Switch 2", "PlayStation 5", "Xbox Series X|S", "PC（Steam）"],
+        monetization: "未発表",
+        developer: "バンダイナムコエンターテインメント",
+        publisher: "バンダイナムコエンターテインメント",
+        region: "日本／北米／欧州（予定）",
+        distribution: "未発表",
+        stores: ["Nintendo eShop", "PlayStation Store", "Microsoft Store", "Steam"],
+        features: ["2005 年 12 月発売の『テイルズ オブ ジ アビス』のリメイク版", "グラフィックスを一新し、主人公ルークを新しい表現で描く", "対応機種は PC／Nintendo Switch 2／PS5／Xbox Series X|S", "価格・発売日・追加要素の有無は本時点で未発表"],
+        synopsis: "シリーズ 10 周年記念作として 2005 年に発売された『テイルズ オブ ジ アビス』を、新たなグラフィックスで作り直したリメイク。発表映像では主人公ルークの姿が確認できる。",
+        ipSource: "『テイルズ オブ』シリーズ（バンダイナムコエンターテインメント）",
+        series: "『テイルズ オブ ジ アビス』（2005 年 12 月発売）のリメイク"
+      },
+      news: [
+        {
+          source: "4Gamer.net（2026-12-11 バンダイナムコ発表・2027 年発売）",
+          url: "https://www.4gamer.net/games/999/G999901/20261211010/"
+        }
+      ],
+      videos: [
+        {
+          label: "発表映像（4Gamer 記事内に埋め込み）",
+          platform: "媒体",
+          url: "https://www.4gamer.net/games/999/G999901/20261211010/"
+        }
+      ],
+      hype: {
+        score: 70,
+        signals: ["The Game Awards 2026 の発表枠で公開され、4Gamer が当日に報道した", "2005 年のシリーズ 10 周年記念作という人気作のリメイクで、国内ファンの反応が大きい", "対応機種が現行 4 プラットフォームに揃い、海外展開も前提とした発表になっている"]
+      },
+      tags: ["新作発表", "RPG", "リメイク", "バンダイナムコ", "TGA2026"]
+    },
+    {
+      id: "dead-rising-reckoning",
+      company: "Capcom",
+      companyJp: "株式会社カプコン",
+      bucket: "new",
+      platformClass: "console",
+      announceDate: "2026-12-11（The Game Awards 2026 で発表）",
+      capturedAt: "2026-12-11",
+      title: {
+        jp: "デッドライジング レコニング",
+        cn: "丧尸围城 Reckoning",
+        en: "Dead Rising: Reckoning"
+      },
+      genre: "ゾンビアクション",
+      platforms: ["Nintendo Switch 2", "PlayStation 5", "Xbox Series X|S", "PC (Steam)"],
+      release: "2028年（予定）",
+      releasePrecision: "年",
+      summary: "Capcom 在 The Game Awards 2026 上发表《丧尸围城》系列最新作《デッドライジング レコニング》，预定 2028 年登陆 PC／PS5／Xbox Series X|S／Nintendo Switch 2。主角仍是记者弗兰克·韦斯特，他为取材前往电影制片厂，结果被卷入爆发事件。舞台是为拍电影建造的人工岛「シネカディア」，由多座摄影棚组成，各自还原不同年代与类型的布景，片场里的一切都能当武器使用。",
+      highlight: "【12-11 TGA2026 発表】カプコンが『デッドライジング レコニング』を発表した。2028 年発売予定で、対応機種は PC／PS5／Xbox Series X|S／Nintendo Switch 2。　舞台は映画撮影用の人工島「シネカディア」で、フランク・ウェストが再び主人公を務める。",
+      console: {
+        status: "2028 年発売予定（詳細未発表）",
+        os: ["Nintendo Switch 2", "PlayStation 5", "Xbox Series X|S", "PC（Steam）"],
+        monetization: "未発表",
+        developer: "カプコン",
+        publisher: "カプコン",
+        region: "日本／北米／欧州（予定）",
+        distribution: "未発表",
+        stores: ["Nintendo eShop", "PlayStation Store", "Microsoft Store", "Steam"],
+        features: ["『デッドライジング』シリーズの最新作。主人公はフランク・ウェスト", "舞台は映画撮影用に造られた人工島「シネカディア」。複数のスタジオで年代・ジャンルの異なるセットが並ぶ", "撮影所にあるあらゆる物を武器にできる、シリーズ伝統の即興武器の系統を継承", "対応機種は PC／PS5／Xbox Series X|S／Nintendo Switch 2"],
+        synopsis: "取材のために映画スタジオを訪れたフランク・ウェストが、そこでアウトブレイクに巻き込まれる。ジャンルも時代も異なるセットが並ぶ人工島シネカディアを駆け回り、ありとあらゆるものを武器に生き延びる。",
+        ipSource: "『デッドライジング』シリーズ（カプコン）",
+        series: "2006 年の第 1 作から続くカプコンのゾンビアクションシリーズ"
+      },
+      news: [
+        {
+          source: "4Gamer.net（2026-12-11 カプコン発表・2028 年発売）",
+          url: "https://www.4gamer.net/games/066/G106616/20261211017/"
+        }
+      ],
+      videos: [
+        {
+          label: "発表トレーラー（4Gamer 記事内に埋め込み）",
+          platform: "媒体",
+          url: "https://www.4gamer.net/games/066/G106616/20261211017/"
+        }
+      ],
+      hype: {
+        score: 66,
+        signals: ["The Game Awards 2026 の発表枠で公開され、4Gamer が当日に報道した", "フランク・ウェスト復帰と「映画スタジオ」という舞台設定がシリーズファンの関心を引いた", "発売は 2028 年予定で、現時点では映像以上の情報が出ていない"]
+      },
+      tags: ["新作発表", "ゾンビ", "カプコン", "TGA2026"]
+    },
+    {
+      id: "biohazard-re-veronica",
+      company: "Capcom",
+      companyJp: "株式会社カプコン",
+      bucket: "update",
+      platformClass: "console",
+      announceDate: "2026-12-11（発売時期が 2027 年秋に決定／2nd トレーラー公開）",
+      capturedAt: "2026-12-11",
+      title: {
+        jp: "バイオハザード RE:ベロニカ",
+        cn: "生化危机 RE:维罗妮卡",
+        en: "Resident Evil RE:Veronica"
+      },
+      genre: "サバイバルホラー（リメイク）",
+      platforms: ["Nintendo Switch 2", "PlayStation 5", "Xbox Series X|S", "PC (Steam)"],
+      release: "2027年秋",
+      releasePrecision: "季",
+      summary: "Capcom 于 The Game Awards 2026 公布《バイオハザード RE:ベロニカ》发售时期定为 2027 年秋，并放出含实机场景的第二支预告片（2nd Trailer）。本作是《生化危机 代号维罗妮卡》的重制版，2026 年夏季首次公开，当时只给出「2027 年内」的模糊窗口，本次收窄到秋季。对应 PC／Nintendo Switch 2／PS5／Xbox Series X|S，预告中可确认阿尔弗雷德·阿什福德与史蒂夫的身影。价格与具体发售日未公布。",
+      highlight: "【12-11 発売時期が 2027 年秋に決定】The Game Awards 2026 で『バイオハザード RE:ベロニカ』の発売時期が 2027 年秋に決まり、インゲーム映像を含む 2nd トレーラーが公開された。　アルフレッド・アシュフォードやスティーブの姿が確認できる。対応機種は PC／Nintendo Switch 2／PS5／Xbox Series X|S。",
+      console: {
+        status: "2027 年秋発売予定",
+        os: ["Nintendo Switch 2", "PlayStation 5", "Xbox Series X|S", "PC（Steam）"],
+        monetization: "未発表",
+        developer: "カプコン",
+        publisher: "カプコン",
+        region: "日本／北米／欧州（予定）",
+        distribution: "未発表",
+        stores: ["Nintendo eShop", "PlayStation Store", "Microsoft Store", "Steam"],
+        features: ["『バイオハザード コード:ベロニカ』のリメイク作品", "TGA2026 で発売時期が 2027 年秋に確定し、2nd トレーラーを公開", "トレーラーにはアルフレッド・アシュフォード、スティーブの姿が収録されている", "対応機種は PC／Nintendo Switch 2／PS5／Xbox Series X|S"],
+        synopsis: "孤島の監獄と南極を舞台に、クレア・レッドフィールドと兄クリスの物語を描く『コード:ベロニカ』を現代的なグラフィックスで作り直したリメイク。",
+        ipSource: "『バイオハザード』シリーズ（カプコン）",
+        series: "2000 年発売『バイオハザード コード:ベロニカ』のリメイク"
+      },
+      news: [
+        {
+          source: "4Gamer.net（2026-12-11 カプコン発表・2027 年秋へ発売時期決定）",
+          url: "https://www.4gamer.net/games/013/G101397/20261211049/"
+        },
+        {
+          source: "Nintendo Everything（Switch 2 版 2027 年秋発売と新トレーラー）",
+          url: "https://nintendoeverything.com/resident-evil-veronica-returns-with-new-trailer-launches-fall-2027-on-nintendo-switch-2/"
+        },
+        {
+          source: "公式サイト（バイオハザード RE:ベロニカ）",
+          url: "https://www.residentevil.com/veronica/ja-jp/"
+        }
+      ],
+      videos: [
+        {
+          label: "『BIOHAZARD RE:Veronica』2nd Trailer（4Gamer 記事内に埋め込み）",
+          platform: "媒体",
+          url: "https://www.4gamer.net/games/013/G101397/20261211049/"
+        }
+      ],
+      hype: {
+        score: 74,
+        signals: ["The Game Awards 2026 の発売時期発表枠で扱われ、当日に日米の媒体が一斉に報じた", "ファミ通の期待榜 PS5 版が 122 票で 14 位に入っており、国内の関心が高い", "2026 年夏の初公開から半年で時期が具体化し、シリーズ恒例の年末商戦外の大型作として位置づく"]
+      },
+      tags: ["リメイク", "サバイバルホラー", "カプコン", "TGA2026", "定档"]
+    },
+    {
+      id: "armored-core-prisoners-vigil",
+      company: "FromSoftware",
+      companyJp: "株式会社フロム・ソフトウェア",
+      bucket: "new",
+      platformClass: "console",
+      announceDate: "2026-12-11（The Game Awards 2026 で 2027 年発売を発表）",
+      capturedAt: "2026-12-11",
+      title: {
+        jp: "ARMORED CORE PRISONER'S VIGIL",
+        cn: "装甲核心 PRISONER'S VIGIL",
+        en: "ARMORED CORE PRISONER'S VIGIL"
+      },
+      genre: "メカアクション",
+      platforms: ["PlayStation 5", "Xbox Series X|S", "PC (Steam)"],
+      release: "2027年（予定）",
+      releasePrecision: "年",
+      summary: "FromSoftware 与万代南梦宫共同开发的新作《ARMORED CORE PRISONER'S VIGIL》在 The Game Awards 2026 上发表，预定 2027 年登陆 PS5／Xbox Series X|S／Steam。日本国内由 FromSoftware 自行销售，海外由万代南梦宫负责。舞台是恐怖主义蔓延的荒废世界，玩家作为「被政府收监的囚犯」被编入劳役部队，执行危险任务并驾驶 AC。官方称 2023 年的《AC6》是本作进化的原点，杰夫·基利在台上表示本作支持跨平台多人联机。",
+      highlight: "【12-11 TGA2026 発表】フロム・ソフトウェアとバンダイナムコエンターテインメントの共同開発による『ARMORED CORE PRISONER'S VIGIL』が 2027 年に発売決定。　国内販売はフロム・ソフトウェア、海外はバンダイナムコが担当。対応機種は PS5／Xbox Series X|S／Steam で、クロスプレイのマルチプレイ対応が明かされた。",
+      console: {
+        status: "2027 年発売予定（詳細未発表）",
+        os: ["PlayStation 5", "Xbox Series X|S", "PC（Steam）"],
+        monetization: "未発表",
+        developer: "フロム・ソフトウェア／バンダイナムコエンターテインメント（共同開発）",
+        publisher: "フロム・ソフトウェア（国内）／バンダイナムコエンターテインメント（海外）",
+        region: "日本／北中南米／欧州／オセアニア／中東／アフリカ／アジア",
+        distribution: "未発表",
+        stores: ["PlayStation Store", "Microsoft Store", "Steam"],
+        features: ["パーツを組み替えて自分好みのメカを作る、『ARMORED CORE』シリーズの最新作", "アセンブルの幅を広げるパーツの充実と、多彩なプレイスタイルに応える新要素", "舞台はテロリズムがはびこる荒廃した世界。プレイヤーは政府に収監された囚人として労役部隊に徴用される", "クロスプレイに対応したマルチプレイを実装予定"],
+        synopsis: "荒廃した世界で、収監された囚人が労役部隊として危険な任務に就き、AC を駆る。パーツの組み替えによるアセンブルと三次元機動のアクション、新しい舞台の重厚なストーリーを融合させる。",
+        ipSource: "『ARMORED CORE』シリーズ（フロム・ソフトウェア／バンダイナムコエンターテインメント）",
+        series: "『ARMORED CORE VI FIRES OF RUBICON』（2023 年・世界累計 400 万本）が進化の原点とされる"
+      },
+      news: [
+        {
+          source: "4Gamer.net（2026-12-11 両社発表・2027 年発売と国内／海外の販売分担）",
+          url: "https://www.4gamer.net/games/999/G999901/20261211042/"
+        },
+        {
+          source: "公式サイト（ARMORED CORE）",
+          url: "https://www.armoredcore.net/"
+        }
+      ],
+      videos: [
+        {
+          label: "発表トレーラー（4Gamer 記事内に埋め込み）",
+          platform: "媒体",
+          url: "https://www.4gamer.net/games/999/G999901/20261211042/"
+        }
+      ],
+      hype: {
+        score: 84,
+        signals: ["The Game Awards 2026 の発表枠で公開され、前作『AC6』の世界累計 400 万本という実績が引き合いに出された", "フロム・ソフトウェアとバンダイナムコの共同開発で、国内販売をフロムが担う体制が明示された", "クロスプレイ対応のマルチプレイというシリーズの方向性が当日のステージで言及された"]
+      },
+      tags: ["新作発表", "メカ", "フロム・ソフトウェア", "バンダイナムコ", "TGA2026"]
     }
   ],
   /* ---------------------------------------------------------
@@ -18347,9 +18783,9 @@ window.OBSERVATORY = {
           { name: "任天堂株式会社", short: "Nintendo", status: "covered", gameIds: ["metroid-ravenous", "zelda-oot-remake", "xenoblade-genesis", "splatoon-raiders", "nintendo-switch-sports-resort"] },
           { name: "株式会社ソニー・インタラクティブエンタテインメント", short: "SIE", status: "watch", note: "本社位于美国加州，本台按其日系阵营属性纳入观察；PS 平台作品已散见于各条目" },
           { name: "株式会社セガ", short: "SEGA", status: "covered", note: "子会社 ATLUS 已建卡并标注 ATLUS（SEGA）；9/16 の TGS2026 開幕之夜で龍が如くスタジオの完全新規 IP『STRANGER THAN HEAVEN』（2027-01-15）が、9/17 には『クレイジータクシー ワールドツアー』の TGS プレイアブル出展が確定。2026-07-30 には GPTRACK50 の新規 IP『Stupid Never Dies』（10-21 発売）の共同パブリッシング体制を発表した", gameIds: ["persona-6", "persona-4-revival", "metaphor-refantazio-switch2", "stranger-than-heaven", "crazy-taxi-world-tour", "stupid-never-dies"] },
-          { name: "株式会社バンダイナムコエンターテインメント", short: "Bandai Namco", status: "covered", gameIds: ["idolmaster-sidem-console", "blood-of-dawnwalker", "onepiece-marine-gourmet", "bleach-mirrors-high", "digimon-up", "ace-combat-8-wings-of-theve", "dragon-ball-xenoverse-3", "gundam-rogue-orbit", "kinnikuman-muscle-tag-match-reiwa", "gundam-blitz-order", "tales-of-eternia-remastered", "digimon-alysion", "gundam-battle-operation-3"] },
+          { name: "株式会社バンダイナムコエンターテインメント", short: "Bandai Namco", status: "covered", gameIds: ["idolmaster-sidem-console", "blood-of-dawnwalker", "onepiece-marine-gourmet", "bleach-mirrors-high", "digimon-up", "ace-combat-8-wings-of-theve", "dragon-ball-xenoverse-3", "gundam-rogue-orbit", "kinnikuman-muscle-tag-match-reiwa", "gundam-blitz-order", "tales-of-eternia-remastered", "digimon-alysion", "gundam-battle-operation-3", "tales-of-the-abyss-reprize"] },
           { name: "株式会社スクウェア・エニックス", short: "Square Enix", status: "covered", gameIds: ["ff7-revelation", "ff-resonance", "kingdom-hearts-4", "dq-monsters-withered-world", "romancing-saga-3-destinies-united", "dragon-quest-xi-s-switch-2", "dq-rpg-makaitju"] },
-          { name: "株式会社カプコン", short: "Capcom", status: "covered", gameIds: ["mhw-switch2-ascendance", "onimusha-way-of-the-sword", "mega-man-dual-override", "dragon-dogma-2-dark-arisen", "resident-evil-switch-2-trilogy"], note: "9/16 23:00 JST の「Capcom Spotlight | TGS 2026」で Monster Hunter Wilds: Ascendance／Dragon's Dogma 2: Dark Arisen／Mega Man: Dual Override／Street Fighter 6 の 4 本を扱う。9/9 の Nintendo Direct では『ロックマン デュアルオーバーライド』の 2027 年春発売に加え、『バイオハザード RE:2／RE:3／RE:4』の Nintendo Switch 2 版（10/16）も発表された" },
+          { name: "株式会社カプコン", short: "Capcom", status: "covered", gameIds: ["mhw-switch2-ascendance", "onimusha-way-of-the-sword", "mega-man-dual-override", "dragon-dogma-2-dark-arisen", "resident-evil-switch-2-trilogy", "ace-attorney-next-chapter", "dead-rising-reckoning", "biohazard-re-veronica"], note: "9/16 23:00 JST の「Capcom Spotlight | TGS 2026」で Monster Hunter Wilds: Ascendance／Dragon's Dogma 2: Dark Arisen／Mega Man: Dual Override／Street Fighter 6 の 4 本を扱う。9/9 の Nintendo Direct では『ロックマン デュアルオーバーライド』の 2027 年春発売に加え、『バイオハザード RE:2／RE:3／RE:4』の Nintendo Switch 2 版（10/16）も発表された" },
           { name: "株式会社コナミデジタルエンタテインメント", short: "KONAMI", status: "covered", gameIds: ["castlevania-classic-mobile", "rhapsody-in-scarlet", "project-zircon", "rev-noir", "suikoden-star-leap", "castlevania-belmonts-curse", "silent-hill-townfall", "yu-gi-oh-tag-force-gx"] },
           { name: "株式会社コーエーテクモゲームス", short: "Koei Tecmo", status: "covered", gameIds: ["wo-long-2-wings-of-ember", "attack-on-titan-3", "atelier-karia", "haruka-ryugu-no-miko", "nobunaga-hishou", "sophiechat-ai", "dynasty-warriors-3-complete-edition-remastered", "apothecary-diaries-false-imperial-brother", "winning-post-dreams"], note: "Team NINJA の『Wo Long 2: Wings of Ember』を 2027-03-04 に世界同時発売決定（9/16、TGS2026 開幕前夜に発表）。シリーズ第 1 作は 2023 年 3 月の『Wo Long: Fallen Dynasty』。女性向けブランド ルビーパーティー の『遙かなる時空の中で 龍宮の神子』（2025-11-28 サービス開始済み）も当社の自社配信タイトルで、2026-09-01 に新八葉 武田信玄 を追加、TGS2026 に出展した（9/19 14:30 の TGS2026 特別ステージで『信長の野望・飛翔』の都市築内政復活・主題歌・企業コラボ・発売時期を発表。9/10 には東宝 TOHO Games と共同で『薬屋のひとりごと ～偽りの皇弟～』（開発：ガスト／2027 年初頭、Switch 2・Switch・PS5・Steam）を発表した）" },
         ]
@@ -18360,7 +18796,7 @@ window.OBSERVATORY = {
         sub: "",
         items: [
           { name: "株式会社アトラス", short: "ATLUS", status: "covered", gameIds: ["persona-6", "persona-4-revival", "metaphor-refantazio-switch2"] },
-          { name: "株式会社フロム・ソフトウェア", short: "FromSoftware", status: "covered", gameIds: ["the-duskbloods"] },
+          { name: "株式会社フロム・ソフトウェア", short: "FromSoftware", status: "covered", gameIds: ["the-duskbloods", "armored-core-prisoners-vigil"] },
           { name: "株式会社レベルファイブ", short: "LEVEL-5", status: "covered", gameIds: ["professor-layton-new-world-of-steam", "layton-curious-village-remake", "layton-tsukuyomi-kaguya", "yokai-watch-2-hadou", "inazuma-eleven-bold-revolution", "holy-horror-mansion", "decapolice", "snack-world-reloaded", "puchipoyon-fantasy-world"], note: "9/10「LEVEL5 VISION 2026 II 夢」一次公布 10 个标题，本台为其建卡 7 件（主机/PC 6＋手游 1）" },
           { name: "株式会社日本一ソフトウェア", short: "Nippon Ichi", status: "covered", gameIds: ["honogurashi-no-niwa", "gobble"], note: "《ほの暮しの庭》7/30 発売・国内累計20万本突破。社内提案制度「Project Pitch Fest」から生まれた横スクロールアクション『GOBBLE（ガブル）』を 2026-09-24 に発売した" },
           { name: "株式会社スパイク・チュンソフト", short: "Spike Chunsoft", status: "covered", gameIds: ["danganronpa-2x2"] },
@@ -18382,7 +18818,7 @@ window.OBSERVATORY = {
         label: "スマートフォン・ソーシャルゲーム・オンラインゲーム企業",
         sub: "",
         items: [
-          { name: "株式会社Cygames", short: "Cygames", status: "partial", note: "仅子会社 Cygames Edge 建卡；Cygames 本体待补。9/14〜15 に中小規模タイトル向けの新ブランド構想が報じられた（『8 番出口』型の単規則短編が市場で成立したことへの対応）", gameIds: ["where-the-seeds-fall"] },
+          { name: "株式会社Cygames", short: "Cygames", status: "covered", note: "Cygames 本体の新作『LOST ORDER』を 2026-12-11 に建卡（TGA2026 で再始動発表・2027 年内配信予定）。子会社 Cygames Edge の『Where the Seeds Fall』に続く 2 本目", gameIds: ["where-the-seeds-fall", "lost-order"] },
           { name: "株式会社ラセングル", short: "Lasengle", status: "watch", focus: true },
           { name: "株式会社WFS", short: "Wright Flyer Studios", status: "covered", gameIds: ["another-eden-begins"], note: "『アナザーエデン 時空を超える猫』の第 1 部を買い切り JRPG として作り直した『Another Eden Begins』を 9/17 に発売（Switch 2／Switch／Steam）。ガチャを完全撤廃" },
           { name: "株式会社マイネット", short: "mynet", status: "watch" },
@@ -18541,8 +18977,25 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    headline: "12-11 朝の部：創場パートナーズの高校野球監督育成 SLG『白球ナイン』が iOS／Android で配信中と判明（配信開始 11-11）。TGA2026 開幕直後、カプコンは『モンハンワイルズ：アセンダンス』の OBT を本日 14:00 からと発表。",
+    headline: "12-11 夜の部：TGA2026 で国産大手が相次ぎ発表。Cygames『LOST ORDER』が再始動し 2027 年内配信へ、カプコン『逆転裁判』完全新作、バンナム『テイルズ オブ ジ アビス リプリゼ』。スマホは LINEヤフー『LINE どうぶつ界隈』。",
     history: [
+      {
+        at: "2026-12-11 19:00",
+        scene: "定時巡検（12-11 夜の部・実実行 19:40）",
+        items: [
+          "【結論】増分区間＝12-11 09:05（前回コミット a8e23ed の実実行）〜12-11 19:00（日本時間 12-11 10:05〜20:00）。条目は 303 → 310（新規 7／更新 4）。内訳は純スマホの新規 2、主机・PC の新規 5、既存 4 本の更新（主机・PC 3／跨平台 1）。本場の増分はほぼ The Game Awards 2026 で、その中から日本資本の発表だけを拾った。",
+          "【新規・スマホ本命】『LOST ORDER』＝Cygames。12-11 11:53 に TGA2026 での再始動を発表した（4Gamer）。2016 年発表・2017 年クローズドβのまま止まっていたオリジナル RPG で、松野泰己（シナリオ）・吉田明彦（アート）・岡田佑次（プロデューサー）が続投し、グラフィックスを一新、ゲーム性も大きく変えて 2027 年内に iOS／Android で配信予定。課金形態・配信日・事前登録はいずれも未発表。当日中に 4Gamer が開発陣インタビューも掲載している。",
+          "【新規・スマホ】『LINE どうぶつ界隈』＝LINEヤフー（開発：アプリファクトリーはるni）。12-11 に「LINE ポイゲ」での新作として国内発表され、配信開始は 12-08（Google Play、iPhone／Android、無料）。どうぶつを旅に送って 47 都道府県の写真とおみやげを集める放置型ポイ活で、待機中もコインが貯まり LINE ポイントに交換できる。旅先の写真はゲーム内 SNS「ZOO」に投稿できる。12-08〜12-10 の各場次が素通りしていた漏収分。",
+          "【新規・主机PC（TGA2026）】カプコンが 3 本——『逆転裁判』シリーズ完全新作（巧舟が監督・脚本、Switch 2／PS5／XSX／Steam、発売日未定、制作決定映像で成歩堂龍一 CV.梶裕貴・裁判長 CV.杉田智和）、『デッドライジング レコニング』（2028 年、映画スタジオの人工島シネカディアが舞台）、『バイオハザード RE:ベロニカ』（発売時期が 2027 年秋に確定、2nd トレーラー公開）。",
+          "【新規・主机PC（TGA2026）】バンダイナムコ『テイルズ オブ ジ アビス リプリゼ』（2005 年作のリメイク、2027 年、PC／Switch 2／PS5／XSX）、フロム・ソフトウェア×バンダイナムコ『ARMORED CORE PRISONER'S VIGIL』（2027 年、PS5／XSX／Steam、国内販売はフロム、クロスプレイ対応）。",
+          "【更新】『The Duskbloods』＝発売日が 2027-03-18 に決定し、同日発売の限定版・コレクターズエディション・amiibo も発表。『ロックマン：デュアル オーバーライド』＝発売日発表を兼ねる番組「Rockman Anniversary Special」が 12-17 7:00 配信（約 16 分）に決定。『キングダム ハーツ IV』＝TGA2026 で最新トレーラー（ホーンテッドマンション／ズートピア／ヴィンセント）を公開、2027 年後期のまま。『桃源暗鬼 Crimson Inferno』＝パーティ編成・育成・バトル内容を公開、12-15 配信。",
+          "【見送り・口径】TGA2026 の非日本資本（Saber Interactive の KOTOR リメイク、NetherRealm の Injustice 3、ProbablyMonsters の Dawnfire、505 Games の ARMED FANTASIA 関連、韓国資本の Vindictus: Defying Fate など）は条目化せず。三上真司 UNBOUND の新作 3 本（PROJECT SANGUIS／LUFONA／SHIFT UP との Codename: Rain）は日本資本だが本場では個別条目を起こさず、次場で一次源（公式サイト・プレスリリース）を確認してから判断する。『バイオハザード レクイエム』追加 DLC、『モンハンワイルズ：アセンダンス』OBT、ぷよクエ聖夜 CP、雀魂・ウマ娘など稼働中の内容更新は不収録。中国資本のレーシング RPG『無限速』（Siphon Game Studio／中国）は紅線で社名・作品名とも不記載。",
+          "【漏収核查】IP 別に 鬼滅の刃（12-15 19:00 の新情報番組待ち、本場も追加なし）／呪術廻戦／ブルーロック／ホロライブ／薬屋のひとりごと／桃源暗鬼を照合し、日方主導で未収録だったスマホ新作は『LINE どうぶつ界隈』1 本のみ。TGA2026 分は 4Gamer RSS（12-11 09:00〜19:54 の 91 本）＋AppBank ゲーム分類 12-11 付＋Nintendo Everything を突き合わせ、日本資本の発表を網羅的に拾った。",
+          "【期待榜】読者期待榜は asOf 2026-12-06（投票期間 11-18〜11-24、1 位ポケモン Winds／Waves 641 票）より新しい一次集計が確認できず、mostWanted は 9 場連続で据え置き。次回は 12-13 付の見込み。",
+          "【会社地図】新規 7 本のうち会社として増えるのは 0 社（Cygames・カプコン・バンダイナムコ・フロムは既登録、LINEヤフーは母集団外のプラットフォーム事業者）。Cygames は status を partial → covered に変更し gameIds に『LOST ORDER』を追加、カプコン 3 本・バンナム 1 本・フロム 1 本を gameIds に追加。地図 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で住所・座標・officeKind・hqLat／hqLng は無変更、games のみ機械再計算。",
+          "【次場】12-12 20:00『聖痕のアルテミスト』リリース直前特番、12-15 『桃源暗鬼 Crimson Inferno』配信と鬼滅の刃 新情報番組（タイトル・ジャンル公表）、12-17『Rockman Anniversary Special』7:00 と『雨のちハレ女』配信、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信・World Rivals Pickleball の CBT 開始。三上真司 UNBOUND の新作 3 本と、ファミ通 12-13 付の期待榜を一次源で確認する。"
+        ]
+      },
       {
         at: "2026-12-11 09:00",
         scene: "定時巡検（12-11 朝の部・実実行 09:05）",
@@ -18558,24 +19011,7 @@ window.OBSERVATORY = {
           "【会社地図】新規 1 社（創場パートナーズ）は会社概要（本社所在地）を一次源で取得できず、地図の母集団（50 社＋extra 52 家）外のため、社数・座標・officeKind・hqLat／hqLng は無変更（101 社＝hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）。全社の games フィールドを機械再計算し、ドリフト 0 件を確認。meta.asOf を 2026-12-11 に更新。geo-check は 111 件で要確認 0 件（exit 0）。",
           "【次場】TGA2026 の残りのワールドプレミア（日本メーカー分を優先して照合）、12-12 20:00『聖痕のアルテミスト』リリース直前特番、12-15 鬼滅の刃 新情報番組と『桃源暗鬼 Crimson Inferno』配信、12-17『雨のちハレ女』、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』。"
         ]
-      },
-      {
-        at: "2026-12-10 19:00",
-        scene: "定時巡検（12-10 夜の部・実実行 19:00）",
-        items: [
-          "【結論】増分区間＝12-10 09:20（前回コミット c4cef85 の実実行）〜12-10 19:00（日本時間 12-10 10:20〜20:00）。条目は 300 → 302（新規 2／更新 1）。内訳は純スマホの新規 1、跨平台（スマホ＋Switch＋PC）の新規 1、スマホの更新 1。主机・PC 単独の新規はゼロ。",
-          "【新規・スマホ本命】『World Rivals Pickleball』＝Scalar株式会社（東京都渋谷区円山町 5-5 Navi渋谷V 3階・代表取締役 吉田光志）。12-07 に公式サイトを開設して第 1 回クローズドβテストの参加者募集を開始、12-09 に日程を確定し、12-10 に国内報道が出た。テストは 12-21 12:00〜2027-01-11 23:59、日本国内 13 歳以上（18 歳未満は保護者同意）が対象。ピックルボールのプロツアー「World Rivals」を舞台に、8 選手の固有スキルと必殺「アルティメット」、1on1／2on2、iOS と Android のクロスプレイを備える。養成はタレント（技 6 段階）・潜在能力（赤緑青のピース）・装備（パドル／シューズ）の 3 系統。課金はスキン中心で Pay to Win を排し、正式サービスは 2027 年初旬、eスポーツ展開も構想する。",
-          "【新規・跨平台】『おもちゃの迷路』＝株式会社ドリームオンライン（ライセンス元：株式会社PHP研究所）。12-10 に Switch／iOS／Android／Steam で同時配信した。「迷路絵本」シリーズ第 14 弾（香川元太郎・香川志織、累計 330 万部）のゲーム化第 2 弾で、全 12 ステージ×4 種類（めいろ・青いめいろ・かくしえ・クイズ）、買い切り 1,500 円（12-24 まで 30％OFF の 1,050 円、Android は 12-23 まで）、広告・課金・通信なし、総ルビ付き。",
-          "【更新・スマホ】『桃源暗鬼 Crimson Inferno』＝Com2uS Japan。12-10 に配信前の物語情報を公開した。メインストーリーは全 6 章で、TV アニメの追体験に加えてゲームオリジナルのエピソードを収録。声優は一ノ瀬四季＝浦和希、無陀野無人＝神谷浩史、皇后崎迅＝西山宏太朗、屏風ヶ浦帆稀＝石見舞菜香、桃宮唾切＝岸尾だいすけ、桃草蓬＝伊瀬茉莉也。商店街での交流で親密度を上げるとキャラ別サブストーリーと特別背景・称号が解放される。配信は 12-15 予定で変更なし。",
-          "【見送り・口径】『ライバルスターズ ホースレーシング』日本語版（松竹ゲームズ・12-10 家庭用発売）は海外開発作の国内ローカライズで、作品本体が窗口左端より前に海外で成立しているため条目化せず。『Aeruta（アルタ）』の家庭用版（グラビティゲームアライズ・12-10）は 2025 年から PC 展開済みの本体に機種を追加したもので、本体レベル展開としても新規条目にはしない。『SUPERやのまんCOLLECTION』『薄桜鬼異聞』『進撃の巨人3』『コメンテーター』など本日の家庭用発売は既報・再掲のため条目を動かさない。稼働中の内容更新（駅メモ！×JR九州、イナイレクロス 0.5 周年、クロエコ新★5、Warframe: Tau、ポケモンSleep ホリデー）は不収録。",
-          "【業界メモ】Cygames は 12-08 から続く緊急メンテナンス中の全 5 タイトルを AWS へ移行し、あわせてデータ漏えいを確認したと 12-10 18:26 に公表した（4Gamer）。作品本体の新規発表ではないため条目は動かさず、ここに留保する。",
-          "【未確認・継続】『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』は 12-10 配信のラインナップだが、本場でも配信開始を一次源で確認できず（公式サイトは外部 HTTPS 制限で到達不可、国内メディアの配信開始報道もなし）、状態は据え置き。次場で再確認する。",
-          "【漏収核查】4Gamer の RSS（12-10 09:00 まで）とトップ（10:00〜19:43 の全 22 本）、AppBank ゲーム分類の 12-10 付 40 本超、gamebiz 新着（12-10 10:15 まで）、PR TIMES「スマホゲーム」タグを突き合わせた。IP 別では 鬼滅の刃（12-15 19:00 の『鬼殺隊報 特別版』でタイトルとジャンルを公表、本場も追加情報なし＝条目化は発表後）、呪術廻戦、ホロライブ、ブルーロック、東京リベンジャーズを照合し、日方主導で未収録だったスマホ新作は『World Rivals Pickleball』1 本のみ。",
-          "【期待榜】週刊ファミ通 2026 年 12 月 24 日号（No.1975）が 12-10 に発売されたが、読者期待榜の一次集計は 12-06 付（投票期間 11-18〜11-24、1 位ポケモン Winds／Waves 641 票）より新しいものが確認できず、mostWanted は asOf 2026-12-06 で 7 場連続据え置き。次回は 12-13 付の見込み。",
-          "【会社地図】新規 2 社（Scalar株式会社・株式会社ドリームオンライン）はいずれも地図の母集団（50 社＋extra 52 家）外のため、社数・座標・officeKind・hqLat／hqLng は無変更（101 社＝hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）。全社の games フィールドを機械再計算しドリフト 0 件を確認。meta.asOf は既に 2026-12-10。geo-check は 111 件で要確認 0 件（exit 0）。",
-          "【次場】12-12 20:00『聖痕のアルテミスト』リリース直前特番、12-15 鬼滅の刃 新情報番組（タイトル・ジャンル公表）と『桃源暗鬼 Crimson Inferno』配信、12-17『雨のちハレ女』、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信・World Rivals Pickleball の CBT 開始。『ミクコレ Re:Merge』の配信開始可否と、ファミ通 12-13 付の期待榜を一次源で再確認する。"
-        ]
-      },
+      }
     ]
   },
 };
