@@ -24,7 +24,7 @@
 
 window.OBSERVATORY_MAP = {
   meta: {
-    asOf: "2026-12-11",
+    asOf: "2026-12-12",
     count: 101,
     onMap: 91,
     outsideTokyo: 10,
@@ -814,7 +814,7 @@ window.OBSERVATORY_MAP = {
       addr: "宮城県仙台市青葉区国見ケ丘5-37-32-1", pref: "宮城県",
       lat: 38.284016, lng: 140.826157, hqLat: 38.284016, hqLng: 140.826157, precision: "block",
       officeKind: "out", officeLabel: "本社", hqAddr: "宮城県仙台市青葉区国見ケ丘5-37-32-1",
-      logo: null, games: 1,
+      logo: null, games: 2,
       match: ["PiXEL"],
       top: null,
       eq: [

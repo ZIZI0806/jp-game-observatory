@@ -16,9 +16,9 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-11T19:40:00+08:00",
-    edition: "2026-12-11",
-    window: "2026-10-11 ~ 2026-12-11（滚动最近 2 个月）",
+    updatedAt: "2026-12-12T09:20:00+08:00",
+    edition: "2026-12-12",
+    window: "2026-10-12 ~ 2026-12-12（滚动最近 2 个月）",
     sources: [
       { name: "Famitsu (週刊ファミ通)", url: "https://www.famitsu.com/" },
       { name: "AppBank ゲーム", url: "https://www.appbank.net/category/game" },
@@ -2738,16 +2738,17 @@ window.OBSERVATORY = {
       companyJp: "株式会社スクウェア・エニックス",
       bucket: "update",
       platformClass: "console",
-      announceDate: "2026-09-20（日本ゲーム大賞 2026 フューチャー部門 受賞）",
-      capturedAt: "2026-09-20",
+      announceDate: "2026-12-11（TGA2026 新トレーラー Battle for the Planet 公開）",
+      capturedAt: "2026-12-12",
       title: { jp: "FINAL FANTASY VII REVELATION", cn: "最终幻想 VII 启示录", en: "FINAL FANTASY VII REVELATION" },
       genre: "RPG（Remake 三部曲终章）",
       platforms: ["PS5", "Nintendo Switch 2", "Xbox Series X|S", "PC (Steam / Epic)"],
       release: "2027-04-08",
       releasePrecision: "日",
       summary: "Nintendo Direct 9/9 确认最终发售日为 2027 年 4 月 8 日，全平台同步。玩家可搭乘飞空艇 Highwind 自由飞行、跳伞任意降落，实现无缝天地切换；新增可操作角色 Vincent Valentine 与 Cid Highwind，并导入可切换职业动作的「FITS」系统。",
-      highlight: "【日本ゲーム大賞 9/20】フューチャー部門（未発売の TGS2026 出展作 537 作品から一般投票で 10 本）を受賞。　【TGS2026 9/17】Square Enix 展台以本作为绝对核心：三部曲终章全球首个一般试玩（公开飞空艇世界地图与「Trinity」三人连携战斗），另设巨型「陨石」装置与贯穿 Remake／Rebirth／Revelation 的专属拍照点；PlayStation 展台的 PS Plus 优先试玩 4 款亦含本作。　2027-04-08 全平台同步，本世代最大规模 RE 企划在此收束。",
+      highlight: "【12-11 TGA2026 新トレーラー「Battle for the Planet」】カダージュ（『ADVENT CHILDREN』）とナイツオブラウンドが初登場し、ヴィンセントの操作可能も改めて示された。2027-04-08 の全 6 プラットフォーム同時発売は据え置きで、Steam には発売後 12 か月以内配信の Story Expansion Pass（DLC1「セフィロス」／DLC2「ヴィンセント＆タークス」）が出現した。　【日本ゲーム大賞 9/20】フューチャー部門（未発売の TGS2026 出展作 537 作品から一般投票で 10 本）を受賞。　【TGS2026 9/17】Square Enix 展台以本作为绝对核心：三部曲终章全球首个一般试玩（公开飞空艇世界地图与「Trinity」三人连携战斗），另设巨型「陨石」装置与贯穿 Remake／Rebirth／Revelation 的专属拍照点；PlayStation 展台的 PS Plus 优先试玩 4 款亦含本作。　2027-04-08 全平台同步，本世代最大规模 RE 企划在此收束。",
       news: [
+        { source: "GameSpark（2026-12-11 TGA2026 新トレーラー／カダージュ登場）", url: "https://en.gamespark.jp/article/2026/12/11/3226.html" },
         { source: "Square Enix 官方新闻稿", url: "https://press.na.square-enix.com/FINAL-FANTASY-VII-REVELATION-ANNOUNCED-EXPERIENCE-THE-JOURNEYS-END-IN-" },
         { source: "Siliconera（gamescom 预告解析）", url: "https://www.siliconera.com/see-the-gamescom-2026-ffvii-revelation-trailer/" },
         { source: "Games Reviews（TGS 展台阵容）", url: "https://gamesreviews.com/news/09/square-enixs-tgs-2026-lineup-playable-ff7-revelation-resonance-demos-kh-collection-ports/" },
@@ -2837,16 +2838,17 @@ window.OBSERVATORY = {
       companyJp: "株式会社アトラス",
       bucket: "update",
       platformClass: "console",
-      announceDate: "2026-09-17（TGS2026 初日に ATLUS が対応機種と作品位置づけを正式確認）",
-      capturedAt: "2026-09-17",
+      announceDate: "2026-12-11（TGA2026 の 30 周年記念映像で主人公を初公開）",
+      capturedAt: "2026-12-12",
       title: { jp: "Persona 6", cn: "女神异闻录 6", en: "Persona 6" },
       genre: "RPG",
       platforms: ["Xbox Series X|S", "Xbox on PC", "PS5", "Steam", "Nintendo Switch 2"],
       release: "未定",
       releasePrecision: "未定",
       summary: "系列正统编号新作，继承「日常生活 × 社交关系 × 超自然冒险」三大支柱，舞台与角色全新。Nintendo Direct 9/9 确认将登陆 Switch 2。此前在 Xbox Games Showcase 2026 首发时，ATLUS 同时公布系列全球累计销量突破 3000 万套。9/17 的 TGS2026 首日，ATLUS 正式确认本作对应 PS5／Xbox Series X|S／PC（Microsoft Store・Steam），并定调为「独立故事＋全新角色阵容」，发售日仍未公布。",
-      highlight: "【TGS2026 9/17】ATLUS 于开幕日正式确认登陆 PS5／Xbox Series X|S／PC（Microsoft Store・Steam），并说明是「独立故事＋全新角色阵容」，发售日仍未定。　Switch 2 版加入后，Persona 6 成为极少数确认覆盖微软 / 索尼 / 任天堂 / PC 全阵营的日式 RPG。",
+      highlight: "【12-11 TGA2026 で主人公を初公開】ペルソナ 30 周年のオーケストラ演奏に続いて短い新映像が流れ、3 人のシルエットと金髪・緑目の主人公が初登場、新曲の一部も披露された。発売日は依然未発表で、対応機種は PS5／Xbox Series X|S／PC／Nintendo Switch 2 のまま。　【TGS2026 9/17】ATLUS 于开幕日正式确认登陆 PS5／Xbox Series X|S／PC（Microsoft Store・Steam），并说明是「独立故事＋全新角色阵容」，发售日仍未定。　Switch 2 版加入后，Persona 6 成为极少数确认覆盖微软 / 索尼 / 任天堂 / PC 全阵营的日式 RPG。",
       news: [
+        { source: "GamesRadar+（2026-12-11 TGA2026 主人公初公開の報道）", url: "https://www.gamesradar.com/games/persona/latest-persona-6-reveal-at-least-shows-us-what-looks-like-the-main-character" },
         { source: "ATLUS 官方新闻稿", url: "https://www.chalgyr.com/2026/06/news-persona6-comingsoon.html" },
         { source: "GameMeca（Nintendo Direct 汇总）", url: "https://www.gamemeca.com/en/view.php?gid=1780300" },
         { source: "Nintendo Everything（Famitsu 期待榜）", url: "https://nintendoeverything.com/famitsus-most-wanted-games-september-13-2026" }
@@ -18764,6 +18766,99 @@ window.OBSERVATORY = {
         signals: ["The Game Awards 2026 の発表枠で公開され、前作『AC6』の世界累計 400 万本という実績が引き合いに出された", "フロム・ソフトウェアとバンダイナムコの共同開発で、国内販売をフロムが担う体制が明示された", "クロスプレイ対応のマルチプレイというシリーズの方向性が当日のステージで言及された"]
       },
       tags: ["新作発表", "メカ", "フロム・ソフトウェア", "バンダイナムコ", "TGA2026"]
+    },
+    {
+      id: "bike-life",
+      company: "WIZ K.K.",
+      companyJp: "WIZ株式会社",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-11（App Store 配信開始の国内報道）",
+      capturedAt: "2026-12-12",
+      title: { jp: "BIKE LIFE ーきままな旅と、小さな冒険ー", cn: "BIKE LIFE ～悠然旅途与小小冒险～（官方简中名未公布）", en: "BIKE LIFE" },
+      genre: "ロールプレイングアドベンチャー（ドット絵ツーリング ADV）",
+      platforms: ["iOS（iPhone）"],
+      release: "2026-12-10（App Store のリリース表記）",
+      releasePrecision: "日",
+      summary: "日本厂商 WIZ（WIZ株式会社）自社企划、开发、发行的像素风摩托旅行冒险游戏，2026-12-10 起在 App Store 上线（仅 iPhone、iOS 16 以上），基本免费、完全不显示广告、无需账号注册，追加包「九州編」为 600 日元买断。玩家是小杂志《BIKE LIFE》的「旅の通信員」，骑着 50cc 摩托从车行二楼的编辑部出发：先看当下天气与一小时后的云图决定走不走，再核对油量、胎压、胎沟、机油与紧固件，决定带雨具还是帐篷。路上油表见底要算计下一个加油站，体力耗尽就要在道の駅休息；与旅人搭话交换游戏内 SNS 后，下次旅途还能重逢、遇困时求援。回到编辑部把见闻写成报道换取稿费，作为下一趟的路费。收录 60 名以上人物、1,000 种以上对话、80 种以上事件。",
+      highlight: "【12-11 国内報道／12-10 配信開始】WIZ のドット絵ツーリング ADV が iPhone 向けに配信中。　50cc で天気・ガソリン・体力と相談しながら走り、道の駅での一期一会を持ち帰って雑誌の記事と原稿料に変える。登場人物 60 人以上・会話 1,000 種以上・出来事 80 種以上、広告なし・アカウント登録不要で、追加パック「九州編」は 600 円の買い切り。",
+      mobile: {
+        status: "正式サービス中",
+        os: ["iOS（iOS 16 以降の iPhone）"],
+        monetization: "基本無料（追加パック「九州編」600 円の買い切り＋アプリ内課金あり／広告なし）",
+        preReg: {
+          open: false,
+          since: "公式発表なし（事前登録を置かずに配信開始）",
+          reward: "公式発表なし"
+        },
+        developer: "WIZ株式会社（WIZ K.K.）",
+        publisher: "WIZ株式会社（WIZ K.K.）",
+        region: "日本（日本語のみ）",
+        distribution: "App Store（iOS 16 以降の iPhone・1 人用）",
+        payment: [],
+        ipSource: "オリジナル IP（WIZ の自社企画。既存 IP のライセンスではない）",
+        series: "WIZ のオリジナル新作。シリーズ化・続編の発表はなし",
+        features: [
+          "50cc のバイクで走るツーリングをドット絵で再現。天気・気温が刻々と変わり、1 時間後の空模様を見て走るか休むかを決める",
+          "出発前の点検（ガソリン・空気圧・タイヤの溝・オイル・増し締め）と荷造りを実施。点検しておけば故障しにくく、予備プラグと工具があれば旅先で自力修理できる",
+          "登場人物 60 人以上・会話 1,000 種以上・出来事 80 種以上。返す言葉で旅の展開と持ち帰る記事が変わる",
+          "旅の記録が雑誌の記事になり、原稿料が次の旅の資金になる。依頼ごとから不思議な目撃まで 80 種以上の出来事を収録",
+          "追加パック「九州編」は熊本を拠点に阿蘇・天草の全 6 ルート・33 ロケーション、新たに 68 人と出会う内容で、セーブ枠が 3→6 に増える"
+        ],
+        synopsis: "プレイヤーはバイク屋の二階に編集部を構える小さな雑誌「BIKE LIFE」の旅の通信員。50cc の相棒と出かけ、道中で出会った人や出来事を持ち帰って記事にする。空模様と体力とガソリンの残りを読み違えるとその日の予定が変わる、シンプルだが手触りのリアルな旅を、すきま時間に遊べる粒度で描く。",
+        cast: "公式発表なし（登場人物 60 人以上だが、声優のクレジットは未公表）"
+      },
+      news: [
+        { source: "AppBank（2026-12-11 配信開始報道・ゲーム内容と料金）", url: "https://www.appbank.net/2026/12/11/game/3199676.php" },
+        { source: "App Store（BIKE LIFE ーきままな旅と、小さな冒険ー）", url: "https://apps.apple.com/jp/app/id6839951640" },
+        { source: "WIZ 公式サイト（BIKE LIFE 紹介ページ）", url: "https://wiz-kk.jp/bike-life/" }
+      ],
+      videos: [
+        { label: "App Store ストアページ（スクリーンショット・紹介）", platform: "App Store", url: "https://apps.apple.com/jp/app/id6839951640" },
+        { label: "WIZ 公式紹介ページ（開発中の画面を掲載）", platform: "官方站", url: "https://wiz-kk.jp/bike-life/" }
+      ],
+      hype: {
+        score: 24,
+        signals: [
+          "配信直後の国内報道は AppBank 1 社のみで、事前登録を挟まない小規模リリースのため初期露出は限定的",
+          "App Store の評価件数は配信直後でまだ集計されておらず、国内 SNS の話題量も確認できる水準にない",
+          "「旅 × 雑誌編集」という独自設定と、基本無料＋600 円買い切りの追加パックという課金形態が評価軸"
+        ]
+      },
+      tags: ["新作発表", "配信開始", "iOS", "ドット絵", "ツーリング"]
+    },
+    {
+      id: "zeran-force-ae",
+      company: "PiXEL CO., LTD.",
+      companyJp: "株式会社ピクセル",
+      bucket: "new",
+      platformClass: "console",
+      announceDate: "2026-12-11（発売日決定・予約受付開始）",
+      capturedAt: "2026-12-12",
+      title: { jp: "ゼランフォースAE（Advanced Edition）", cn: "ZERAN FORCE AE（官方简中名未公布）", en: "ZERAN FORCE AE" },
+      genre: "縦スクロールシューティング",
+      platforms: ["Nintendo Switch"],
+      release: "2027-04-08",
+      releasePrecision: "日",
+      summary: "日本复古射击专门工作室 PiXEL（株式会社ピクセル）于 2026-12-11 宣布，Nintendo Switch 纵版射击新作《ゼランフォースAE（Advanced Edition）》定于 2027-04-08 发售，并已开始接受预约，同时公开了天神英貴绘制的全新主视觉。作品建立在「1980 年代 8BIT 主机上的《ゼランフォース》在 1990 年代以街机版复活」这一架空世界线上，属完全新作：解析度约 320×224，点阵全部重绘、动画帧数大幅增加；声音按 FM 音源 8 音＋PCM 8 音的街机基板规格制作，作曲仍由稲澤康博担任。全 8 面，同一面内前后半段气氛骤变，Boss 的算法与变形模式全部翻新。实体版与 8BIT 风版本二合一，通常版 4,180 日元、限定特装版 7,700 日元、官方网店限定特装版 12,100 日元，下载版 2,200 日元。",
+      highlight: "【12-11 発売日決定・予約開始】Switch『ゼランフォースAE』が 2027-04-08 に発売決定。　「8BIT 機の『ゼランフォース』が 90 年代アーケードで復活した」という IF 設定の完全新作で、320×224 のドットを全描き直し、FM 音源 8 音＋PCM 8 音の基板を想定した稲澤康博の楽曲を収録する。全 8 面、P・L・S による難度可変、ビットホールドとスピードチェンジを搭載し、パッケージは 8BIT 風版との 2in1。",
+      news: [
+        { source: "AppBank（2026-12-11 発売日・予約開始報道／製品情報）", url: "https://www.appbank.net/2026/12/11/game/3199956.php" },
+        { source: "公式サイト（ゼランフォースAE）", url: "https://pixel-co.com/xf/" }
+      ],
+      videos: [
+        { label: "AppBank 報道記事（キービジュアル・製品情報）", platform: "媒体", url: "https://www.appbank.net/2026/12/11/game/3199956.php" },
+        { label: "公式サイト（ゼランフォースAE）", platform: "官方站", url: "https://pixel-co.com/xf/" }
+      ],
+      hype: {
+        score: 23,
+        signals: [
+          "発売日と予約開始が国内 1 社（AppBank）で報じられたのみで、海外メディアの露出は確認できず",
+          "前作『ゼランフォース』と『アンシェリアントリガー』で築いたレトロ STG 層への指名買いが主な需要で、新規層への到達は限定的",
+          "パッケージ 3 形態＋ダウンロードの物販構成が示され、コレクター需要を取り込む設計"
+        ]
+      },
+      tags: ["新作発表", "Nintendo Switch", "STG", "レトロ", "予約開始"]
     }
   ],
   /* ---------------------------------------------------------
@@ -18896,7 +18991,7 @@ window.OBSERVATORY = {
         { name: "株式会社ビサイド", short: "BeXide", status: "covered", gameIds: ["namco-legendary-mountains"], note: "日本のゲーム開発・パブリッシャー。バンダイナムコエンターテインメントからナムコ アーケード作品の IP ライセンスを受け、3D パズル『NAMCO LEGENDARY Mountains』を自社で開発・販売。2026-06-25 に Nintendo Switch／Nintendo Switch 2／Steam 版、2026-09-24 に iOS／Android 版を買い切りで配信した" },
         { name: "株式会社コトブキソリューション（KEMCO）", short: "KEMCO", status: "covered", gameIds: ["isekai-rondo-otogi"], note: "大阪市に本社を置く老舗パブリッシャー。開発はエクスクリエイト（EXE-CREATE）が担い、スマートフォン向け RPG を継続的に供給してきた。2026-09-30 に新作 RPG『異世界輪舞 御伽』の事前登録（Google Play）／予約受付（App Store）を開始し、iOS・Android に加えて Nintendo Switch 2／Switch・PlayStation 5／4・Xbox・Steam まで同時展開するマルチプラットフォーム作として発表したため補充監視に追加" },
         { name: "株式会社ハピネット", short: "Happinet", status: "covered", gameIds: ["brigandine-abyss"], note: "玩具・映像・ゲームの流通と自社パブリッシングを手がける東証プライム上場企業（東京都台東区、証券コード 7552）。『ブリガンダイン』シリーズの国内発売元で、最新作『ブリガンダイン アビス』（開発：株式会社アドグローブ）を PC（Steam）2026-08-26／家庭用機 2026-08-27 に世界同時発売した。海外発売は NIS America が担当" },
-        { name: "PiXEL CO., LTD.", short: "PiXEL", status: "covered", gameIds: ["angelian-trigger"], note: "レトロ調のシューティングを自社で企画・開発・発売する日本のスタジオ（『Wing of the Asteria』など）。疑似 3D STG『アンシェリアントリガー』は 2024-12-12 に国内 Nintendo Switch 向けへ先行発売され、2026-10-05 に PC（Steam）版 2026-12-10・PlayStation 5 版 2027 年の展開が発表されたため補充監視に追加" },
+        { name: "PiXEL CO., LTD.", short: "PiXEL", status: "covered", gameIds: ["angelian-trigger", "zeran-force-ae"], note: "レトロ調のシューティングを自社で企画・開発・発売する日本のスタジオ（『Wing of the Asteria』など）。疑似 3D STG『アンシェリアントリガー』は 2024-12-12 に国内 Nintendo Switch 向けへ先行発売され、2026-10-05 に PC（Steam）版 2026-12-10・PlayStation 5 版 2027 年の展開が発表されたため補充監視に追加。2026-12-11 発表の Switch『ゼランフォースAE』（2027-04-08）を 12-12 場で追記" },
         { name: "One or Eight INC.", short: "One or Eight", status: "covered", gameIds: ["pixelheroscramble-plus"], note: "東京都千代田区を拠点に自社コンテンツの企画・開発・発売を行う国内スタジオ。2026-10-07 に固定ルート型タワーディフェンス『PixelHeroScramble Plus』（PC（Steam）／Nintendo Switch、2026-12-01 発売予定）を発表し、同日から Steam で無料体験版を配信したため補充監視に追加" },
         { name: "株式会社フリュー", short: "FURYU", status: "covered", gameIds: ["anomalith", "crymelight", "astercord"], note: "東京・渋谷（鶯谷町）に本社を置く東証プライム上場の国内メーカー（2007 年にオムロンから MBO で独立）。プライズ・キャラクター商品を柱に、家庭用ゲームとアニメ事業を展開する。2026-05 に発表した自社初の本格サバイバル TPS『アノマリス/ANOMALITH』（開発：ウイニングエンターテインメントグループ＝旧ナツメアタリ、2026-10-29 発売予定）の正式体験版が 2026-10-08 に配信開始。同じ開発陣による『クライムライト/CRYMELIGHT』（2026-11-05 発売予定）も 2026-09-17 に正式体験版を配信したため、2 作を gameIds に登録した" },
         { name: "Gホールディングス株式会社（G Holdings Co., Ltd.）", short: "G Holdings", status: "covered", gameIds: ["girls-und-panzer-bokosuka-rush", "keroro-pochi-dai-shutsudo"], note: "本社・東京都新宿区西新宿（2018 年 6 月設立）の日本企業。事業内容はスマートフォンゲームの企画・制作で、グノシー（Gunosy Inc.／東証プライム 6047）の 100% 子会社。アニメ・漫画 IP のスマホゲームを手がけ、『ハイキュー!! TOUCH AND CONNECT』『弱虫ペダル レゾナンス・ペダイズム』『進撃の巨人 Brave Order』などを展開してきた。2026-10-09 にアニメ『ガールズ&パンツァー』の新作スマホアプリ『ガールズ&パンツァー ボコすかラッシュ』の開発・配信を発表したため補充監視に追加（資本は日本側のみ＝中資否認、グノシーの会社概要ページで確認）" },
@@ -18977,8 +19072,23 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    headline: "12-11 夜の部：TGA2026 で国産大手が相次ぎ発表。Cygames『LOST ORDER』が再始動し 2027 年内配信へ、カプコン『逆転裁判』完全新作、バンナム『テイルズ オブ ジ アビス リプリゼ』。スマホは LINEヤフー『LINE どうぶつ界隈』。",
+    headline: "12-12 朝の部：スマホ新作はインディーの『BIKE LIFE』1 本のみ。TGA2026 の残響として FF7 リベレーションとペルソナ 6 を更新し、主机・PC はピクセル『ゼランフォースAE』を新規収録。",
     history: [
+      {
+        at: "2026-12-12 09:00",
+        scene: "定時巡検（12-12 朝の部・実実行 09:08）",
+        items: [
+          "【結論】増分区間＝12-11 19:40（前回実実行）〜12-12 09:08（日本時間 12-11 20:40〜12-12 10:08）。条目は 310 → 312（新規 2／更新 2）。内訳は純スマホの新規 1（インディー iOS）、主机・PC の新規 1、既存 2 本の更新（いずれも主机・PC）。The Game Awards 2026 の日本資本ぶんは前場でほぼ取り切り済みで、本場の増分は媒体各社の新着が 12-11 19:54（日本時間）で止まった後の薄い区間。スマホの新規は小規模 1 本のみ。",
+          "【新規・スマホ】『BIKE LIFE ーきままな旅と、小さな冒険ー』＝WIZ株式会社（WIZ K.K.）。iPhone 専用（iOS 16 以上）で App Store のリリース表記は 2026-12-10、12-11 に AppBank が国内報道。50cc のバイクで天気・気温・ガソリン・体力と相談しながら走り、出発前の点検と荷造り、道の駅での一期一会を持ち帰って雑誌の記事と原稿料に変える旅 ADV。登場人物 60 人以上・会話 1,000 種以上・出来事 80 種以上、広告なし・アカウント登録不要。基本無料＋追加パック『九州編』600 円の買い切り。事前登録を置かない配信で、会社概要は一次源で取得できていないため extra・会社地図には未登録。",
+          "【新規・主机PC】『ゼランフォースAE（Advanced Edition）』＝株式会社ピクセル（本社・宮城県仙台市）。Nintendo Switch 向け縦スクロール STG で 2027-04-08 発売・予約受付開始を 12-11 に発表。8BIT 機の『ゼランフォース』が 90 年代アーケードで復活したという IF 設定の完全新作で、320×224 のドットを全描き直し、FM 音源 8 音＋PCM 8 音の基板を想定した稲澤康博の楽曲、全 8 面、P・L・S（Pilot Level Score）による難度可変、ビットホールド／スピードチェンジを搭載。パッケージは 8BIT 風版との 2in1 で通常版 4,180 円・限定特装版 7,700 円・公式網店限定 12,100 円、ダウンロード版 2,200 円。",
+          "【更新・主机PC】『FINAL FANTASY VII REVELATION』＝TGA2026 で新トレーラー『Battle for the Planet』を公開。カダージュ（『ADVENT CHILDREN』）とナイツオブラウンドが初登場し、ヴィンセントの操作可能も改めて示された。2027-04-08 の全 6 プラットフォーム同時発売は据え置きで、Steam には発売後 12 か月以内配信の Story Expansion Pass（DLC1『セフィロス』／DLC2『ヴィンセント＆タークス』）が出現。『Persona 6』＝ペルソナ 30 周年のオーケストラ演奏に続いて短い新映像が流れ、3 人のシルエットと金髪・緑目の主人公が初登場、新曲の一部も披露。発売日は依然未発表。",
+          "【見送り・口径】三上真司の UNBOUND（東京）が TGA2026 で発表した新作 3 本（PROJECT SANGUIS／LUFONA: Lior's Nocturne／Codename: Rain）は、UNBOUND が 2026-04 に韓国 SHIFT UP に買収され資本が韓国側にあることが一次報道で確認できたため、日本資本の自主開発作として扱わず条目化しない（前場の留保を本場で確定）。『タケシとヒロシ』の App Store 版（オインクゲームズ、12-10 配信）は本体が Switch で既発売＝本体が窓外のため新規条目にしない。韓国資本の新作（Smilegate／Netmarble／NC 等）は従来どおり口径外。中国資本の大作は紅線により社名・作品名とも不記載。",
+          "【漏収核查】鬼滅の刃／ブルーロック／東京リベンジャーズ／デジモン／ONE PIECE を照合した。日方主導で未収録だったスマホ新作は『BIKE LIFE』1 本のみ。鬼滅の刃は窓内に日方主導の新作スマホがなく、中国資本の同 IP 題材は紅線で対象外。ブルーロックは既稼働『Project: World Champion』（RUDEL）のみ、東京リベンジャーズは『UNLIMITED』『ぱずりべ！全国制覇への道』がいずれも本体窓外。デジモンは既収録 digimon-alysion の事前登録 20 万突破とマイルストーン（25 万〜40 万）が報じられているが、配信日の一次源表記が 2026 年内のままなので本場は反映を見送り、次場で公式サイトを確認する。",
+          "【期待榜】週刊ファミ通の読者期待榜は asOf 2026-12-06（投票期間 11-18〜11-24）より新しい一次集計が確認できず、mostWanted は 10 場連続で据え置き。次回は 12-13 付の見込み。",
+          "【会社地図】新規 2 本のうち会社として増えるのは 0 社（WIZ は会社概要を一次源で取得できておらず extra・地図とも未登録、ピクセルは既登録）。ピクセルの gameIds に『ゼランフォースAE』を追加し、status は covered のまま。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で住所・座標・officeKind・hqLat／hqLng は無変更、games のみ機械再計算（ピクセル 1→2）。meta.asOf を 2026-12-12 に更新。",
+          "【次場】12-12 20:00『聖痕のアルテミスト』リリース直前特番、12-15『桃源暗鬼 Crimson Inferno』配信と鬼滅の刃 新情報番組（タイトル・ジャンル公表）、12-17『Rockman Anniversary Special』7:00 と『雨のちハレ女』配信、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信。あわせてファミ通 12-13 付の期待榜と、DIGIMON ALYSION の配信日を一次源で確認する。"
+        ]
+      },
       {
         at: "2026-12-11 19:00",
         scene: "定時巡検（12-11 夜の部・実実行 19:40）",
@@ -18996,22 +19106,6 @@ window.OBSERVATORY = {
           "【次場】12-12 20:00『聖痕のアルテミスト』リリース直前特番、12-15 『桃源暗鬼 Crimson Inferno』配信と鬼滅の刃 新情報番組（タイトル・ジャンル公表）、12-17『Rockman Anniversary Special』7:00 と『雨のちハレ女』配信、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信・World Rivals Pickleball の CBT 開始。三上真司 UNBOUND の新作 3 本と、ファミ通 12-13 付の期待榜を一次源で確認する。"
         ]
       },
-      {
-        at: "2026-12-11 09:00",
-        scene: "定時巡検（12-11 朝の部・実実行 09:05）",
-        items: [
-          "【結論】増分区間＝12-10 19:20（前回 meta.updatedAt／コミット 39b939e は 19:11）〜12-11 09:05（日本時間 12-10 20:20〜12-11 10:05）。条目は 302 → 303（新規 1／更新 1）。新規は純スマホ 1 本のみで、主机・PC と跨平台の新規はゼロ。",
-          "【新規・スマホ本命】『白球ナイン～高校野球 甲子園を目指せ～』＝創場パートナーズ（SOHBA PARTNERS CO., LTD.）。iOS／Android 向けの高校野球監督育成 SLG で、App Store のリリース表記は 2026-11-11、最新版 1.6.5 は 12-09 更新。12-10 17:12 の gamebiz が国内初報で、前場（12-10 19:00）の区間内にありながら拾えていなかった漏収分にあたる。1 球ずつ止まる試合エンジンでの采配、16 タイプの性格による育成差、中学スカウトとプロドラフト、卒業生での全国対戦（1 日 5 試合・週次ランキング）を搭載。基本無料・広告なしで、課金なしでも最後まで遊べる設計。事前登録の告知は一次源で確認できず、会社概要も未取得のため extra・会社地図には未登録。",
-          "【見送り・口径】『予言の値段』（artcode・iOS 専用、12-10 に予約注文開始・12-22 配信予定、全 12 章・6 エンディング、基本無料＋第 3 章以降 500 円の買い切り）は、App Store の販売者名が個人名で法人格を一次源で確認できず、『ClawSaga』『TOKUGI ARENA』と同じ「開発主体が法人でない」裁定に沿って条目化を見送った。『エレメンタルナイツオンラインR』Steam 版（ウインライト・12-10 配信開始、スマホ／Switch と同一ワールド）は既存作の他機種版だが、Steam ストアの AppID を一次源で確認できず、gamebiz の配信日表記も「2008年12月8日」と誤記のため、本場は条目を起こさず留保する。",
-          "【TGA2026】日本時間 12-11 09:30 に開幕。本場の締切（10:05）までに国内で確認できたワールドプレミアは 3 本——『VEERA』（Visai Games＝カナダ／インド拠点、非日本）、『ビシージ トゥギャザー』（Spiderling Studios＝英国、非日本）、『モンハンワイルズ：アセンダンス』（カプコン、OBT を 12-11 14:00〜12-15 13:59 に PS5／Xbox Series X|S／Steam で実施、Switch 2 版は対象外で別途準備中）。前 2 本は日本資本でなく、MH は既収録 mhw-switch2-ascendance の拡張で、本日 14:00〜12-15 13:59 の OBT 日程・対象機種と新映像の内容を同条目へ反映した（capturedAt 12-11、Switch 2 版は対象外）。前 2 本は日本資本でないため条目は動かさない。日本メーカーの発表群は 19:00 場で拾う。",
-          "【稼働中・不収録】『Pikmin Bloom』新モード「ひみつの洞窟」、パワプロアプリ 12 周年、『ディズニー スパークリンク・スターズ』300 万 DL、駅メモ！×JR 九州コラボ、『ほのぼの釣り物語』第 2 弾 DLC、刀剣乱舞 ONLINE グッズなどは、いずれも在営タイトルの内容更新・物販のため不収録。",
-          "【未確認・継続】『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』は App Store の予約注文ページのリリース表記が 2026-12-31 で、12-10 配信のラインナップに対する配信開始の一次告知は本場も確認できず、状態は据え置き。次場で再確認する。",
-          "【漏収核查】4Gamer トップ（12-10 19:00〜12-11 09:11 の全 25 本超）／ファミ通トップ（新着 09:49 まで、TGA 速報 3 本を含む）／AppBank 日付アーカイブ 12-11（ゲームアプリ分類の全件）／gamebiz 新着（12-11 09:54 まで）／PR TIMES「スマホゲーム」タグを突き合わせた。日本 IP・日方主導のスマホ新作はゼロで、未収録は『白球ナイン』1 本のみ（本場で補完）。増分区間が平日夜〜早朝のため、媒体側の新規発表は TGA2026 関連に集中している。",
-          "【期待榜】週刊ファミ通の読者期待榜は asOf 2026-12-06（投票期間 11-18〜11-24）より新しい一次集計が確認できず、mostWanted は 8 場連続で据え置き。次回は 12-13 付の見込み。",
-          "【会社地図】新規 1 社（創場パートナーズ）は会社概要（本社所在地）を一次源で取得できず、地図の母集団（50 社＋extra 52 家）外のため、社数・座標・officeKind・hqLat／hqLng は無変更（101 社＝hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）。全社の games フィールドを機械再計算し、ドリフト 0 件を確認。meta.asOf を 2026-12-11 に更新。geo-check は 111 件で要確認 0 件（exit 0）。",
-          "【次場】TGA2026 の残りのワールドプレミア（日本メーカー分を優先して照合）、12-12 20:00『聖痕のアルテミスト』リリース直前特番、12-15 鬼滅の刃 新情報番組と『桃源暗鬼 Crimson Inferno』配信、12-17『雨のちハレ女』、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』。"
-        ]
-      }
     ]
   },
 };
