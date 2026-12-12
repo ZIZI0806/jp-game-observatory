@@ -2746,7 +2746,7 @@ window.OBSERVATORY = {
       release: "2027-04-08",
       releasePrecision: "日",
       summary: "Nintendo Direct 9/9 确认最终发售日为 2027 年 4 月 8 日，全平台同步。玩家可搭乘飞空艇 Highwind 自由飞行、跳伞任意降落，实现无缝天地切换；新增可操作角色 Vincent Valentine 与 Cid Highwind，并导入可切换职业动作的「FITS」系统。",
-      highlight: "【12-11 TGA2026 新トレーラー「Battle for the Planet」】カダージュ（『ADVENT CHILDREN』）とナイツオブラウンドが初登場し、ヴィンセントの操作可能も改めて示された。2027-04-08 の全 6 プラットフォーム同時発売は据え置きで、Steam には発売後 12 か月以内配信の Story Expansion Pass（DLC1「セフィロス」／DLC2「ヴィンセント＆タークス」）が出現した。　【日本ゲーム大賞 9/20】フューチャー部門（未発売の TGS2026 出展作 537 作品から一般投票で 10 本）を受賞。　【TGS2026 9/17】Square Enix 展台以本作为绝对核心：三部曲终章全球首个一般试玩（公开飞空艇世界地图与「Trinity」三人连携战斗），另设巨型「陨石」装置与贯穿 Remake／Rebirth／Revelation 的专属拍照点；PlayStation 展台的 PS Plus 优先试玩 4 款亦含本作。　2027-04-08 全平台同步，本世代最大规模 RE 企划在此收束。",
+      highlight: "【12-11 TGA2026 新トレーラー公開】カダージュ（『ADVENT CHILDREN』）とナイツオブラウンドが初登場し、ヴィンセントの操作可能も改めて示された。2027-04-08 の全 6 プラットフォーム同時発売は据え置きで、Steam には発売後 12 か月以内配信の Story Expansion Pass（DLC1「セフィロス」／DLC2「ヴィンセント＆タークス」）が出現した。　【日本ゲーム大賞 9/20】フューチャー部門（未発売の TGS2026 出展作 537 作品から一般投票で 10 本）を受賞。　【TGS2026 9/17】Square Enix 展台以本作为绝对核心：三部曲终章全球首个一般试玩（公开飞空艇世界地图与「Trinity」三人连携战斗），另设巨型「陨石」装置与贯穿 Remake／Rebirth／Revelation 的专属拍照点；PlayStation 展台的 PS Plus 优先试玩 4 款亦含本作。　2027-04-08 全平台同步，本世代最大规模 RE 企划在此收束。",
       news: [
         { source: "GameSpark（2026-12-11 TGA2026 新トレーラー／カダージュ登場）", url: "https://en.gamespark.jp/article/2026/12/11/3226.html" },
         { source: "Square Enix 官方新闻稿", url: "https://press.na.square-enix.com/FINAL-FANTASY-VII-REVELATION-ANNOUNCED-EXPERIENCE-THE-JOURNEYS-END-IN-" },
@@ -2846,7 +2846,7 @@ window.OBSERVATORY = {
       release: "未定",
       releasePrecision: "未定",
       summary: "系列正统编号新作，继承「日常生活 × 社交关系 × 超自然冒险」三大支柱，舞台与角色全新。Nintendo Direct 9/9 确认将登陆 Switch 2。此前在 Xbox Games Showcase 2026 首发时，ATLUS 同时公布系列全球累计销量突破 3000 万套。9/17 的 TGS2026 首日，ATLUS 正式确认本作对应 PS5／Xbox Series X|S／PC（Microsoft Store・Steam），并定调为「独立故事＋全新角色阵容」，发售日仍未公布。",
-      highlight: "【12-11 TGA2026 で主人公を初公開】ペルソナ 30 周年のオーケストラ演奏に続いて短い新映像が流れ、3 人のシルエットと金髪・緑目の主人公が初登場、新曲の一部も披露された。発売日は依然未発表で、対応機種は PS5／Xbox Series X|S／PC／Nintendo Switch 2 のまま。　【TGS2026 9/17】ATLUS 于开幕日正式确认登陆 PS5／Xbox Series X|S／PC（Microsoft Store・Steam），并说明是「独立故事＋全新角色阵容」，发售日仍未定。　Switch 2 版加入后，Persona 6 成为极少数确认覆盖微软 / 索尼 / 任天堂 / PC 全阵营的日式 RPG。",
+      highlight: "【12-11 TGA2026 主人公初公開】ペルソナ 30 周年のオーケストラ演奏に続いて短い新映像が流れ、3 人のシルエットと金髪・緑目の主人公が初登場、新曲の一部も披露された。発売日は依然未発表で、対応機種は PS5／Xbox Series X|S／PC／Nintendo Switch 2 のまま。　【TGS2026 9/17】ATLUS 于开幕日正式确认登陆 PS5／Xbox Series X|S／PC（Microsoft Store・Steam），并说明是「独立故事＋全新角色阵容」，发售日仍未定。　Switch 2 版加入后，Persona 6 成为极少数确认覆盖微软 / 索尼 / 任天堂 / PC 全阵营的日式 RPG。",
       news: [
         { source: "GamesRadar+（2026-12-11 TGA2026 主人公初公開の報道）", url: "https://www.gamesradar.com/games/persona/latest-persona-6-reveal-at-least-shows-us-what-looks-like-the-main-character" },
         { source: "ATLUS 官方新闻稿", url: "https://www.chalgyr.com/2026/06/news-persona6-comingsoon.html" },
