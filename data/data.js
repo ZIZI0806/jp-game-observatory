@@ -16,7 +16,7 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-13T09:15:00+08:00",
+    updatedAt: "2026-12-13T19:00:00+08:00",
     edition: "2026-12-13",
     window: "2026-10-13 ~ 2026-12-13（滚动最近 2 个月）",
     sources: [
@@ -18861,6 +18861,106 @@ window.OBSERVATORY = {
         ]
       },
       tags: ["新作発表", "Nintendo Switch", "STG", "レトロ", "予約開始"]
+    },
+    {
+      id: "sangokushi-15",
+      company: "Koei Tecmo",
+      companyJp: "株式会社コーエーテクモゲームス",
+      bucket: "new",
+      platformClass: "console",
+      announceDate: "2026-12-12（シリーズ 40 周年企画として制作告知映像を公開）",
+      capturedAt: "2026-12-13",
+      title: { jp: "三國志15", cn: "三国志15", en: "Romance of the Three Kingdoms XV" },
+      genre: "歴史シミュレーション",
+      platforms: ["未発表（対応機種は未公表）"],
+      release: "未発表",
+      releasePrecision: "未定",
+      summary: "光荣特库摩于 2026-12-12 在《三国志》系列 40 周年企划中公开制作告知影像，确认系列编号新作《三國志15》正在开发。宣传语为「変化を制し、乱世を制す」，影像约 1 分 10 秒，只出现金色 logo 与标语，没有实机画面；对应机种、发售日、价格、支持语言与分级均未公布，官方网站也未开设。前作《三國志14》2020 年 1 月发售，2026 年 9 月推出《三國志14 with 威力加強版》，编号新作相隔约 7 年。シブサワ・コウ在 9 月 TGS2026 的 40 周年座谈上已表态「一定会做 15」，此次影像兑现了该承诺。",
+      highlight: "【12-12 シリーズ 40 周年で制作告知】コーエーテクモゲームスが歴史 SLG『三國志15』の制作を告知する映像を公開した。キャッチコピーは「変化を制し、乱世を制す」で、対応機種・発売日・価格はいずれも未発表。　前作『三國志14』は 2020 年 1 月発売で、ナンバリング新作は約 7 年ぶり。9 月の TGS2026 40 周年ステージでシブサワ・コウが「必ず作る」と語っており、その約束が形になった。",
+      news: [
+        { source: "AUTOMATON（2026-12-13 制作告知を報道）", url: "https://automaton-media.com/articles/newsjp/20261213-484705/" },
+        { source: "Quest Board.JP（制作告知映像とキャッチコピーを報道）", url: "https://www.quest-board.jp/en/quests/buzz-leak-2026-12-13-leak-1-20261213" }
+      ],
+      videos: [
+        { label: "制作告知映像（AUTOMATON 記事内に埋め込み）", platform: "媒体", url: "https://automaton-media.com/articles/newsjp/20261213-484705/" },
+        { label: "制作告知映像の紹介記事（Quest Board.JP）", platform: "媒体", url: "https://www.quest-board.jp/en/quests/buzz-leak-2026-12-13-leak-1-20261213" }
+      ],
+      hype: {
+        score: 68,
+        signals: [
+          "シリーズ 40 周年の節目でのナンバリング告知で、国内（AUTOMATON）と海外メディアが即日報道した",
+          "対応機種・発売日が未公表で実機映像もないため、現時点の関心はシリーズ既存層に限られる",
+          "TGS2026 の 40 周年ステージでのシブサワ・コウ発言が伏線になっており、続報待ちの空気が強い"
+        ]
+      },
+      tags: ["新作発表", "歴史シミュレーション", "コーエーテクモ", "40周年", "シリーズ新作"],
+      console: {
+        status: "開発中（対応機種・発売日未発表）",
+        monetization: "未発表",
+        developer: "コーエーテクモゲームス",
+        publisher: "コーエーテクモゲームス",
+        region: "日本（他地域は未発表）",
+        distribution: "未発表",
+        features: [
+          "『三国志』を題材にした歴史シミュレーションのナンバリング第 15 作",
+          "キャッチコピーは「変化を制し、乱世を制す」",
+          "2026-12-12 に制作告知映像を公開、実機映像は含まれない",
+          "対応機種・発売日・価格・言語対応はいずれも未発表"
+        ],
+        synopsis: "後漢末の三国時代を舞台に、君主となって武将を登用し、都市を経営し、外交と軍事で天下統一を目指す歴史シミュレーション。シリーズは作品ごとに内政・戦争・武将プレイの設計を大きく刷新してきた。",
+        ipSource: "オリジナル（歴史書『三国志』を題材とした自社シリーズ）",
+        series: "三國志シリーズ（1985 年〜、40 周年）"
+      }
+    },
+    {
+      id: "obey-me-sinners-choice-mammon",
+      company: "NTT Solmare",
+      companyJp: "NTTソルマーレ株式会社",
+      bucket: "new",
+      platformClass: "console",
+      announceDate: "2026-12-12（公式配信番組 Holiday Special Livestream で制作発表）",
+      capturedAt: "2026-12-13",
+      title: { jp: "Obey Me! Sinner's Choice: Mammon", cn: "Obey Me! Sinner's Choice：Mammon（官方简中名未公布）", en: "Obey Me! Sinner's Choice: Mammon" },
+      genre: "ビジュアルノベル（乙女向け）",
+      platforms: ["未発表（対応機種は未定）"],
+      release: "2027 年夏",
+      releasePrecision: "季",
+      summary: "NTTソルマーレ与グッドスマイルカンパニー于 2026-12-12 的官方直播节目「Holiday Special Livestream」中宣布，『Obey Me! Sinner's Choice』系列第二作『Obey Me! Sinner's Choice: Mammon』将于 2027 年夏左右发售，对应机种未定。本作是以七兄弟中司掌「強欲」的恶魔マモン为焦点的视觉小说；系列首作『…: Lucifer』在 Steam 上取得约 531 篇评测中 96% 好评的「压倒性好评」，其 Nintendo Switch 版也定于 2027 年春推出。开发由曾制作《ATRI -My Dear Moments-》的 Frontwing 负责，系列原点《Obey Me!》2019 年在移动端上线，并已两次改编电视动画。",
+      highlight: "【12-12 制作発表・2027 年夏リリース】NTTソルマーレとグッドスマイルカンパニーが『Obey Me! Sinner's Choice: Mammon』を発表した。七兄弟の「強欲」マモンに焦点を当てるビジュアルノベルで、対応機種は未定。　シリーズ第 1 作『…: Lucifer』は Steam で 96％が好評の「圧倒的に好評」を獲得し、その Nintendo Switch 版も 2027 年春に配信予定。",
+      news: [
+        { source: "AUTOMATON（2026-12-12 制作発表を報道）", url: "https://automaton-media.com/articles/newsjp/20261212-484676/" },
+        { source: "『Obey Me!』公式 X（制作発表ポスト）", url: "https://x.com/ObeyMeOfficial/status/2131608598417412452" }
+      ],
+      videos: [
+        { label: "制作発表ポスト（『Obey Me!』公式 X）", platform: "X", url: "https://x.com/ObeyMeOfficial/status/2131608598417412452" },
+        { label: "AUTOMATON 報道記事（発表内容とシリーズ経緯）", platform: "媒体", url: "https://automaton-media.com/articles/newsjp/20261212-484676/" }
+      ],
+      hype: {
+        score: 41,
+        signals: [
+          "国内メディアは AUTOMATON 1 社が報じたのみで、海外メディアの露出は今のところ限定的",
+          "シリーズ原点がモバイル発の乙女向け IP で、既存ファン層への指名買いが中心",
+          "第 1 作が Steam で「圧倒的に好評」を獲得しており、続編への関心は一定数見込める"
+        ]
+      },
+      tags: ["新作発表", "ビジュアルノベル", "乙女向け", "NTTソルマーレ", "グッドスマイル"],
+      console: {
+        status: "制作発表済み（2027 年夏頃リリース予定／対応機種未定）",
+        monetization: "未発表",
+        developer: "Frontwing",
+        publisher: "NTTソルマーレ／グッドスマイルカンパニー",
+        region: "日本（他地域は未発表）",
+        distribution: "未発表",
+        features: [
+          "『Obey Me! Sinner's Choice』シリーズの第 2 作",
+          "七兄弟のうち「強欲」を司るマモンに焦点を当てた物語",
+          "開発は Frontwing、発売は NTTソルマーレとグッドスマイルカンパニー",
+          "シリーズ第 1 作の Nintendo Switch 版が 2027 年春に配信予定"
+        ],
+        synopsis: "悪魔七兄弟との関係を描く乙女向けビジュアルノベル。プレイヤーは彼らと交流しながら地獄の世界を知り、最後に一度きりの審判を下す。第 2 作はマモンの心情と兄弟との関係を掘り下げる。",
+        ipSource: "オリジナル（『Obey Me!』シリーズの新展開）",
+        series: "Obey Me! シリーズ（2019 年〜）"
+      }
     }
   ],
   /* ---------------------------------------------------------
@@ -18884,7 +18984,7 @@ window.OBSERVATORY = {
           { name: "株式会社スクウェア・エニックス", short: "Square Enix", status: "covered", gameIds: ["ff7-revelation", "ff-resonance", "kingdom-hearts-4", "dq-monsters-withered-world", "romancing-saga-3-destinies-united", "dragon-quest-xi-s-switch-2", "dq-rpg-makaitju"] },
           { name: "株式会社カプコン", short: "Capcom", status: "covered", gameIds: ["mhw-switch2-ascendance", "onimusha-way-of-the-sword", "mega-man-dual-override", "dragon-dogma-2-dark-arisen", "resident-evil-switch-2-trilogy", "ace-attorney-next-chapter", "dead-rising-reckoning", "biohazard-re-veronica"], note: "9/16 23:00 JST の「Capcom Spotlight | TGS 2026」で Monster Hunter Wilds: Ascendance／Dragon's Dogma 2: Dark Arisen／Mega Man: Dual Override／Street Fighter 6 の 4 本を扱う。9/9 の Nintendo Direct では『ロックマン デュアルオーバーライド』の 2027 年春発売に加え、『バイオハザード RE:2／RE:3／RE:4』の Nintendo Switch 2 版（10/16）も発表された" },
           { name: "株式会社コナミデジタルエンタテインメント", short: "KONAMI", status: "covered", gameIds: ["castlevania-classic-mobile", "rhapsody-in-scarlet", "project-zircon", "rev-noir", "suikoden-star-leap", "castlevania-belmonts-curse", "silent-hill-townfall", "yu-gi-oh-tag-force-gx"] },
-          { name: "株式会社コーエーテクモゲームス", short: "Koei Tecmo", status: "covered", gameIds: ["wo-long-2-wings-of-ember", "attack-on-titan-3", "atelier-karia", "haruka-ryugu-no-miko", "nobunaga-hishou", "sophiechat-ai", "dynasty-warriors-3-complete-edition-remastered", "apothecary-diaries-false-imperial-brother", "winning-post-dreams"], note: "Team NINJA の『Wo Long 2: Wings of Ember』を 2027-03-04 に世界同時発売決定（9/16、TGS2026 開幕前夜に発表）。シリーズ第 1 作は 2023 年 3 月の『Wo Long: Fallen Dynasty』。女性向けブランド ルビーパーティー の『遙かなる時空の中で 龍宮の神子』（2025-11-28 サービス開始済み）も当社の自社配信タイトルで、2026-09-01 に新八葉 武田信玄 を追加、TGS2026 に出展した（9/19 14:30 の TGS2026 特別ステージで『信長の野望・飛翔』の都市築内政復活・主題歌・企業コラボ・発売時期を発表。9/10 には東宝 TOHO Games と共同で『薬屋のひとりごと ～偽りの皇弟～』（開発：ガスト／2027 年初頭、Switch 2・Switch・PS5・Steam）を発表した）" },
+          { name: "株式会社コーエーテクモゲームス", short: "Koei Tecmo", status: "covered", gameIds: ["wo-long-2-wings-of-ember", "attack-on-titan-3", "atelier-karia", "haruka-ryugu-no-miko", "nobunaga-hishou", "sophiechat-ai", "dynasty-warriors-3-complete-edition-remastered", "apothecary-diaries-false-imperial-brother", "winning-post-dreams", "sangokushi-15"], note: "Team NINJA の『Wo Long 2: Wings of Ember』を 2027-03-04 に世界同時発売決定（9/16、TGS2026 開幕前夜に発表）。シリーズ第 1 作は 2023 年 3 月の『Wo Long: Fallen Dynasty』。女性向けブランド ルビーパーティー の『遙かなる時空の中で 龍宮の神子』（2025-11-28 サービス開始済み）も当社の自社配信タイトルで、2026-09-01 に新八葉 武田信玄 を追加、TGS2026 に出展した（9/19 14:30 の TGS2026 特別ステージで『信長の野望・飛翔』の都市築内政復活・主題歌・企業コラボ・発売時期を発表。9/10 には東宝 TOHO Games と共同で『薬屋のひとりごと ～偽りの皇弟～』（開発：ガスト／2027 年初頭、Switch 2・Switch・PS5・Steam）を発表した）" },
         ]
       },
       {
@@ -18957,7 +19057,7 @@ window.OBSERVATORY = {
       items: [
         { name: "松竹株式会社 ゲーム事業室", short: "松竹ゲームズ", status: "covered", gameIds: ["shochiku-tgs-2026", "digging-a-hole-together", "invokyr", "muugen-oukakaku", "algorithm-prescription"] },
         { name: "株式会社産経デジタル「HYPER REAL」", short: "HYPER REAL", status: "covered", gameIds: ["hyperreal-tgs-new"] },
-          { name: "株式会社グッドスマイルカンパニー", short: "Good Smile", status: "covered", gameIds: ["dawngazer-ignisphere", "patlabor-the-case-files", "magical-girl-incustom-village", "nekopara-sekai-connect", "grisaia-shuuketsu-no-hyakka", "grisaia-shin-kajitsu-shuuketsu-no-hyakka", "valkyrie-tune-synthesis-of-souls"] },
+          { name: "株式会社グッドスマイルカンパニー", short: "Good Smile", status: "covered", gameIds: ["dawngazer-ignisphere", "patlabor-the-case-files", "magical-girl-incustom-village", "nekopara-sekai-connect", "grisaia-shuuketsu-no-hyakka", "grisaia-shin-kajitsu-shuuketsu-no-hyakka", "valkyrie-tune-synthesis-of-souls", "obey-me-sinners-choice-mammon"] },
         { name: "株式会社インテリジェントシステムズ", short: "Intelligent Systems", status: "covered", gameIds: ["fire-emblem-fortunes-weave"] },
         { name: "株式会社モノリスソフト", short: "Monolith Soft", status: "covered", gameIds: ["xenoblade-genesis"] },
         { name: "株式会社ポケモン", short: "The Pokémon Company", status: "covered", gameIds: ["pokemon-winds-waves"] },
@@ -19074,8 +19174,24 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    headline: "12-13 朝の部：日本勢のスマホ新作は発表・事前登録・配信開始ともゼロ。ファミ通 12-12 付の期待榜が更新され、『バイオハザード RE:ベロニカ』と『ロマンシング サガ3』が新規ランクインした。",
+    headline: "12-13 夜の部：日本勢のスマホ新作は発表・事前登録・配信開始とも引き続きゼロ。新規条目は主机・PC 区の 2 本——コーエーテクモ『三國志15』の制作告知（12-12）と、前場未収録だったビジュアルノベル『Obey Me! Sinner's Choice: Mammon』を補収した。",
     history: [
+      {
+        at: "2026-12-13 19:00",
+        scene: "定時巡検（12-13 夜の部・実実行 19:00）",
+        items: [
+          "【結論】増分区間＝12-13 09:18（前場コミット 0233e02／meta.updatedAt 09:15）〜12-13 19:00（日本時間 12-13 10:18〜20:00）。条目は 312 → 314 で、新規 2 本はいずれも主机・PC 区（純スマホ新作は 0）。日曜のため日媒の新着は薄く、4Gamer トップ／RSS の最新は 12-12 19:00 の DQ RPG プレイレポ、gamebiz は 12-12 20:09 の Steam 売上ランキング、PR TIMES「ゲーム」タグの最新は 12-12 19:30 の eスポーツ大会結果で、区間内に新規スマホ発表はない。",
+          "【新規・主机PC】『三國志15』（コーエーテクモゲームス）＝12-12 に制作告知映像を公開。キャッチコピーは「変化を制し、乱世を制す」で、対応機種・発売日・価格・言語対応は未発表、公式サイトも未開設。前作『三國志14』は 2020 年 1 月発売、2026 年 9 月に『三國志14 with 威力加強版』が出ており、ナンバリングは約 7 年ぶり。9 月の TGS2026 40 周年ステージでシブサワ・コウが「必ず作る」と述べていた。",
+          "【新規・主机PC】『Obey Me! Sinner's Choice: Mammon』（NTTソルマーレ×グッドスマイルカンパニー／開発 Frontwing）＝12-12 の公式配信番組で発表、2027 年夏頃リリース予定で対応機種は未定。七兄弟の「強欲」マモンに焦点を当てるビジュアルノベルで、シリーズ第 1 作は Steam で 96％好評、その Switch 版も 2027 年春に配信予定。12-12 15:28 の発表が前場の増分区間内にありながら未収録だったため、本場で補収した。",
+          "【スマホ】新作発表・事前登録開始・配信開始のいずれもゼロ。AppBank の 12-13 分は Steam の小規模 PC タイトル（Rest in Order／Kings of Antikva／Neverwake 等）と既存タイトルの更新（信長の野望 覇道 4 周年オフ会レポ、D×2 真・女神転生 9 周年生放送告知、コナステ メダルコーナー）で、日本資本のスマホ新作は含まれない。『Nyacro』（フラットビットスタジオ）も既存アプリの無料範囲拡大で新作ではない。",
+          "【スマホ・継続】『聖痕のアルテミスト』（Instansys）は 12-15 配信予定のまま。『桃源暗鬼 Crimson Inferno』（Com2uS Japan）も 12-15 リリースで変更なし。鬼滅の刃の完全新作スマホは 12-15 19:00 の『鬼殺隊報 特別版』でタイトル・ジャンル公表予定、本場時点では未公表。",
+          "【漏収核查】鬼滅の刃／呪術廻戦／ブルーロック／ホロライブ／無職転生の 5 題材と BLEACH 系の既存タイトルを照合し、日方主導で未収録のスマホ新作は 0 本。検索側で拾った BLEACH 関連は海外配信の既存作とバンダイナムコの既収録作のみ。",
+          "【見送り・口径】『デジモンストーリー タイムストレンジャー』DLC 映像（12-12）は本体発売済みの内容更新で不収録。中資資本の新作（12-14 世界同時配信）と中国資本のスマホタイトルは従来どおり口径外。『ハートレジャー ステラージャーニー』Switch 版（12-17）は PC 版への機種追加で本体が窓外のため条目化しない。18 禁原作 SRPG の Steam リブートは裁定待ちで保留。",
+          "【期待榜】ファミ通の読者期待榜は 12-12 付（mostWanted asOf 2026-12-12、12 場ぶりに更新済み）より新しい一次集計が確認できず、本場は据え置き。次回は 12-19 付の見込み。",
+          "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で住所・座標・officeKind・hqLat／hqLng は無変更。games を機械再計算し、コーエーテクモ 9→10、グッドスマイル 7→8、イルカ 7→8（『グッドスマイルカンパニー』が『イルカ』に部分一致する既知の癖）のみ是正、他社ドリフト 0。geo-check 111 件・要確認 0（exit 0）。",
+          "【次場】12-15 19:00 鬼滅の刃 新情報番組／『桃源暗鬼 Crimson Inferno』配信／『聖痕のアルテミスト』配信、12-17『Rockman Anniversary Special』7:00 と『雨のちハレ女』配信、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信。ファミ通 12-19 付の期待榜、DIGIMON ALYSION と『Re:Merge』の配信日も一次源で確認する。"
+        ]
+      },
       {
         at: "2026-12-13 09:00",
         scene: "定時巡検（12-13 朝の部・実実行 09:15）",
@@ -19085,26 +19201,12 @@ window.OBSERVATORY = {
           "【スマホ・継続】『聖痕のアルテミスト』（Instansys）は 12-12 20:00 のリリース直前特番を実施済みだが、公式サイトのお知らせは 12-08 のカウントダウンキャンペーン告知が最終で、特番後の新規告知・配信日変更は一次源で確認できず。2026-12-15 配信予定のまま据え置き。",
           "【期待榜】週刊ファミ通の読者期待榜が 12-12 付で更新された。1 位ポケモン 588 票、2 位『ペルソナ6』（PS5）440、3 位『FF7 リベレーション』398、4 位『ペルソナ4 リバイバル』392、5 位『メトロイド ラヴェナス』260、6 位『ゼノブレイド ジェネシス』239。前号で圏外だった『バイオハザード RE:ベロニカ』180 票と『ロマンシング サガ3 Destinies United』138 票が新規ランクインし、mostWanted を asOf 2026-12-12 で全表差し替えた（12 場ぶりの更新）。",
           "【口径・窓スライド】窓左端が 10-13 に滑ったことで、本体が 2026-10-12 の『京都ルール あなたは京都で生活できますか』（合同会社SNAPLACE）と『URANUS — To Tomorrow's Sky —』（株式会社Code and DESIGN）が bucket=new のまま ⑦f 違反となったため update に修正。内容は無変更のため capturedAt は据え置き。",
-          "【見送り・口径】『デジモンストーリー タイムストレンジャー』大型 DLC の最新映像（12-12 夜、ファミ通）は本体発売済みの内容更新のため不収録。『白銀の城』（ELEMENTA・12-14 世界同時配信）は中国資本のため口径外を維持。『ハートレジャー ステラージャーニー』Switch 版（12-17）は PC 版への機種追加で本体が窓外のため引き続き条目化しない。",
+          "【見送り・口径】『デジモンストーリー タイムストレンジャー』大型 DLC の最新映像（12-12 夜、ファミ通）は本体発売済みの内容更新のため不収録。中資資本の新作（12-14 世界同時配信）は中国資本のため口径外を維持。『ハートレジャー ステラージャーニー』Switch 版（12-17）は PC 版への機種追加で本体が窓外のため引き続き条目化しない。",
           "【漏収核查】鬼滅の刃／呪術廻戦／ホロライブ／デジモン／無職転生の 5 題材を照合し、日方主導で未収録のスマホ新作は 0 本。鬼滅の刃は 12-15 19:00 の『鬼殺隊報 特別版』で Aniplex×集英社の完全新作スマホのタイトル・ジャンルが公表予定、『桃源暗鬼 Crimson Inferno』は 12-15 配信予定で、いずれも本場時点では未公表のため条目化しない。",
           "【会社地図】条目・会社とも増減なし。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で住所・座標・officeKind・hqLat／hqLng は無変更、games の再計算でもドリフト 0。meta.asOf を 2026-12-13 に更新。geo-check 111 件・要確認 0（exit 0）。",
           "【次場】12-15 19:00 鬼滅の刃 新情報番組と『桃源暗鬼 Crimson Inferno』配信、12-15『聖痕のアルテミスト』配信、12-17『Rockman Anniversary Special』7:00／『雨のちハレ女』配信／『ハートレジャー ステラージャーニー』Switch 版、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信。DIGIMON ALYSION と『Re:Merge』の配信日も一次源で確認する。"
         ]
       },
-      {
-        at: "2026-12-12 19:00",
-        scene: "定時巡検（12-12 夜の部・実実行 19:00）",
-        items: [
-          "【結論】増分区間＝12-12 09:20（前場コミット f216f3f）〜12-12 19:00（日本時間 12-12 10:20〜20:00）。スマホの新規条目は 0、既存 1 本の更新のみで条目数は 312 のまま。TGA2026 の残響が切れた後の区間で、4Gamer の 12-12 分は 19:00 時点で 17 本、うちスマホの新作発表は 0。AppBank のゲーム／アプリ両分類と PR TIMES「スマホゲーム」タグにも 12-12 の新規発表は出ていない。",
-          "【更新・スマホ】『ドラゴンクエストRPG 魔界樹と導かれし島』＝12-12 19:00 に 4Gamer が CβT プレイレポを掲載。空に浮かぶ世界樹の島モンベルシュから派生した拠点島を大陸間の移動手段にし、テント・たき火・鍛冶屋・ルイーダの酒場・よろず屋・いこいの広場を建てて島を発展させる仕組みが判明。バトルには「はやわざスキル」、仲間集めはルイーダの酒場での「スカウト」（ジェム／スカウトチケットを用いるガチャ相当）、育成は「希望のハート」でスキルパネルを開放、装備は鍛冶屋で生産する。開発は WRIGHT FLYER STUDIOS、正式サービスは 2027 年内。",
-          "【継続・スマホ】『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』は、公式サイト（crypton.co.jp）が本場時点でも「2026年秋 配信予定！」の表記のまま、日本区 App Store のリリース表記は 2026-12-31、事前登録は 08-27 から受付中で変わっていない。海外向け 12-10 配信を伝える海外アグリゲータの記述は一次源で裏が取れず、配信開始の確定情報ではないため条目は更新せず、次場以降も公式サイトとストア表記を追う。",
-          "【見送り・口径】NOCTUARIA（サウジアラビアの Three Pixels、12-12 に Steam ストアページ公開・2027-03 発売予定）は日本資本でないため不収録。『ハートレジャー ステラージャーニー』（ジー・モード、Switch 版 12-17 配信・予約開始）は 2025-12-12 発売の PC 版への機種追加で本体が窓外のため条目化しない（12-10 の Aeruta 家庭用版と同じ扱い）。『白銀の城』（12-14 世界同時配信）は中国資本のため口径外。Smilegate『Dead Account: Two Blue Flames』（講談社原作だが開発 IAN GAMES・販売 Smilegate の韓国資本）も従来どおり口径外。18 禁原作 SRPG の Steam リブート（12-11 ストアページ公開）は原作が 18 禁のためユーザー裁定待ちとして保留。",
-          "【漏収核查】鬼滅の刃／呪術廻戦／ホロライブ／ブルーロック／東京リベンジャーズ／デジモンの 6 題材を照合し、日方主導で未収録のスマホ新作は本場も 0 本。鬼滅の刃は 12-15 19:00 の『鬼殺隊報 特別版』で Aniplex×集英社の完全新作スマホのタイトルとジャンルが公表予定（世界同時展開・英語字幕あり、登壇は ufotable 高橋祐馬・Aniplex 西野英樹・鬼頭明里）で、本場時点では未公表のため条目化しない。デジモンは既収録 digimon-alysion の事前登録 20 万突破が報じられたが、配信日の一次表記が揺れたままなので反映を見送る。",
-          "【期待榜】週刊ファミ通の読者期待榜は asOf 2026-12-06（投票期間 11-18〜11-24）より新しい一次集計が確認できず、mostWanted は 11 場連続で据え置き。次回は 12-13 付の見込み。",
-          "【会社地図】本場は条目・会社とも増減なし（新規 0／更新 1）。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で住所・座標・officeKind・hqLat／hqLng は無変更、games の再計算でもドリフト 0。meta.asOf は 2026-12-12 のまま。geo-check 111 件・要確認 0。",
-          "【次場】12-12 20:00『聖痕のアルテミスト』リリース直前特番（本場の開始直後で結果未取得）、12-15 19:00 鬼滅の刃 新情報番組と『桃源暗鬼 Crimson Inferno』配信、12-17『Rockman Anniversary Special』7:00／『雨のちハレ女』配信／『ハートレジャー ステラージャーニー』Switch 版、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信と World Rivals Pickleball の CβT。ファミ通 12-13 付の期待榜、DIGIMON ALYSION と『Re:Merge』の配信日も一次源で確認する。"
-        ]
-      },
     ]
-  },
+  }
 };

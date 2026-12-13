@@ -112,7 +112,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都千代田区九段北4-1-34 九段明善堂ビル", pref: "東京都",
       lat: 35.692951, lng: 139.740631, hqLat: 35.508327, hqLng: 139.614151, precision: "block",
       officeKind: "branch", officeLabel: "市ヶ谷事業所", hqPref: "神奈川県", hqAddr: "神奈川県横浜市港北区新横浜2-6-1",
-      logo: "assets/logo/koei-tecmo.ico", games: 9,
+      logo: "assets/logo/koei-tecmo.ico", games: 10,
       match: ["コーエーテクモ", "Koei Tecmo"],
       top: {"t":"無双（Warriors）シリーズ","b":"シリーズ累計が同社最大級"},
       eq: [
@@ -417,7 +417,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都千代田区外神田3-16-12 アキバCOビル8F", pref: "東京都",
       lat: 35.702534, lng: 139.771484, hqLat: 35.702534, hqLng: 139.771484, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/good-smile.png", games: 7,
+      logo: "assets/logo/good-smile.png", games: 8,
       match: ["グッドスマイル", "Good Smile"],
       top: null,
       eq: [
@@ -1025,7 +1025,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都新宿区新宿5-15-5 新宿三光町ビル7・8F", pref: "東京都",
       lat: 35.693821, lng: 139.707016, hqLat: 35.693821, hqLng: 139.707016, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/iruka.jpg", games: 7,
+      logo: "assets/logo/iruka.jpg", games: 8,
       match: ["イルカ"],
       top: null,
       eq: [
