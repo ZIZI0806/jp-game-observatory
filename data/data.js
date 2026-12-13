@@ -16,9 +16,9 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-12T19:00:00+08:00",
-    edition: "2026-12-12",
-    window: "2026-10-12 ~ 2026-12-12（滚动最近 2 个月）",
+    updatedAt: "2026-12-13T09:15:00+08:00",
+    edition: "2026-12-13",
+    window: "2026-10-13 ~ 2026-12-13（滚动最近 2 个月）",
     sources: [
       { name: "Famitsu (週刊ファミ通)", url: "https://www.famitsu.com/" },
       { name: "AppBank ゲーム", url: "https://www.appbank.net/category/game" },
@@ -10939,7 +10939,7 @@ window.OBSERVATORY = {
       id: "kyoto-rule-snaplace",
       company: "SNAPLACE",
       companyJp: "合同会社SNAPLACE",
-      bucket: "new",
+      bucket: "update",
       platformClass: "mobile",
       announceDate: "2026-10-12（配信開始）",
       capturedAt: "2026-10-18",
@@ -12971,7 +12971,7 @@ window.OBSERVATORY = {
       id: "uranus-to-tomorrows-sky",
       company: "Code and DESIGN",
       companyJp: "株式会社Code and DESIGN",
-      bucket: "new",
+      bucket: "update",
       platformClass: "multi",
       announceDate: "2026-11-01（Steam 版発売）",
       capturedAt: "2026-11-02",
@@ -19015,20 +19015,20 @@ window.OBSERVATORY = {
    * D. 期待榜 — Famitsu 读者期待榜（2026-09-13 发表）
    * ------------------------------------------------------- */
   mostWanted: {
-    asOf: "2026-12-06",
-    source: "Famitsu 週刊ファミ通 読者期待榜（12-06 付・投票期間 2026-11-18〜11-24）",
-    url: "https://inkfallgame.com/xenoblade-genesis-hits-top-five-on-famitsu-wanted-chart",
+    asOf: "2026-12-12",
+    source: "Famitsu 週刊ファミ通 読者期待榜（12-12 付）",
+    url: "https://www.gonintendo.com/contents/68168-famitsu-most-wanted-games-for-dec-12th-2026",
     list: [
-      { rank: 1, title: "Pokemon Winds / Waves", platform: "NS2", votes: 641 },
-      { rank: 2, title: "Persona 6", platform: "PS5", votes: 453 },
-      { rank: 3, title: "Persona 4 Revival", platform: "PS5", votes: 416 },
-      { rank: 4, title: "Final Fantasy 7 Revelation", platform: "PS5", votes: 387 },
-      { rank: 5, title: "Xenoblade Genesis", platform: "NS2", votes: 265 },
-      { rank: 6, title: "Professor Layton and the New World of Steam", platform: "NS2", votes: 233 },
-      { rank: 7, title: "Metroid Ravenous", platform: "NS2", votes: 212 },
-      { rank: 8, title: "Persona 6", platform: "NS2", votes: 201 },
-      { rank: 9, title: "Kirby and the World Beyond", platform: "NS2", votes: 180 },
-      { rank: 10, title: "Monster Hunter Wilds", platform: "NS2", votes: 164 }
+      { rank: 1, title: "Pokemon Winds / Waves", platform: "NS2", votes: 588 },
+      { rank: 2, title: "Persona 6", platform: "PS5", votes: 440 },
+      { rank: 3, title: "Final Fantasy 7 Revelation", platform: "PS5", votes: 398 },
+      { rank: 4, title: "Persona 4 Revival", platform: "PS5", votes: 392 },
+      { rank: 5, title: "Metroid Ravenous", platform: "NS2", votes: 260 },
+      { rank: 6, title: "Xenoblade Genesis", platform: "NS2", votes: 239 },
+      { rank: 7, title: "Kirby and the World Beyond", platform: "NS2", votes: 186 },
+      { rank: 8, title: "Resident Evil Veronica", platform: "マルチ", votes: 180 },
+      { rank: 9, title: "Persona 6", platform: "NS2", votes: 154 },
+      { rank: 10, title: "Romancing Saga 3: Destinies United", platform: "—", votes: 138 }
     ]
   },
 
@@ -19074,8 +19074,23 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    headline: "12-12 夜の部：スマホの新規発表はなく、『ドラゴンクエストRPG 魔界樹と導かれし島』の CβT プレイレポで拠点育成・スカウトの全容が判明した 1 本のみ更新。主机・PC も日本資本の新発表なし。",
+    headline: "12-13 朝の部：日本勢のスマホ新作は発表・事前登録・配信開始ともゼロ。ファミ通 12-12 付の期待榜が更新され、『バイオハザード RE:ベロニカ』と『ロマンシング サガ3』が新規ランクインした。",
     history: [
+      {
+        at: "2026-12-13 09:00",
+        scene: "定時巡検（12-13 朝の部・実実行 09:15）",
+        items: [
+          "【結論】増分区間＝12-12 19:12（前場コミット 427af58／meta.updatedAt 19:00）〜12-13 09:15（日本時間 12-12 20:12〜12-13 10:15）。条目は 312 のまま、条目レベルの新規・更新はいずれも 0。日曜午前で日媒の新着が止まっており、4Gamer トップの最新は 12-12 19:00 の DQ RPG プレイレポ、gamebiz の最新は 12-12 19:55 のストア売上ランキング、ファミ通の最新は 12-12 21:00 頃のデジモン DLC 映像。PR TIMES「スマホゲーム」タグの最新も 12-09 で、区間内に新規発表はない。",
+          "【スマホ】新作発表・事前登録開始・配信開始のいずれもゼロ。AppBank の 12-13 分は Steam の小規模 PC タイトル（Rest in Order／Novice Dungeon Master／Runes & Revenue 等）と既存サービスの更新（コナステ メダルコーナー、チェインクロニクル第5部 新章、777LIVE 最終回告知）で、日本資本のスマホ新作は含まれない。",
+          "【スマホ・継続】『聖痕のアルテミスト』（Instansys）は 12-12 20:00 のリリース直前特番を実施済みだが、公式サイトのお知らせは 12-08 のカウントダウンキャンペーン告知が最終で、特番後の新規告知・配信日変更は一次源で確認できず。2026-12-15 配信予定のまま据え置き。",
+          "【期待榜】週刊ファミ通の読者期待榜が 12-12 付で更新された。1 位ポケモン 588 票、2 位『ペルソナ6』（PS5）440、3 位『FF7 リベレーション』398、4 位『ペルソナ4 リバイバル』392、5 位『メトロイド ラヴェナス』260、6 位『ゼノブレイド ジェネシス』239。前号で圏外だった『バイオハザード RE:ベロニカ』180 票と『ロマンシング サガ3 Destinies United』138 票が新規ランクインし、mostWanted を asOf 2026-12-12 で全表差し替えた（12 場ぶりの更新）。",
+          "【口径・窓スライド】窓左端が 10-13 に滑ったことで、本体が 2026-10-12 の『京都ルール あなたは京都で生活できますか』（合同会社SNAPLACE）と『URANUS — To Tomorrow's Sky —』（株式会社Code and DESIGN）が bucket=new のまま ⑦f 違反となったため update に修正。内容は無変更のため capturedAt は据え置き。",
+          "【見送り・口径】『デジモンストーリー タイムストレンジャー』大型 DLC の最新映像（12-12 夜、ファミ通）は本体発売済みの内容更新のため不収録。『白銀の城』（ELEMENTA・12-14 世界同時配信）は中国資本のため口径外を維持。『ハートレジャー ステラージャーニー』Switch 版（12-17）は PC 版への機種追加で本体が窓外のため引き続き条目化しない。",
+          "【漏収核查】鬼滅の刃／呪術廻戦／ホロライブ／デジモン／無職転生の 5 題材を照合し、日方主導で未収録のスマホ新作は 0 本。鬼滅の刃は 12-15 19:00 の『鬼殺隊報 特別版』で Aniplex×集英社の完全新作スマホのタイトル・ジャンルが公表予定、『桃源暗鬼 Crimson Inferno』は 12-15 配信予定で、いずれも本場時点では未公表のため条目化しない。",
+          "【会社地図】条目・会社とも増減なし。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で住所・座標・officeKind・hqLat／hqLng は無変更、games の再計算でもドリフト 0。meta.asOf を 2026-12-13 に更新。geo-check 111 件・要確認 0（exit 0）。",
+          "【次場】12-15 19:00 鬼滅の刃 新情報番組と『桃源暗鬼 Crimson Inferno』配信、12-15『聖痕のアルテミスト』配信、12-17『Rockman Anniversary Special』7:00／『雨のちハレ女』配信／『ハートレジャー ステラージャーニー』Switch 版、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信。DIGIMON ALYSION と『Re:Merge』の配信日も一次源で確認する。"
+        ]
+      },
       {
         at: "2026-12-12 19:00",
         scene: "定時巡検（12-12 夜の部・実実行 19:00）",
@@ -19088,21 +19103,6 @@ window.OBSERVATORY = {
           "【期待榜】週刊ファミ通の読者期待榜は asOf 2026-12-06（投票期間 11-18〜11-24）より新しい一次集計が確認できず、mostWanted は 11 場連続で据え置き。次回は 12-13 付の見込み。",
           "【会社地図】本場は条目・会社とも増減なし（新規 0／更新 1）。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で住所・座標・officeKind・hqLat／hqLng は無変更、games の再計算でもドリフト 0。meta.asOf は 2026-12-12 のまま。geo-check 111 件・要確認 0。",
           "【次場】12-12 20:00『聖痕のアルテミスト』リリース直前特番（本場の開始直後で結果未取得）、12-15 19:00 鬼滅の刃 新情報番組と『桃源暗鬼 Crimson Inferno』配信、12-17『Rockman Anniversary Special』7:00／『雨のちハレ女』配信／『ハートレジャー ステラージャーニー』Switch 版、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信と World Rivals Pickleball の CβT。ファミ通 12-13 付の期待榜、DIGIMON ALYSION と『Re:Merge』の配信日も一次源で確認する。"
-        ]
-      },
-      {
-        at: "2026-12-12 09:00",
-        scene: "定時巡検（12-12 朝の部・実実行 09:08）",
-        items: [
-          "【結論】増分区間＝12-11 19:40（前回実実行）〜12-12 09:08（日本時間 12-11 20:40〜12-12 10:08）。条目は 310 → 312（新規 2／更新 2）。内訳は純スマホの新規 1（インディー iOS）、主机・PC の新規 1、既存 2 本の更新（いずれも主机・PC）。The Game Awards 2026 の日本資本ぶんは前場でほぼ取り切り済みで、本場の増分は媒体各社の新着が 12-11 19:54（日本時間）で止まった後の薄い区間。スマホの新規は小規模 1 本のみ。",
-          "【新規・スマホ】『BIKE LIFE ーきままな旅と、小さな冒険ー』＝WIZ株式会社（WIZ K.K.）。iPhone 専用（iOS 16 以上）で App Store のリリース表記は 2026-12-10、12-11 に AppBank が国内報道。50cc のバイクで天気・気温・ガソリン・体力と相談しながら走り、出発前の点検と荷造り、道の駅での一期一会を持ち帰って雑誌の記事と原稿料に変える旅 ADV。登場人物 60 人以上・会話 1,000 種以上・出来事 80 種以上、広告なし・アカウント登録不要。基本無料＋追加パック『九州編』600 円の買い切り。事前登録を置かない配信で、会社概要は一次源で取得できていないため extra・会社地図には未登録。",
-          "【新規・主机PC】『ゼランフォースAE（Advanced Edition）』＝株式会社ピクセル（本社・宮城県仙台市）。Nintendo Switch 向け縦スクロール STG で 2027-04-08 発売・予約受付開始を 12-11 に発表。8BIT 機の『ゼランフォース』が 90 年代アーケードで復活したという IF 設定の完全新作で、320×224 のドットを全描き直し、FM 音源 8 音＋PCM 8 音の基板を想定した稲澤康博の楽曲、全 8 面、P・L・S（Pilot Level Score）による難度可変、ビットホールド／スピードチェンジを搭載。パッケージは 8BIT 風版との 2in1 で通常版 4,180 円・限定特装版 7,700 円・公式網店限定 12,100 円、ダウンロード版 2,200 円。",
-          "【更新・主机PC】『FINAL FANTASY VII REVELATION』＝TGA2026 で新トレーラー『Battle for the Planet』を公開。カダージュ（『ADVENT CHILDREN』）とナイツオブラウンドが初登場し、ヴィンセントの操作可能も改めて示された。2027-04-08 の全 6 プラットフォーム同時発売は据え置きで、Steam には発売後 12 か月以内配信の Story Expansion Pass（DLC1『セフィロス』／DLC2『ヴィンセント＆タークス』）が出現。『Persona 6』＝ペルソナ 30 周年のオーケストラ演奏に続いて短い新映像が流れ、3 人のシルエットと金髪・緑目の主人公が初登場、新曲の一部も披露。発売日は依然未発表。",
-          "【見送り・口径】三上真司の UNBOUND（東京）が TGA2026 で発表した新作 3 本（PROJECT SANGUIS／LUFONA: Lior's Nocturne／Codename: Rain）は、UNBOUND が 2026-04 に韓国 SHIFT UP に買収され資本が韓国側にあることが一次報道で確認できたため、日本資本の自主開発作として扱わず条目化しない（前場の留保を本場で確定）。『タケシとヒロシ』の App Store 版（オインクゲームズ、12-10 配信）は本体が Switch で既発売＝本体が窓外のため新規条目にしない。韓国資本の新作（Smilegate／Netmarble／NC 等）は従来どおり口径外。中国資本の大作は紅線により社名・作品名とも不記載。",
-          "【漏収核查】鬼滅の刃／ブルーロック／東京リベンジャーズ／デジモン／ONE PIECE を照合した。日方主導で未収録だったスマホ新作は『BIKE LIFE』1 本のみ。鬼滅の刃は窓内に日方主導の新作スマホがなく、中国資本の同 IP 題材は紅線で対象外。ブルーロックは既稼働『Project: World Champion』（RUDEL）のみ、東京リベンジャーズは『UNLIMITED』『ぱずりべ！全国制覇への道』がいずれも本体窓外。デジモンは既収録 digimon-alysion の事前登録 20 万突破とマイルストーン（25 万〜40 万）が報じられているが、配信日の一次源表記が 2026 年内のままなので本場は反映を見送り、次場で公式サイトを確認する。",
-          "【期待榜】週刊ファミ通の読者期待榜は asOf 2026-12-06（投票期間 11-18〜11-24）より新しい一次集計が確認できず、mostWanted は 10 場連続で据え置き。次回は 12-13 付の見込み。",
-          "【会社地図】新規 2 本のうち会社として増えるのは 0 社（WIZ は会社概要を一次源で取得できておらず extra・地図とも未登録、ピクセルは既登録）。ピクセルの gameIds に『ゼランフォースAE』を追加し、status は covered のまま。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で住所・座標・officeKind・hqLat／hqLng は無変更、games のみ機械再計算（ピクセル 1→2）。meta.asOf を 2026-12-12 に更新。",
-          "【次場】12-12 20:00『聖痕のアルテミスト』リリース直前特番、12-15『桃源暗鬼 Crimson Inferno』配信と鬼滅の刃 新情報番組（タイトル・ジャンル公表）、12-17『Rockman Anniversary Special』7:00 と『雨のちハレ女』配信、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信。あわせてファミ通 12-13 付の期待榜と、DIGIMON ALYSION の配信日を一次源で確認する。"
         ]
       },
     ]
