@@ -16,9 +16,9 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-13T19:00:00+08:00",
-    edition: "2026-12-13",
-    window: "2026-10-13 ~ 2026-12-13（滚动最近 2 个月）",
+    updatedAt: "2026-12-14T09:00:00+08:00",
+    edition: "2026-12-14",
+    window: "2026-10-14 ~ 2026-12-14（滚动最近 2 个月）",
     sources: [
       { name: "Famitsu (週刊ファミ通)", url: "https://www.famitsu.com/" },
       { name: "AppBank ゲーム", url: "https://www.appbank.net/category/game" },
@@ -11417,7 +11417,7 @@ window.OBSERVATORY = {
       id: "sawaru-butsuri",
       company: "SNAPLACE",
       companyJp: "合同会社SNAPLACE（京都）",
-      bucket: "new",
+      bucket: "update",
       platformClass: "mobile",
       announceDate: "2026-10-13（iOS／Android 配信開始）",
       capturedAt: "2026-10-21",
@@ -18961,6 +18961,52 @@ window.OBSERVATORY = {
         ipSource: "オリジナル（『Obey Me!』シリーズの新展開）",
         series: "Obey Me! シリーズ（2019 年〜）"
       }
+    },
+    {
+      id: "alfadia-f-console",
+      company: "KEMCO",
+      companyJp: "コトブキソリューション株式会社（KEMCO ブランド）",
+      bucket: "update",
+      platformClass: "console",
+      announceDate: "2026-12-11（Switch／PS5／PS4／Xbox／Steam 版の配信開始、国内報道は 12-13）",
+      capturedAt: "2026-12-14",
+      title: {
+        jp: "アルファディアF",
+        cn: "阿尔法迪亚F（官方简中名未公布）",
+        en: "Alphadia F"
+      },
+      genre: "ファンタジーRPG（コマンドバトル）",
+      platforms: [
+        "Nintendo Switch",
+        "Nintendo Switch 2",
+        "PlayStation 5",
+        "PlayStation 4",
+        "Xbox Series X|S",
+        "Xbox One",
+        "PC (Steam)"
+      ],
+      release: "2026-12-11（家庭用・PC 版。スマホ版は 2026-02 配信済み）",
+      releasePrecision: "已发售",
+      summary: "KEMCO（コトブキソリューション）于 2026-12-11 将《アルファディアF》带到 Nintendo Switch／Switch 2、PlayStation 5／4、Xbox Series X|S／One 与 Steam。这是 2010-11 配信的翻盖机 RPG《アルファディア 4》的重制版：画面全部重绘，保留以「エナジ」为核心的多人小队指令战斗，战斗中行动与受伤会积攒 BG 以发动破防技，进入「エナジドライブ」后五回合全能力大幅上升；另有创作料理与食谱料理两套料理系统，角色各有擅长食材，运气好还能做出带★的料理。舞台是被「ライトベール」覆盖的天空下、六颗水晶散落的世界，年轻小队长ライファー与青梅竹马トルテ踏上旅程。スマホ版は 2026-02 配信済みで、本次为家庭用机与 PC 的追加展开。",
+      highlight: "【12-11 家庭用・PC 版配信開始】スマホで 2026-02 に配信済みの『アルファディアF』が Switch 2／Switch・PS5／4・Xbox・Steam に展開。　ガラケー期『アルファディア 4』のリメイクで、BG ブレイクスキルと 5 ターン強化のエナジドライブ、創作／レシピ料理をそのまま持ち込み、配信記念セールを各ストアで実施中（Switch 系 10％OFF 12-24 まで、PS Plus 会員 15％OFF 12-24 まで、Xbox／Steam 10％OFF 12-25 まで）。",
+      news: [
+        { source: "gamebiz（家庭用・PC 版の配信開始／収録システム／セール日程）", url: "https://gamebiz.jp/news/436716" },
+        { source: "公式サイト（ケムコ アルファディアF）", url: "https://www.kemco.jp/game/alphadia_f/ja/" },
+        { source: "ケムコ アルファディアポータル（シリーズ年表／スマホ版 2026.02）", url: "http://www.kemco.jp/applipage/adp/alphadia.html" }
+      ],
+      videos: [
+        { label: "公式サイト（アルファディアF／戦闘・料理システム解説）", platform: "官方站", url: "https://www.kemco.jp/game/alphadia_f/ja/" },
+        { label: "gamebiz 報道記事（配信開始・セール日程）", platform: "媒体", url: "https://gamebiz.jp/news/436716" }
+      ],
+      hype: {
+        score: 11,
+        signals: [
+          "国内報道は gamebiz 1 社のみで、海外メディアの露出は確認できず",
+          "スマホ版が 2026-02 に配信済みの既存作で、今回の家庭用・PC 展開は追加の受け皿づくり",
+          "KEMCO は低価格帯の 2D RPG を Switch で継続供給しており、同社ファンの指名買いが中心"
+        ]
+      },
+      tags: ["家庭用展開", "Nintendo Switch", "PlayStation 5", "Steam", "リメイク", "RPG"]
     }
   ],
   /* ---------------------------------------------------------
@@ -19091,7 +19137,7 @@ window.OBSERVATORY = {
         { name: "株式会社アプリボット", short: "Applibot", status: "watch", gameIds: [], focus: true, note: "『ちいかわ』初のスマホアプリを企画・制作・開発・運営する国内スタジオ（本社：東京都渋谷区）。同作は 2025-03-27 配信開始済みの在営タイトルのため、本台は内容更新を収録対象外としている" },
         { name: "株式会社ライドオンジャパン", short: "Rideon Japan", status: "covered", gameIds: ["mercenaries-grace"], note: "タクティカル RPG『Mercenaries Saga』シリーズを自社で企画・開発・配信する日本のスタジオ。2026-09-25 にシリーズ第 8 作『Mercenaries Grace: Black Feather and the Golden Right Arm』（PlayStation 5／Nintendo Switch／PC（Steam）、日本では 2026 年 11 月にデジタル配信予定）を発表したため補充監視に追加" },
         { name: "株式会社ビサイド", short: "BeXide", status: "covered", gameIds: ["namco-legendary-mountains"], note: "日本のゲーム開発・パブリッシャー。バンダイナムコエンターテインメントからナムコ アーケード作品の IP ライセンスを受け、3D パズル『NAMCO LEGENDARY Mountains』を自社で開発・販売。2026-06-25 に Nintendo Switch／Nintendo Switch 2／Steam 版、2026-09-24 に iOS／Android 版を買い切りで配信した" },
-        { name: "株式会社コトブキソリューション（KEMCO）", short: "KEMCO", status: "covered", gameIds: ["isekai-rondo-otogi"], note: "大阪市に本社を置く老舗パブリッシャー。開発はエクスクリエイト（EXE-CREATE）が担い、スマートフォン向け RPG を継続的に供給してきた。2026-09-30 に新作 RPG『異世界輪舞 御伽』の事前登録（Google Play）／予約受付（App Store）を開始し、iOS・Android に加えて Nintendo Switch 2／Switch・PlayStation 5／4・Xbox・Steam まで同時展開するマルチプラットフォーム作として発表したため補充監視に追加" },
+        { name: "株式会社コトブキソリューション（KEMCO）", short: "KEMCO", status: "covered", gameIds: ["isekai-rondo-otogi", "alfadia-f-console"], note: "大阪市に本社を置く老舗パブリッシャー。開発はエクスクリエイト（EXE-CREATE）が担い、スマートフォン向け RPG を継続的に供給してきた。2026-09-30 に新作 RPG『異世界輪舞 御伽』の事前登録（Google Play）／予約受付（App Store）を開始し、iOS・Android に加えて Nintendo Switch 2／Switch・PlayStation 5／4・Xbox・Steam まで同時展開するマルチプラットフォーム作として発表したため補充監視に追加" },
         { name: "株式会社ハピネット", short: "Happinet", status: "covered", gameIds: ["brigandine-abyss"], note: "玩具・映像・ゲームの流通と自社パブリッシングを手がける東証プライム上場企業（東京都台東区、証券コード 7552）。『ブリガンダイン』シリーズの国内発売元で、最新作『ブリガンダイン アビス』（開発：株式会社アドグローブ）を PC（Steam）2026-08-26／家庭用機 2026-08-27 に世界同時発売した。海外発売は NIS America が担当" },
         { name: "PiXEL CO., LTD.", short: "PiXEL", status: "covered", gameIds: ["angelian-trigger", "zeran-force-ae"], note: "レトロ調のシューティングを自社で企画・開発・発売する日本のスタジオ（『Wing of the Asteria』など）。疑似 3D STG『アンシェリアントリガー』は 2024-12-12 に国内 Nintendo Switch 向けへ先行発売され、2026-10-05 に PC（Steam）版 2026-12-10・PlayStation 5 版 2027 年の展開が発表されたため補充監視に追加。2026-12-11 発表の Switch『ゼランフォースAE』（2027-04-08）を 12-12 場で追記" },
         { name: "One or Eight INC.", short: "One or Eight", status: "covered", gameIds: ["pixelheroscramble-plus"], note: "東京都千代田区を拠点に自社コンテンツの企画・開発・発売を行う国内スタジオ。2026-10-07 に固定ルート型タワーディフェンス『PixelHeroScramble Plus』（PC（Steam）／Nintendo Switch、2026-12-01 発売予定）を発表し、同日から Steam で無料体験版を配信したため補充監視に追加" },
@@ -19174,8 +19220,24 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    headline: "12-13 夜の部：日本勢のスマホ新作は発表・事前登録・配信開始とも引き続きゼロ。新規条目は主机・PC 区の 2 本——コーエーテクモ『三國志15』の制作告知（12-12）と、前場未収録だったビジュアルノベル『Obey Me! Sinner's Choice: Mammon』を補収した。",
+    headline: "12-14 朝の部：日本勢のスマホ新作は発表・事前登録・配信開始ともゼロ。増分は KEMCO『アルファディアF』の家庭用・PC 展開（12-11）1 本を他機種展開として update 収録し、窓スライドで『さわる物理』を update に修正した。",
     history: [
+      {
+        at: "2026-12-14 09:00",
+        scene: "定時巡検（12-14 朝の部・実実行 09:05）",
+        items: [
+          "【結論】増分区間＝12-13 19:12（前場コミット a23abb9／meta.updatedAt 19:00）〜12-14 09:05（日本時間 12-13 20:12〜12-14 10:05）。条目は 314 → 315。日本勢のスマホ新作は発表・事前登録・配信開始ともゼロで、増分は主机・PC 区の 1 本（本体は窓外、家庭用・PC への他機種展開）のみ。",
+          "【新規・主机PC／他機種展開】『アルファディアF』（KEMCO／コトブキソリューション）＝12-11 に Switch 2／Switch・PS5／4・Xbox Series X|S／One・Steam 向けに配信開始。ガラケー期『アルファディア 4』（2010-11）のリメイクで、スマホ版は 2026-02 配信済み。本体が窓外のため新規ではなく update で収録し、国内報道は 12-13 17:41 の gamebiz。",
+          "【スマホ】新作発表・事前登録開始・配信開始のいずれもゼロ。gamebiz の「事前登録」カテゴリは 12-13 19:39 の海外インディー 3 件（2D 探索『VARA』、『Shadows of Chroma Tower』、『Besiege Together』）のみ。AppBank の 12-13 分も Steam の小規模 PC タイトルと既存タイトルの更新（周年生放送の告知、コミケ特設サイト、海外資本タイトルのバージョン更新）で、日本資本のスマホ新作は含まれない。12-14 の配信カレンダーも非日系の大型タイトルだけだった。",
+          "【窓スライド】窓左端が 10-14 に滑り、本体 2026-10-13 の『さわる物理 ― 高校物理を実験で覚える』（合同会社SNAPLACE）が bucket=new のままでは違反になるため update に修正（内容・capturedAt は据え置き）。4 場連続で同種の是正が出ている。",
+          "【据え置き・要確認】『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』（クリプトン）＝ファミ通の 12 月スマホ新作まとめは 12-10 配信と記載するが、クリプトン公式ページは今も「2026年秋 配信予定！」、App Store の公開日も 2026-12-31 表示（予約状態）で、配信開始を一次源で確認できず。mobile.status は配信予定のまま据え置く。",
+          "【見送り・口径】『サモンピース』（flow Incorporated、iOS 12-10、ジグソーパズル型カード対戦）＝日本語対応の新作スマホだが、公式サイトに会社概要がなく Google Play の開発者情報も取得できず、運営法人の国籍・登記住所を一次源で確定できないため条目化を見送る。『EGO DESCENT』（RAIDENWORKS、Steam 12-11、845 円）も開発主体の国籍を確認できず保留。中資資本の新作（12-14 世界同時配信）は従来どおり口径外。",
+          "【漏収核查】ファミ通「【12月発売スマホ新作ゲーム】」の 12 月まとめ（12-06 付）とゲームウィズの配信カレンダー、AppBank の 12-13 分を機械照合。12 月配信の国内スマホは『ウィズジェネレーション』『ミクコレ Re:Merge』『混血のカレコレ ミラーラッシュ』『ラグナロク：アドベンチャーズ』『モンスタートレイル』などで、既収録分以外に日方主導の未収録は『サモンピース』1 本のみ（上記の理由で保留）。IP 別では鬼滅の刃・呪術廻戦・ポケモンを照合し、新規の日方主導スマホは 0 本。",
+          "【期待榜】ファミ通の読者期待榜は 12-12 付（mostWanted asOf 2026-12-12）より新しい一次集計が確認できず据え置き。次回は 12-19 付の見込み。",
+          "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で住所・座標・officeKind・hqLat／hqLng は無変更。KEMCO の games を 2→3 に更新し、全社を機械再計算してドリフト 0。geo-check 111 件・要確認 0。",
+          "【次場】12-15 19:00 鬼滅の刃『鬼殺隊報 特別版』（アプリゲーム最新情報）／『桃源暗鬼 Crimson Inferno』配信／『聖痕のアルテミスト』配信、12-17『Rockman Anniversary Special』と『雨のちハレ女』配信、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信。『ミクコレ Re:Merge』の配信開始と DIGIMON ALYSION の配信日も一次源で再確認する。"
+        ]
+      },
       {
         at: "2026-12-13 19:00",
         scene: "定時巡検（12-13 夜の部・実実行 19:00）",
@@ -19191,22 +19253,7 @@ window.OBSERVATORY = {
           "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で住所・座標・officeKind・hqLat／hqLng は無変更。games を機械再計算し、コーエーテクモ 9→10、グッドスマイル 7→8、イルカ 7→8（『グッドスマイルカンパニー』が『イルカ』に部分一致する既知の癖）のみ是正、他社ドリフト 0。geo-check 111 件・要確認 0（exit 0）。",
           "【次場】12-15 19:00 鬼滅の刃 新情報番組／『桃源暗鬼 Crimson Inferno』配信／『聖痕のアルテミスト』配信、12-17『Rockman Anniversary Special』7:00 と『雨のちハレ女』配信、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信。ファミ通 12-19 付の期待榜、DIGIMON ALYSION と『Re:Merge』の配信日も一次源で確認する。"
         ]
-      },
-      {
-        at: "2026-12-13 09:00",
-        scene: "定時巡検（12-13 朝の部・実実行 09:15）",
-        items: [
-          "【結論】増分区間＝12-12 19:12（前場コミット 427af58／meta.updatedAt 19:00）〜12-13 09:15（日本時間 12-12 20:12〜12-13 10:15）。条目は 312 のまま、条目レベルの新規・更新はいずれも 0。日曜午前で日媒の新着が止まっており、4Gamer トップの最新は 12-12 19:00 の DQ RPG プレイレポ、gamebiz の最新は 12-12 19:55 のストア売上ランキング、ファミ通の最新は 12-12 21:00 頃のデジモン DLC 映像。PR TIMES「スマホゲーム」タグの最新も 12-09 で、区間内に新規発表はない。",
-          "【スマホ】新作発表・事前登録開始・配信開始のいずれもゼロ。AppBank の 12-13 分は Steam の小規模 PC タイトル（Rest in Order／Novice Dungeon Master／Runes & Revenue 等）と既存サービスの更新（コナステ メダルコーナー、チェインクロニクル第5部 新章、777LIVE 最終回告知）で、日本資本のスマホ新作は含まれない。",
-          "【スマホ・継続】『聖痕のアルテミスト』（Instansys）は 12-12 20:00 のリリース直前特番を実施済みだが、公式サイトのお知らせは 12-08 のカウントダウンキャンペーン告知が最終で、特番後の新規告知・配信日変更は一次源で確認できず。2026-12-15 配信予定のまま据え置き。",
-          "【期待榜】週刊ファミ通の読者期待榜が 12-12 付で更新された。1 位ポケモン 588 票、2 位『ペルソナ6』（PS5）440、3 位『FF7 リベレーション』398、4 位『ペルソナ4 リバイバル』392、5 位『メトロイド ラヴェナス』260、6 位『ゼノブレイド ジェネシス』239。前号で圏外だった『バイオハザード RE:ベロニカ』180 票と『ロマンシング サガ3 Destinies United』138 票が新規ランクインし、mostWanted を asOf 2026-12-12 で全表差し替えた（12 場ぶりの更新）。",
-          "【口径・窓スライド】窓左端が 10-13 に滑ったことで、本体が 2026-10-12 の『京都ルール あなたは京都で生活できますか』（合同会社SNAPLACE）と『URANUS — To Tomorrow's Sky —』（株式会社Code and DESIGN）が bucket=new のまま ⑦f 違反となったため update に修正。内容は無変更のため capturedAt は据え置き。",
-          "【見送り・口径】『デジモンストーリー タイムストレンジャー』大型 DLC の最新映像（12-12 夜、ファミ通）は本体発売済みの内容更新のため不収録。中資資本の新作（12-14 世界同時配信）は中国資本のため口径外を維持。『ハートレジャー ステラージャーニー』Switch 版（12-17）は PC 版への機種追加で本体が窓外のため引き続き条目化しない。",
-          "【漏収核查】鬼滅の刃／呪術廻戦／ホロライブ／デジモン／無職転生の 5 題材を照合し、日方主導で未収録のスマホ新作は 0 本。鬼滅の刃は 12-15 19:00 の『鬼殺隊報 特別版』で Aniplex×集英社の完全新作スマホのタイトル・ジャンルが公表予定、『桃源暗鬼 Crimson Inferno』は 12-15 配信予定で、いずれも本場時点では未公表のため条目化しない。",
-          "【会社地図】条目・会社とも増減なし。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で住所・座標・officeKind・hqLat／hqLng は無変更、games の再計算でもドリフト 0。meta.asOf を 2026-12-13 に更新。geo-check 111 件・要確認 0（exit 0）。",
-          "【次場】12-15 19:00 鬼滅の刃 新情報番組と『桃源暗鬼 Crimson Inferno』配信、12-15『聖痕のアルテミスト』配信、12-17『Rockman Anniversary Special』7:00／『雨のちハレ女』配信／『ハートレジャー ステラージャーニー』Switch 版、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信。DIGIMON ALYSION と『Re:Merge』の配信日も一次源で確認する。"
-        ]
-      },
+      }
     ]
   }
 };
