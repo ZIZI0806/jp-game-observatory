@@ -24,7 +24,7 @@
 
 window.OBSERVATORY_MAP = {
   meta: {
-    asOf: "2026-12-14",
+    asOf: "2026-12-16",
     count: 101,
     onMap: 91,
     outsideTokyo: 10,
@@ -85,7 +85,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都千代田区六番町4-5", pref: "東京都",
       lat: 35.688583, lng: 139.734894, hqLat: 35.688583, hqLng: 139.734894, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/aniplex.png", games: 5,
+      logo: "assets/logo/aniplex.png", games: 6,
       match: ["アニプレックス", "Aniplex"],
       top: {"t":"Fate/Grand Order","b":"同社ゲーム事業の最大収益源"},
       eq: [
@@ -254,7 +254,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都千代田区丸の内1-11-1 パシフィックセンチュリープレイス丸の内", pref: "東京都",
       lat: 35.678143, lng: 139.766647, hqLat: 35.678143, hqLng: 139.766647, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/gungho.ico", games: 6,
+      logo: "assets/logo/gungho.ico", games: 7,
       match: ["ガンホー", "GungHo"],
       top: {"t":"パズル&ドラゴンズ","b":"2013 年に世界初の年商 10 億ドル超スマホゲーム"},
       eq: [
@@ -866,7 +866,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都港区六本木6-1-20 六本木電気ビルディング4F", pref: "東京都",
       lat: 35.662449, lng: 139.731354, hqLat: 35.662449, hqLng: 139.731354, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: null, games: 3,
+      logo: null, games: 4,
       match: ["enish"],
       top: {"t":"De:Lithe","b":"同社の自社タイトル"},
       eq: [

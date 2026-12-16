@@ -1,7 +1,7 @@
 /* ============================================================
  * 日本ゲーム観測台 / Japan Game Observatory
  * 数据文件 — 由每日自动巡检任务维护
- * 最后更新: 2026-12-07
+ * 最后更新: 2026-12-16
  *
  * 数据结构:
  *   meta    — 元信息与数据源清单
@@ -16,9 +16,9 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-14T19:00:00+08:00",
-    edition: "2026-12-14",
-    window: "2026-10-14 ~ 2026-12-14（滚动最近 2 个月）",
+    updatedAt: "2026-12-16T17:34:00+08:00",
+    edition: "2026-12-16",
+    window: "2026-10-16 ~ 2026-12-16（滚动最近 2 个月）",
     sources: [
       { name: "Famitsu (週刊ファミ通)", url: "https://www.famitsu.com/" },
       { name: "AppBank ゲーム", url: "https://www.appbank.net/category/game" },
@@ -45,8 +45,8 @@ window.OBSERVATORY = {
       companyJp: "Com2uS（コンポーザス／韓国）",
       bucket: "new",
       platformClass: "multi",
-      announceDate: "2026-12-14（各プラットフォームで事前ダウンロード開始）",
-      capturedAt: "2026-12-14",
+      announceDate: "2026-12-15（iOS／Android／PC の 5 プラットフォームで正式サービス開始）",
+      capturedAt: "2026-12-16",
       title: {
         jp: "桃源暗鬼 Crimson Inferno",
         cn: "桃源暗鬼 Crimson Inferno",
@@ -58,26 +58,26 @@ window.OBSERVATORY = {
         "Android",
         "PC"
       ],
-      release: "2026-12-15（予定）",
-      releasePrecision: "日",
-      summary: "Com2uS Japan 于 2026-12-10 公开《桃源暗鬼 Crimson Inferno》的剧情内容与配音阵容，作品定于 12-15 在 iOS／Android／PC（Google Play Games／DMM GAMES／animate Games Online 等渠道）上线，基本免费＋道具收费。主线为全 6 章，既可追体验 TV 动画剧情，也收录游戏原创支线；在「商店街」与角色对话、赠礼提升亲密度，可解锁角色专属支线、特别背景与称号，另有派遣角色获取报酬的「商店街巡り」。配音沿用动画阵容，一ノ瀬四季＝浦和希、無陀野無人＝神谷浩史、皇后崎迅＝西山宏太朗、屏風ヶ浦帆稀＝石見舞菜香、桃宮唾切＝岸尾だいすけ、桃草蓬＝伊瀬茉莉也。事前登录自 10 月开放，已突破 40 万人。",
-      highlight: "【12-14 事前ダウンロード開始】12-15 のサービス開始を前に、App Store／Google Play／DMM GAMES など各プラットフォームで本日 12-14 20:11 に事前ダウンロードが始まった。　【12-11 パーティ編成と育成を公開】配信を 12-15 に控えた『桃源暗鬼 Crimson Inferno』が、戦闘と援護を組み合わせるパーティ編成、育成システム、バトルコンテンツの内容を公開した。　【12-10 物語と声優陣を公開】配信を 12-15 に控えた『桃源暗鬼 Crimson Inferno』が、メインストーリー全 6 章とキャストを公開した。　一ノ瀬四季＝浦和希、無陀野無人＝神谷浩史、皇后崎迅＝西山宏太朗、屏風ヶ浦帆稀＝石見舞菜香ほか TV アニメの布陣。商店街での交流で親密度を上げるとキャラ別サブストーリーが解放される。　アニメのキャラクターを 3D で再現したターン制バトルが軸。",
+      release: "2026-12-15（配信開始済み）",
+      releasePrecision: "已发售",
+      summary: "Com2uS Japan 于 2026-12-10 公开《桃源暗鬼 Crimson Inferno》的剧情内容与配音阵容，作品于 12-15 在 App Store／Google Play／Google Play Games（PC）／DMM GAMES／animate Games Online 共 5 个平台正式开服，基本免费＋道具收费。主线为全 6 章，既可追体验 TV 动画剧情，也收录游戏原创支线；在「商店街」与角色对话、赠礼提升亲密度，可解锁角色专属支线、特别背景与称号，另有派遣角色获取报酬的「商店街巡り」。配音沿用动画阵容，一ノ瀬四季＝浦和希、無陀野無人＝神谷浩史、皇后崎迅＝西山宏太朗、屏風ヶ浦帆稀＝石見舞菜香、桃宮唾切＝岸尾だいすけ、桃草蓬＝伊瀬茉莉也。事前登录自 10 月开放，已突破 40 万人；开服后事前登录特典（SSR 选择券、深红石、常时募集券、pick-up 募集券、金币 20 万个）已开始发放。",
+      highlight: "【12-15 5プラットフォームで正式サービス開始】12-15、『桃源暗鬼 Crimson Inferno』が App Store／Google Play／Google Play Games（PC）／DMM GAMES／animate Games Online の 5 プラットフォームで正式サービスを開始した。事前登録者への特典（SSR 選択チケット、深紅石、常時募集チケット、ピックアップ募集チケット、コイン 20 万個）の配布も始まっている。　【12-14 事前ダウンロード開始】12-15 のサービス開始を前に、App Store／Google Play／DMM GAMES など各プラットフォームで本日 12-14 20:11 に事前ダウンロードが始まった。　【12-11 パーティ編成と育成を公開】配信を 12-15 に控えた『桃源暗鬼 Crimson Inferno』が、戦闘と援護を組み合わせるパーティ編成、育成システム、バトルコンテンツの内容を公開した。　【12-10 物語と声優陣を公開】配信を 12-15 に控えた『桃源暗鬼 Crimson Inferno』が、メインストーリー全 6 章とキャストを公開した。　一ノ瀬四季＝浦和希、無陀野無人＝神谷浩史、皇后崎迅＝西山宏太朗、屏風ヶ浦帆稀＝石見舞菜香ほか TV アニメの布陣。商店街での交流で親密度を上げるとキャラ別サブストーリーが解放される。　アニメのキャラクターを 3D で再現したターン制バトルが軸。",
       mobile: {
-        status: "配信予定（2026-12-15）",
+        status: "正式サービス中（2026-12-15 サービス開始）",
         os: [
           "iOS",
           "Android"
         ],
         monetization: "基本無料（アイテム課金制）",
         preReg: {
-          open: true,
-          since: "2026-10",
-          reward: "登録者全員に「事前登録SSR選択チケット」。登録者 50 万人でコイン 20 万個、60 万人でピックアップ募集チケット 10 枚を追加配布"
+          open: false,
+          since: "2026-10（受付終了）",
+          reward: "登録者全員に「事前登録SSR選択チケット」ほかを配布。登録者 50 万人でコイン 20 万個、60 万人でピックアップ募集チケット 10 枚を追加配布",
         },
         developer: "Com2uS",
         publisher: "Com2uS",
         region: "日本（日本語版）",
-        distribution: "App Store / Google Play / PC",
+        distribution: "App Store / Google Play / Google Play Games（PC） / DMM GAMES / animate Games Online（5 プラットフォーム）",
         payment: [],
         ipSource: "漆原ユラの漫画『桃源暗鬼』（秋田書店「週刊少年チャンピオン」連載）を原作とする TV アニメのゲーム化。鬼の血を引く者と桃太郎の血を引く者の争いを描く",
         series: "TV アニメ『桃源暗鬼』（第 2 期まで放送）",
@@ -92,6 +92,9 @@ window.OBSERVATORY = {
         caution: "開発・配信は韓国資本の Com2uS。中資紅線には該当しないが、日本企業が開発・配信する作品ではないため、収録可否はユーザー裁定の余地がある（国内アニメ IP のライセンス作品として収録した）。配信日 12-15 と事前登録 40 万人は 4Gamer が Com2uS 発表として報じたもので、公式サイトは本場時点で外部 HTTPS 制限により直接確認できていない。"
       },
       news: [
+        { source: "AppBank（2026-12-15 付・スマホ・PC の 5 プラットフォームで配信開始）", url: "https://www.appbank.net/2026/12/15/game/3203353.php" },
+        { source: "4Gamer（2026-12-15・スマホ／PC 向けに本日リリース）", url: "https://www.4gamer.net/games/893/G089379/20261215022/" },
+        { source: "gamebiz（2026-12-15・正式サービス開始）", url: "https://gamebiz.jp/news/436802" },
         { source: "4Gamer（2026-12-14 20:11・各プラットフォームで事前ダウンロード開始）", url: "https://www.4gamer.net/games/893/G089379/20261214037/" },
         { source: "AppBank（2026-12-10 付・物語コンテンツと声優陣を公開／配信は 12-15）", url: "https://www.appbank.net/2026/12/10/game/3198074.php" },
         {
@@ -8177,7 +8180,7 @@ window.OBSERVATORY = {
       kvSrc: "Steam ストアページ",
       company: "COVER（holo Indie）",
       companyJp: "カバー株式会社（holo Indie ブランド／運営 CCMC）",
-      bucket: "new",
+      bucket: "update",
       platformClass: "pc",
       announceDate: "2026-10-15（Steam で配信開始）",
       capturedAt: "2026-10-16",
@@ -11788,7 +11791,7 @@ window.OBSERVATORY = {
       id: "gravemark",
       company: "Tokyo hammock",
       companyJp: "株式会社Tokyo hammock",
-      bucket: "new",
+      bucket: "update",
       platformClass: "mobile",
       announceDate: "2026-10-15（Google Play にて日本先行配信を開始）",
       capturedAt: "2026-10-22",
@@ -15208,8 +15211,8 @@ window.OBSERVATORY = {
       companyJp: "合同会社Instansys",
       bucket: "update",
       platformClass: "mobile",
-      announceDate: "2026-12-10（12-12 リリース直前特番を発表）",
-      capturedAt: "2026-12-10",
+      announceDate: "2026-12-15（17:00 にサービス開始）",
+      capturedAt: "2026-12-16",
       title: {
         jp: "聖痕のアルテミスト",
         cn: "圣痕的阿尔忒弥斯特（官方未公布简中译名）",
@@ -15217,23 +15220,23 @@ window.OBSERVATORY = {
       },
       genre: "ファンタジーコメディ×ローグライトタワーディフェンス RPG",
       platforms: ["iOS", "Android"],
-      release: "2026-12-15",
-      releasePrecision: "日",
-      summary: "合同会社Instansys 的智能手机新作《聖痕のアルテミスト》定于 2026-12-15 配信，事前登录（App Store 为预约订购／Google Play 为事前登录）受理中。舞台是英雄养成所「セイント魔法学園」：父亲是魔王、母亲是圣女的少女アルタ隐藏身份潜入，目标是学园顶点「聖斗会」。玩法为奇幻喜剧×Roguelite 塔防 RPG——玩家编成伙伴挡住一波波敌军的进军，并撑过アルタ威力极高但咏唱极长的终极魔法《メドロノヴァ》；把地面上的属性场与另一属性叠加会触发反应（水×冰＝冻结、火×风＝扩散、火×雷＝燃烧），Burst 技能则用手指在画面上划出轨迹、把伙伴的强力一击打进指定位置。每次挑战从 3 张强化卡中选 1 张，辅以「加护树」的永久强化与用敌人掉落素材锻造的装备成长。基本游玩免费＋道具收费。2026-12-10 官方宣布配信前夜 12-12 20:00 播出由铃代纱弓、本多真梨子、黒田浩一出演的直前特别节目。",
-      highlight: "【12-12 20:00 直前特番】配信 3 日前の 12-10、合同会社Instansys が『聖痕のアルテミスト』のリリース直前特別番組を 12-12（土）20:00 に公開すると発表した。出演は鈴代紗弓（アルタ役）・本多真梨子（セレーヌ役）・黒田浩一（魔王役）。　本体は 2026-12-15 配信予定で、App Store の予約注文と Google Play の事前登録を継続受付中。ローグライト×タワーディフェンスに属性反応とドット絵を組み合わせ、詠唱が終わるまで主人公を守り切る設計。",
+      release: "2026-12-15（配信開始済み）",
+      releasePrecision: "已发售",
+      summary: "合同会社Instansys 的智能手机新作《聖痕のアルテミスト》定于 2026-12-15 配信，事前登录（App Store 为预约订购／Google Play 为事前登录）受理中。舞台是英雄养成所「セイント魔法学園」：父亲是魔王、母亲是圣女的少女アルタ隐藏身份潜入，目标是学园顶点「聖斗会」。玩法为奇幻喜剧×Roguelite 塔防 RPG——玩家编成伙伴挡住一波波敌军的进军，并撑过アルタ威力极高但咏唱极长的终极魔法《メドロノヴァ》；把地面上的属性场与另一属性叠加会触发反应（水×冰＝冻结、火×风＝扩散、火×雷＝燃烧），Burst 技能则用手指在画面上划出轨迹、把伙伴的强力一击打进指定位置。每次挑战从 3 张强化卡中选 1 张，辅以「加护树」的永久强化与用敌人掉落素材锻造的装备成长。基本游玩免费＋道具收费。2026-12-10 官方宣布配信前夜 12-12 20:00 播出由铃代纱弓、本多真梨子、黒田浩一出演的直前特别节目。12-15 17:00 正式开服，事前登录者获得女神石 100 个（相当于 20 连）并以邮箱发放，另有 14 日新手登录奖励（女神石 60 个＋祈愿券 20 张）；★3 シトリー（本渡楓）与 ★3 ランファ（鈴木あやか）的 pick-up 祈愿举办至 12-23 15:00。",
+      highlight: "【12-15 17:00 サービス開始】合同会社Instansys の『聖痕のアルテミスト』が 12-15 17:00 に正式サービスを開始した。事前登録者へ女神石 100 個（ガチャ 20 連分）をメール BOX で配布し、★3 シトリー（本渡楓）・★3 ランファ（鈴木あやか）のピックアップ祈願を 12-23 15:00 まで開催する。　【12-12 20:00 直前特番】配信 3 日前の 12-10、合同会社Instansys が『聖痕のアルテミスト』のリリース直前特別番組を 12-12（土）20:00 に公開すると発表した。出演は鈴代紗弓（アルタ役）・本多真梨子（セレーヌ役）・黒田浩一（魔王役）。　本体は 2026-12-15 配信予定で、App Store の予約注文と Google Play の事前登録を継続受付中。ローグライト×タワーディフェンスに属性反応とドット絵を組み合わせ、詠唱が終わるまで主人公を守り切る設計。",
       mobile: {
-        status: "事前登録受付中（2026-12-15 配信予定）",
+        status: "正式サービス中（2026-12-15 17:00 サービス開始）",
         os: ["iOS", "Android"],
         monetization: "基本プレイ無料＋アイテム課金",
         preReg: {
-          open: true,
-          since: "2026-11-16（App Store は予約注文／Google Play は事前登録）",
-          reward: "事前登録者全員に先行スタート特典を配布（内容の詳細は公式サイトの事前登録ページ参照）"
+          open: false,
+          since: "2026-11-16（受付終了）",
+          reward: "事前登録者全員に女神石 100 個（ガチャ 20 連分）をメール BOX で配布。あわせて 14 日間のスタートダッシュログインボーナスで女神石 60 個と祈願の券 20 枚を配布",
         },
         developer: "合同会社Instansys",
         publisher: "合同会社Instansys",
         region: "日本（日本語）",
-        distribution: "App Store（予約注文）／Google Play（事前登録）。配信開始時に通知され、それぞれのストアからダウンロードする形式",
+        distribution: "App Store / Google Play（日本）",
         payment: [],
         ipSource: "オリジナル IP（特定の原作を持たない新規企画。© 2026 Instansys LLC）",
         series: "シリーズなし（単独作）",
@@ -15249,6 +15252,9 @@ window.OBSERVATORY = {
         caution: "開発・配信は合同会社Instansys。法人の登記住所・資本構成を示す一次源（会社概要ページ）は公式サイト上で未確認のため、extra および会社地図への追加は見送った。事前登録者数は未公表。"
       },
       news: [
+        { source: "AppBank（2026-12-15 付・12-15 17:00 サービス開始）", url: "https://www.appbank.net/2026/12/15/game/3203807.php" },
+        { source: "AppBank（2026-12-16 付・配信開始／女神石 100 個の事前登録特典）", url: "https://www.appbank.net/2026/12/16/game/3203855.php" },
+        { source: "gamebiz（2026-12-15・Instansys がサービス開始）", url: "https://gamebiz.jp/news/436827" },
         {
           source: "PR TIMES（Instansys 公式 2026-12-10 リリース直前特別番組を 12-12 20:00 に公開）",
           url: "https://prtimes.jp/main/html/rd/p/000000002.000194562.html"
@@ -16903,26 +16909,26 @@ window.OBSERVATORY = {
       companyJp: "クリプトン・フューチャー・メディア株式会社",
       bucket: "update",
       platformClass: "mobile",
-      announceDate: "2026-12（配信日 12-10）",
-      capturedAt: "2026-12-07",
+      announceDate: "2026-12-15（配信開始）",
+      capturedAt: "2026-12-16",
       title: {
         jp: "初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge",
         cn: "初音未来 GRAPHY COLLECTION 谜之音乐彗星 Re:Merge（官方繁中译名，简中未公布）",
         en: "Hatsune Miku Graphy Collection: Nazo no Ongaku Suisei Re:Merge"
       },
-      genre: "パズル（基本無料＋アイテム課金）",
+      genre: "マージパズル（基本無料＋アイテム課金）",
       platforms: ["iOS", "Android"],
-      release: "2026-12-10（予定）",
-      releasePrecision: "日",
-      summary: "クリプトン・フューチャー・メディア于 2026-07-22 公布、2026-08-27 开放日本区 App Store／Google Play 事前登録的初音未来新作益智游戏，是 2014 年 10 月由 COLOPL 配信、2020-06-30 结束服务的《初音ミク ぐらふぃコレクション なぞの音楽すい星》时隔六年以「Re:Merge」名义的重启。六位 Piapro 角色（初音ミク、鏡音リン、鏡音レン、巡音ルカ、MEIKO、KAITO）与神秘伙伴 Melopy 一同巡游宇宙各行星：谜之彗星令各行星的「音」碎裂，玩家通过益智关卡制作道具、完成居民心愿，逐步修复受损的乐曲并解锁原创剧情。主题曲『Mystery』由のぼる↑ 创作，主视觉由紅茶マジ太郎 绘制，通关可获得插画卡。ファミ通 12 月配信ラインナップ将配信日列为 12-10。",
-      highlight: "【12-10 配信予定】クリプトン・フューチャー・メディアの『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』が、ファミ通の 12 月配信ラインナップで 12-10 配信予定として掲載された。　2014 年版のサービス終了（2020-06-30）から 6 年ぶりの復活で、事前登録は 08-27 から日本国内のみ受付。公式サイトの表記は現在も「2026 年秋 配信予定」のままで、配信日は公式一次源では未確定。",
+      release: "2026-12-15（配信開始済み）",
+      releasePrecision: "已发售",
+      summary: "クリプトン・フューチャー・メディア于 2026-07-22 公布、2026-08-27 开放日本区 App Store／Google Play 事前登録的初音未来新作益智游戏，是 2014 年 10 月由 COLOPL 配信、2020-06-30 结束服务的《初音ミク ぐらふぃコレクション なぞの音楽すい星》时隔六年以「Re:Merge」名义的重启。六位 Piapro 角色（初音ミク、鏡音リン、鏡音レン、巡音ルカ、MEIKO、KAITO）与神秘伙伴 Melopy 一同巡游宇宙各行星：谜之彗星令各行星的「音」碎裂，玩家通过益智关卡制作道具、完成居民心愿，逐步修复受损的乐曲并解锁原创剧情。主题曲『Mystery』由のぼる↑ 创作，主视觉由紅茶マジ太郎 绘制，通关可获得插画卡。12-15 在 App Store／Google Play 正式配信，玩法为将同种棋子合并进化的 Merge Puzzle，并通过开卡包收集插画卡完成图鉴。",
+      highlight: "【12-15 配信開始】クリプトン・フューチャー・メディアの『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』が 12-15、App Store／Google Play で配信を開始した。　2014 年版のサービス終了（2020-06-30）から 6 年ぶりの復活で、同種のピースを合体させて進化させるマージパズルと、カードを集めてアルバムを完成させる要素が軸。紅茶マジ太郎がメインビジュアルを、のぼる↑『Mystery』ほか総勢 7 名のクリエイターが楽曲を担当する。",
       mobile: {
-        status: "配信予定（2026-12-10）",
+        status: "正式サービス中（2026-12-15 配信開始）",
         os: ["iOS", "Android"],
         monetization: "基本無料（一部有料アイテムあり）",
         preReg: {
-          open: true,
-          since: "2026-08-27",
+          open: false,
+          since: "2026-08-27（受付終了）",
           reward: "公式に達成報酬の段階設定は告知されていない（App Store／Google Play の予約受付のみ）"
         },
         developer: "クリプトン・フューチャー・メディア株式会社（開発体制は公表されていない）",
@@ -16943,6 +16949,9 @@ window.OBSERVATORY = {
         cast: "公式発表なし（ピアプロキャラクターズ 6 名が登場）"
       },
       news: [
+        { source: "gamebiz（2026-12-15 16:47・CFM がマージパズルゲーム『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』をリリース）", url: "https://gamebiz.jp/news/436821" },
+        { source: "4Gamer（2026-12-15・本日リリース）", url: "https://www.4gamer.net/games/026/G102652/20261215028/" },
+        { source: "AppBank（2026-12-16 付・12-15 配信開始）", url: "https://www.appbank.net/2026/12/16/game/3203771.php" },
         { source: "ファミ通（2026-12-06 12月配信スマホ新作まとめ・配信日 12-10／発売 クリプトン・フューチャー・メディア）", url: "https://www.famitsu.com/article/202612/95797" },
         { source: "クリプトン・フューチャー・メディア 公式作品ページ", url: "https://www.crypton.co.jp/games/mikucolle/" },
         { source: "XOKURA（2026-08-27 事前登録開始・ジャンルと登場キャラクター）", url: "https://xokura.com/news/hatsune-miku-graphy-collection-pre-registration" },
@@ -16961,7 +16970,7 @@ window.OBSERVATORY = {
           "一方で配信日は公式一次源で未確定のままで、事前登録の達成報酬も未告知。直前情報の薄さから期待度は中位に置いた"
         ]
       },
-      tags: ["手游", "パズル", "初音ミク", "クリプトン", "復活", "事前登録中"]
+      tags: ["手游", "マージパズル", "初音ミク", "クリプトン", "復活", "配信開始"]
     },
     {
       id: "karekore-mirror-rush",
@@ -19154,6 +19163,225 @@ window.OBSERVATORY = {
         ]
       },
       tags: ["アニメIP", "手游", "ブラウザ配信", "シミュレーション", "配信日決定"]
+    },
+    {
+      id: "kimetsu-kengeki-mobile",
+      company: "Aniplex",
+      companyJp: "株式会社アニプレックス",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-15（作品初公開・事前登録開始）",
+      capturedAt: "2026-12-16",
+      title: {
+        jp: "鬼滅の刃 血風剣戟モバイル",
+        cn: "鬼灭之刃 血风剑戟Mobile（官方未公布简中译名）",
+        en: "Demon Slayer: Kimetsu no Yaiba Kengeki Mobile"
+      },
+      genre: "血風剣戟アクション（基本無料＋アイテム課金）",
+      platforms: [
+        "iOS",
+        "Android"
+      ],
+      release: "2027年春（予定）",
+      releasePrecision: "季",
+      summary: "Aniplex（配信）与 GungHo（开发・运营）于 2026-12-15 公布《鬼滅の刃》系列首款手机原创游戏《鬼滅の刃 血風剣戟モバイル》（略称キメモバ），预定 2027 年春季在 iOS／Android 上线，基本免费＋道具收费。作品前身为 2020-03 发表的《鬼滅の刃 血風剣戟ロワイアル》，经改名后重新启动；旧事前登录人数不计入新计数，旧奖励仅保留至 50 万人份并在上线纪念活动中发放。核心玩法为 4 名鬼杀队对 1 名鬼的非对称对人对战，另有 1〜5 人协作的「任務」，以及在「広場」中与发条人偶形象及角色「ねじとも」交流等社交要素。事前登录自 12-15 起在 App Store／Google Play 顺次开始，按人数分档追加 X 头像 4 种、UR 战斗角色（鬼杀队／鬼各 1）、UR ねじとも（各 1）等奖励；上线纪念登录奖励包含相当于 30 抽的「血風石」×5 天、SR 战斗角色 1、SR ねじとも 1。2027-01-14〜17 将实施日本限定、先到先得的封闭网络测试，并预定出展 12-19・20 的 Jump Festa 2027（幕张展览馆）Aniplex 展位。",
+      highlight: "【12-15 作品初公開・事前登録開始】アニプレックスとガンホーは 12-15、TV アニメ『鬼滅の刃』初のスマホオリジナルゲーム『鬼滅の刃 血風剣戟モバイル』（略称キメモバ）を発表し、2027 年春の配信と事前登録の受付開始を明らかにした。　前身は 2020-03 に発表された『鬼滅の刃 血風剣戟ロワイアル』。4 人（鬼殺隊）対 1 人（鬼）の非対称対人戦に加え、1〜5 人で挑む協力プレイや、ねじまき人形のアバターとキャラクターの「ねじとも」が集う広場などを備える。2027-01-14〜17 には日本限定のクローズドネットワークテストを実施予定。",
+      mobile: {
+        status: "配信予定（2027年春）",
+        os: [
+          "iOS",
+          "Android"
+        ],
+        monetization: "基本無料（アイテム課金制）",
+        preReg: {
+          open: true,
+          since: "2026-12-15",
+          reward: "事前登録者数に応じて、X アイコン 4 種、UR バトルキャラ（鬼殺隊・鬼から各 1 体）、UR ねじとも（鬼殺隊・鬼から各 1 体）などを段階的に追加配布"
+        },
+        developer: "ガンホー・オンライン・エンターテイメント株式会社",
+        publisher: "株式会社アニプレックス",
+        region: "日本（日本語）",
+        distribution: "App Store / Google Play（日本。事前登録は 12-15 から順次受付）",
+        payment: [],
+        ipSource: "吾峠呼世晴の漫画『鬼滅の刃』（集英社「週刊少年ジャンプ」連載）を原作とする TV アニメ『鬼滅の刃』初のスマホオリジナルゲーム。配信はアニプレックス、開発・運営はガンホーが担当する",
+        series: "TV アニメ『鬼滅の刃』シリーズ（竈門炭治郎 立志編〜柱稽古編、劇場版『無限列車編』ほか）",
+        features: [
+          "鬼殺隊 4 人対鬼 1 人の非対称対人戦を軸にした「血風剣戟アクション」。1〜5 人で挑める協力プレイも用意",
+          "条件を満たすと報酬が得られる「任務」や、ねじまき人形のアバターとキャラクターの「ねじとも」が集う「広場」など、シリーズ初のゲームオリジナル要素",
+          "事前登録者数に応じて X アイコン 4 種、UR バトルキャラ（鬼殺隊・鬼から各 1 体）、UR ねじとも（鬼殺隊・鬼から各 1 体）などを段階的に追加配布",
+          "リリース記念ログイン報酬として血風石（ガチャ 30 回分相当）を 5 日間、SR バトルキャラ 1 体、SR ねじとも 1 体を配布予定",
+          "2027-01-14〜17 に日本限定のクローズドネットワークテストを実施予定。12-19・20 のジャンプフェスタ 2027 アニプレックスブースに出展する"
+        ],
+        synopsis: "TV アニメ『鬼滅の刃』初のスマホオリジナルゲーム。プレイヤーは鬼殺隊または鬼の陣営に分かれ、4 対 1 の非対称対人戦で戦う。1〜5 人で挑む協力プレイや、条件を満たすと報酬が得られる「任務」、ねじまき人形のアバターとキャラクターの「ねじとも」が交流する「広場」など、シリーズ初のゲームオリジナル要素が用意される。",
+        cast: "公式発表なし（キャスト表記は公式サイトに未掲載）",
+        caution: "配信は株式会社アニプレックス、開発・運営はガンホー・オンライン・エンターテイメント。App Store の配信予定日表示（2027-05-31）は仮の日付と公式が注記している。事前登録者数は本場時点で未公表。"
+      },
+      news: [
+        { source: "4Gamer（2026-12-15・『鬼滅の刃 血風剣戟モバイル』2027年春に配信／事前登録開始）", url: "https://www.4gamer.net/games/067/G106732/20261215034/" },
+        { source: "AppBank（2026-12-16 付・2027年春配信決定／事前登録開始・CBT は 1-14 から）", url: "https://www.appbank.net/2026/12/16/game/3204077.php" },
+        { source: "Anime News Network（2026-12-15・Demon Slayer Kengeki Mobile、2027年春に iOS／Android で配信）", url: "https://www.animenewsnetwork.com/news/2026-12-15/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-game-launches-on-ios-android-in-spring-2027/.244812" },
+        { source: "Anime News Network（2026-12-15・プレスリリース：シリーズ初のスマホオリジナルゲーム）", url: "https://www.animenewsnetwork.com/press-release/2026-12-15/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-first-official-mobile-game-from-demon-slayer-kimetsu-no-/.244819" },
+        { source: "公式サイト（『鬼滅の刃 血風剣戟モバイル』）", url: "https://game.kimetsu.com/app/" },
+        { source: "公式X（@kimetsuKengeki）", url: "https://x.com/kimetsuKengeki" }
+      ],
+      videos: [
+        { label: "情報解禁PV（2027年春配信）", platform: "YouTube", url: "https://www.youtube.com/watch?v=oM2WEg6qGyU" },
+        { label: "App Store 事前登録ページ（スクリーンショット・PV）", platform: "App Store", url: "https://apps.apple.com/jp/app/id6802253691" },
+        { label: "公式サイト（CBT 特設ページ・最新情報）", platform: "官方站", url: "https://game.kimetsu.com/app/" }
+      ],
+      hype: {
+        score: 82,
+        signals: [
+          "TV アニメ『鬼滅の刃』初のスマホオリジナルゲームという触れ込みで、4Gamer・AppBank・gamebiz に加えて Anime News Network がニュースとプレスリリースの両方で扱った",
+          "2020-03 発表の『鬼滅の刃 血風剣戟ロワイアル』から 6 年越しの再始動で、旧事前登録者を抱える企画としての注目度が高い",
+          "配信はアニプレックス、開発・運営はガンホーで、国内 IP ホルダーと上場ゲーム会社の組み合わせ",
+          "配信は 2027 年春で Famitsu 読者期待榜には未登場、事前登録者数も未公表。伸びは今後の発表待ち"
+        ]
+      },
+      tags: ["新作発表", "手游", "アニメIP", "鬼滅の刃", "アクション", "対人戦", "事前登録受付中"]
+    },
+    {
+      id: "seishun-breaxing",
+      company: "GROBALANCE",
+      companyJp: "グロバランス",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-16（App Store／Google Play で配信開始）",
+      capturedAt: "2026-12-16",
+      title: {
+        jp: "青春BREAXING（ブレイクシング）",
+        cn: "青春BREAXING（官方未公布简中译名）",
+        en: "Seishun BREAXING"
+      },
+      genre: "一人称ボクシング（基本プレイ無料）",
+      platforms: [
+        "iOS",
+        "Android"
+      ],
+      release: "2026-12-16（配信開始済み）",
+      releasePrecision: "已发售",
+      summary: "グロバランス于 2026-12-16 在 App Store／Google Play 推出智能手机向一人称视点拳击游戏《青春BREAXING（ブレイクシング）》，基本游玩免费、含激励广告、无应用内购。作品把「用手指打拳」的一人称拳击与全 8 章、结局分 3 种的青春故事结合在一起：只懂打架的转校生在濒临倒闭的拳击馆里学到「拳头的真正用法」。操作上点击出直拳、滑动出勾拳、向上滑出上勾拳，左右闪避、画面下方格挡；获得的硬币可用于锻炼拳力、抗打能力与体力，不擅长操作的玩家也能靠育成推进剧情。主角与拳馆老板女儿・灯的选择会改变结局，达成 Happy End 后可阅读后日谈「ずっと、隣で ──その夜」。另有无限之塔与周间排行榜（上位者可获限定拳套），配信开始即有圣诞限定剧情「聖夜のチャリティーマッチ」（至 12-26，通关可得限定拳套），12-26 起预定上线正月活动「年越し、初打ち」。",
+      highlight: "【12-16 配信開始】グロバランスの一人称視点ボクシングゲーム『青春BREAXING（ブレイクシング）』が 12-16、iOS（App Store）／Android（Google Play）で配信を開始した。　タップで殴る一人称視点のボクシングと、選択肢で結末が変わる全 8 章の青春ストーリーを組み合わせた作品で、基本プレイ無料・リワード広告あり・アプリ内課金なし。12-26 までクリスマス限定ストーリー「聖夜のチャリティーマッチ」を開催し、クリアで限定グローブがもらえる。",
+      mobile: {
+        status: "正式サービス中（2026-12-16 配信開始）",
+        os: [
+          "iOS",
+          "Android"
+        ],
+        monetization: "基本プレイ無料（リワード広告あり、アプリ内課金なし）",
+        preReg: {
+          open: false,
+          since: "事前登録なし（配信日に直接リリース）",
+          reward: "なし"
+        },
+        developer: "グロバランス",
+        publisher: "グロバランス",
+        region: "日本（日本語）",
+        distribution: "App Store / Google Play（日本）",
+        payment: [],
+        ipSource: "オリジナル IP（特定の原作を持たない新規企画）",
+        series: "シリーズなし（単独作）",
+        features: [
+          "タップでストレート、スワイプでフック、上へはじいてアッパー、左右でかわし、画面下でガードという一人称視点のボクシング操作",
+          "選択肢で結末が変わる全 8 章の青春ストーリー。つぶれかけのボクシングジムで拳の本当の使い方を知る転校生と、ジムの娘・灯との関係が軸になる",
+          "コインでパンチ力・打たれ強さ・スタミナを育成。ハッピーエンド後に読める後日談「ずっと、隣で ──その夜」も用意",
+          "無限の塔と週間ランキングモード（上位入賞者は限定グローブを入手）、期間限定の季節イベントストーリーを開催",
+          "ログインボーナス、引き継ぎコードとクラウドセーブ、グローブの着せ替えに対応"
+        ],
+        synopsis: "喧嘩しか知らなかった転校生が、つぶれかけのボクシングジムで拳の本当の使い方を知っていく。プレイヤーは画面のタップとスワイプでストレート・フック・アッパーを繰り出し、相手のパンチをかわしたりガードしたりしながら試合に挑む。獲得したコインでパンチ力・打たれ強さ・スタミナを鍛えられ、ジムの娘・灯との選択肢によって結末が分かれる全 8 章の物語が展開する。",
+        cast: "公式発表なし",
+        caution: "開発・配信はグロバランス。法人の登記住所・資本構成を示す一次源（会社概要ページ）は本場時点で取得できておらず、extra および会社地図への追加は見送った。App Store のリリース日は現地表示で 2026-12-15、国内報道（gamebiz）の配信開始発表は 12-16。"
+      },
+      news: [
+        { source: "gamebiz（2026-12-16 13:28・グロバランスがスマホ向けボクシングゲーム『青春BREAXING』をリリース）", url: "https://gamebiz.jp/news/436865" },
+        { source: "App Store「青春BREAXING（ブレイクシング）」", url: "https://apps.apple.com/jp/app/id6840704620" },
+        { source: "Google Play「青春BREAXING」（gamebiz 掲載のストアページ）", url: "https://play.google.com/store/apps/details?id=com.puhketmarket.tapboxer" }
+      ],
+      videos: [
+        { label: "App Store ページ（スクリーンショット・紹介映像）", platform: "App Store", url: "https://apps.apple.com/jp/app/id6840704620" },
+        { label: "Google Play ストアページ", platform: "Google Play", url: "https://play.google.com/store/apps/details?id=com.puhketmarket.tapboxer" }
+      ],
+      hype: {
+        score: 24,
+        signals: [
+          "国内報道は gamebiz 1 社（12-16 13:28）のみで、事前登録を行わない直接配信のため事前の露出がない",
+          "リワード広告あり・アプリ内課金なしのモデルで、開発元グロバランスの会社情報や過去作は本場時点で確認できていない",
+          "一人称視点のボクシングと選択肢分岐の青春ストーリーという組み合わせで、操作系は分かりやすい",
+          "週間ランキングと季節イベントで継続率を狙う設計だが、PV・媒体露出はなく初速の話題性は限定的"
+        ]
+      },
+      tags: ["新作発表", "手游", "オリジナルIP", "ボクシング", "無料", "配信中"]
+    },
+    {
+      id: "kaiten-rebellion",
+      company: "enish",
+      companyJp: "株式会社enish",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-15（GREE にて配信開始）",
+      capturedAt: "2026-12-16",
+      title: {
+        jp: "廻天リベリオン",
+        cn: "回天Rebellion（官方未公布简中译名）",
+        en: "Kaiten Rebellion"
+      },
+      genre: "スロット RPG（基本無料＋アイテム課金）",
+      platforms: [
+        "iOS",
+        "Android"
+      ],
+      release: "2026-12-15（配信開始済み）",
+      releasePrecision: "已发售",
+      summary: "株式会社enish 于 2026-12-15 15:30 在 GREE 平台推出的新作浏览器游戏《廻天リベリオン》，类型为老虎机 RPG（基本免费＋道具收费）。主人公デウカリオン与伙伴追逼时之神クロノス，却因クロノス倒转时间而失去胜利，故事从拾得遗物「リベリオン」之日重新开始。玩家以英雄ペルセウス、アタランテ等最多 5 人编队，转出相同图案即可攻击：横、竖、斜任意方向凑齐 3 个以上相同图案时图案会化为弹丸射向敌人，4 连或 5 连则提升伤害。敌人包括ミノタウロス、スフィンクス、クロノス、タロス、メドゥーサ等神话中的神与魔物。12-15 至 12-20 23:59 通关本篇第 5 关「青銅の門前」可获得英雄の殿堂スカウトチケット（恒常专用）10 张、UR 武器「黎明の剣」1 把、強化石 100 个、洗練石 60 个。无事前登录，开服当日直接上线。",
+      highlight: "【12-15 15:30 GREE にて配信開始】株式会社enish の新作スロット RPG『廻天リベリオン』が、12-15 15:30 に GREE で配信を開始した。　英雄ペルセウスやアタランテなど最大 5 体のパーティで、リールに同じ絵柄を横・縦・斜めいずれかに 3 つ以上揃えて攻撃する。時を司る神クロノスに勝利を巻き戻された主人公デウカリオンが、遺物「リベリオン」を拾った日から物語がやり直される。12-20 23:59 までに本編ステージ 5「青銅の門前」をクリアすると、UR 武器「黎明の剣」やスカウトチケット 10 枚などがもらえる。",
+      mobile: {
+        status: "正式サービス中（2026-12-15 15:30 配信開始）",
+        os: [
+          "iOS",
+          "Android"
+        ],
+        monetization: "基本無料（アイテム課金制）",
+        preReg: {
+          open: false,
+          since: "事前登録なし（配信当日に直接リリース）",
+          reward: "なし"
+        },
+        developer: "株式会社enish",
+        publisher: "株式会社enish",
+        region: "日本（日本語）",
+        distribution: "GREE（ブラウザ。対応 OS は iPhone iOS 16.4 以上／Android 8.0 以上）",
+        payment: [],
+        ipSource: "オリジナル IP（ギリシャ神話をモチーフにした新規企画）",
+        series: "シリーズなし（単独作）",
+        features: [
+          "リールに同じ絵柄を横・縦・斜めのいずれかに 3 つ以上揃えると弾が敵に放たれる、スロットとパーティバトルを組み合わせた RPG",
+          "英雄ペルセウスやアタランテなど最大 5 体の英雄でパーティを編成し、4 つ揃い・5 つ揃いで攻撃のダメージが上がる",
+          "時を司る神クロノスやミノタウロス、スフィンクス、タロス、メドゥーサといった神話の敵に挑む",
+          "主人公デウカリオンが遺物「リベリオン」を拾った日からやり直される物語",
+          "12-20 23:59 までに本編ステージ 5「青銅の門前」をクリアすると UR 武器「黎明の剣」1 本、スカウトチケット 10 枚、強化石 100 個、洗練石 60 個を入手できる"
+        ],
+        synopsis: "時を司る神クロノスに挑んだ主人公デウカリオンと仲間たちは、勝利を目前にしてクロノスが時を巻き戻したことで戦いを無かったことにされてしまう。物語はデウカリオンが遺物「リベリオン」を拾った日から再び動き出す。プレイヤーは英雄ペルセウスやアタランテら最大 5 体の英雄を率い、スロットで揃えた絵柄を武器にミノタウロスやスフィンクス、クロノスら神々へ挑む。",
+        cast: "公式発表なし",
+        caution: "開発・配信は株式会社enish（東証グロース上場）。GREE 向けのブラウザゲームとして、事前登録なしで配信当日にリリースされた。対応 OS は公式ページの表記（iPhone は iOS 16.4 以上、Android は 8.0 以上）。"
+      },
+      news: [
+        { source: "gamebiz（2026-12-15 15:30・enish が新作スロット RPG『廻天リベリオン』を GREE でリリース）", url: "https://gamebiz.jp/news/436812" },
+        { source: "AppBank（2026-12-15 付・GREE で 12-15 配信開始／スロット RPG）", url: "https://www.appbank.net/2026/12/15/game/3203728.php" },
+        { source: "公式ページ（廻天リベリオン／GREE）", url: "https://a100019.app.gree-pf.net/" }
+      ],
+      videos: [
+        { label: "公式ページ（GREE 配信ページ）", platform: "官方站", url: "https://a100019.app.gree-pf.net/" }
+      ],
+      hype: {
+        score: 28,
+        signals: [
+          "国内報道は gamebiz と AppBank の 2 社で、事前登録なしの直配信のため事前の露出はない",
+          "運営は東証グロース上場の enish。GREE のブラウザゲームで、ストアのレビュー導線を持たない",
+          "ギリシャ神話をモチーフにしたスロット RPG という題材は珍しいが、Famitsu 期待榜や海外メディアの言及は確認できず",
+          "開服記念として本編ステージ 5 クリア特典を 12-20 まで配布し、初期離脱を抑える設計"
+        ]
+      },
+      tags: ["新作発表", "手游", "オリジナルIP", "スロット", "ブラウザ配信", "配信中"]
     }
   ],
   /* ---------------------------------------------------------
@@ -19218,7 +19446,7 @@ window.OBSERVATORY = {
           { name: "株式会社コロプラ", short: "COLOPL", status: "covered", gameIds: ["active-cinema-rpg-369", "colopl-wiz-generation"] },
           { name: "株式会社MIXI", short: "MIXI", status: "watch" },
           { name: "株式会社ディー・エヌ・エー", short: "DeNA", status: "watch" },
-          { name: "ガンホー・オンライン・エンターテイメント株式会社", short: "GungHo", status: "covered", gameIds: ["blue-nova", "ninjala-2-uncharted-planet", "chit-chat-party", "ragnarok-adventures", "ragnarok-new-world", "taskbar-and-dragons"] },
+          { name: "ガンホー・オンライン・エンターテイメント株式会社", short: "GungHo", status: "covered", gameIds: ["blue-nova", "ninjala-2-uncharted-planet", "chit-chat-party", "ragnarok-adventures", "ragnarok-new-world", "taskbar-and-dragons", "kimetsu-kengeki-mobile"] },
           { name: "KLab株式会社", short: "KLab", status: "covered", gameIds: ["mha-united-survival"], note: "『僕のヒーローアカデミア UNITED SURVIVAL』を gumi と共同開発（8/6 全世界配信）" },
           { name: "株式会社バンク・オブ・イノベーション", short: "Bank of Innovation", status: "watch" },
           { name: "ワンダープラネット株式会社", short: "WonderPlanet", status: "watch" },
@@ -19231,7 +19459,7 @@ window.OBSERVATORY = {
         label: "IP管理・エンターテインメント・その他開発スタジオ",
         sub: "",
         items: [
-          { name: "株式会社アニプレックス", short: "Aniplex", status: "covered", focus: true, gameIds: ["fate-extra-record", "melty-blood-twi-lumina", "mahoyo-smartphone", "luna-reverse", "killuminate"], note: "『Fate/EXTRA Record』（2027-01-28）と『MELTY BLOOD: TWI-LUMINA』（2027-04-22、開発 FRENCH-BREAD）の発売元。TGS2026 は 4 号館 04-C04 に出展し、両作を試遊出展した。スマホ版『魔法使いの夜』（2026-11-20、買い切り 2,900 円、制作 TYPE-MOON）も発売元。2026-11-07 にはサイバードの企画・制作による新作 ADV『LunaReverse』（Nintendo Switch／Steam）の発売元を務めると発表した" },
+          { name: "株式会社アニプレックス", short: "Aniplex", status: "covered", focus: true, gameIds: ["fate-extra-record", "melty-blood-twi-lumina", "mahoyo-smartphone", "luna-reverse", "killuminate", "kimetsu-kengeki-mobile"], note: "『Fate/EXTRA Record』（2027-01-28）と『MELTY BLOOD: TWI-LUMINA』（2027-04-22、開発 FRENCH-BREAD）の発売元。TGS2026 は 4 号館 04-C04 に出展し、両作を試遊出展した。スマホ版『魔法使いの夜』（2026-11-20、買い切り 2,900 円、制作 TYPE-MOON）も発売元。2026-11-07 にはサイバードの企画・制作による新作 ADV『LunaReverse』（Nintendo Switch／Steam）の発売元を務めると発表した" },
           { name: "有限会社ノーツ", short: "Notes / TYPE-MOON", status: "watch", focus: true },
           { name: "株式会社カヤック", short: "Kayac", status: "watch" },
           { name: "株式会社トイロジック", short: "Toylogic", status: "watch" },
@@ -19261,7 +19489,7 @@ window.OBSERVATORY = {
         { name: "株式会社カイロソフト", short: "カイロソフト", status: "covered", gameIds: ["onepiece-marine-gourmet"], focus: false, note: "日本 IP（ONE PIECE）との初コラボを万代南梦宫と共同で担当" },
         { name: "カバー株式会社", short: "COVER", status: "covered", gameIds: ["regloss-cross", "hololive-dreams", "holovillage-our-cozy-days", "hololive-mahjong-holojan"], note: "女性VTuberグループ「hololive」運営元。初の公式スマホゲームを QualiArts と共同開発。2026-10-09 には Aiming との協業で hololive 初の麻雀ゲーム『ホロライブ麻雀 -ホロじゃん-』を発表した" },
         { name: "株式会社QualiArts", short: "QualiArts", status: "covered", gameIds: ["hololive-dreams"], note: "サイバーエージェント連結子会社。『hololive Dreams』の開発・配信元" },
-        { name: "株式会社enish", short: "enish", status: "covered", gameIds: ["yowamushi-pedal-resonance-pedaism", "chirucamp", "danmachi-frontier-zero"], note: "東証グロース上場。Gホールディングスと共同で『弱虫ペダル』新作アプリを運営。『ゆるキャン△ つなげるみんなのオールインワン!!』を 2026-10-22 のアップデートで『ちるキャン△』へ改修し、同日 Steam 早期アクセス（買い切り 1,300 円）も開始する。2026-10-22 には『ダンジョンに出会いを求めるのは間違っているだろうか フロンティア・ゼロ』（2027 年・スマホ＋PC）を発表した" },
+        { name: "株式会社enish", short: "enish", status: "covered", gameIds: ["yowamushi-pedal-resonance-pedaism", "chirucamp", "danmachi-frontier-zero", "kaiten-rebellion"], note: "東証グロース上場。Gホールディングスと共同で『弱虫ペダル』新作アプリを運営。『ゆるキャン△ つなげるみんなのオールインワン!!』を 2026-10-22 のアップデートで『ちるキャン△』へ改修し、同日 Steam 早期アクセス（買い切り 1,300 円）も開始する。2026-10-22 には『ダンジョンに出会いを求めるのは間違っているだろうか フロンティア・ゼロ』（2027 年・スマホ＋PC）を発表した" },
         { name: "株式会社gumi", short: "gumi", status: "covered", gameIds: ["mha-united-survival"], note: "KLab と共同で『僕のヒーローアカデミア UNITED SURVIVAL』を開発" },
         { name: "株式会社HONEY∞PARADE GAMES", short: "HONEY∞PARADE GAMES", status: "covered", gameIds: ["shinobi-nexus-senran-kagura"], note: "マーベラスグループ。『閃乱カグラ』シリーズのアプリ開発を担当" },
         { name: "株式会社アソビモ", short: "ASOBIMO", status: "covered", gameIds: ["mushoku-tensei-chronicle-of-echoes"], note: "『無職転生 クロエコ』の開発・運営を担当" },
@@ -19367,8 +19595,26 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    headline: "12-14 夜の部：ふんどしパレードの新作スマホ RPG『終のブランシュ』が事前登録を開始し、CTW の G123 作『異世界のんびり農家 ドリーミーライフ』は 12-17 の開服を決めた。既存の『桃源暗鬼 Crimson Inferno』も事前ダウンロードが始まっている。",
+    headline: "12-16 朝の部：アニプレックスとガンホーの『鬼滅の刃 血風剣戟モバイル』が 2027 年春の配信を発表し事前登録を開始。『桃源暗鬼 Crimson Inferno』『聖痕のアルテミスト』『ミクコレ Re:Merge』は 12-15 に配信を開始した。",
     history: [
+      {
+        at: "2026-12-16 09:00",
+        scene: "定時巡検（12-16 朝の部・実実行 17:34）",
+        items: [
+          "【結論】増分区間＝12-14 19:00（前場コミット e20047f／meta.updatedAt 19:00）〜12-16 17:34（日本時間 12-14 20:00〜12-16 10:34）。条目は 317 → 320。日本勢スマホの新規公開 1 本と新規配信 2 本、既存 3 本の配信開始を反映した。あわせて窓の左端が 10-16 に滑ったことで ⑦f に掛かった regloss-cross（10-15 発売）と gravemark（10-15 配信）の bucket を new→update に矯正した（内容無変更・capturedAt 据え置き）。",
+          "【新規・スマホ】『鬼滅の刃 血風剣戟モバイル』（株式会社アニプレックス＝配信／ガンホー＝開発・運営）＝12-15 に作品初公開・事前登録開始、2027 年春配信予定。TV アニメ『鬼滅の刃』初のスマホオリジナルゲームで、4 人（鬼殺隊）対 1 人（鬼）の非対称対人戦「血風剣戟アクション」、1〜5 人協力プレイ、条件達成で報酬を得る「任務」、ねじまき人形のアバターとキャラクターの「ねじとも」が集う「広場」を備える。前身は 2020-03 発表の『鬼滅の刃 血風剣戟ロワイアル』で、旧事前登録は新カウントに含めない。2027-01-14〜17 に日本限定のクローズドネットワークテストを実施予定、12-19・20 のジャンプフェスタ 2027 アニプレックスブースにも出展する。",
+          "【更新・配信開始】『桃源暗鬼 Crimson Inferno』（Com2uS）＝12-15、App Store／Google Play／Google Play Games（PC）／DMM GAMES／animate Games Online の 5 プラットフォームで正式サービス開始。事前登録特典の配布も始まった。",
+          "【更新・配信開始】『聖痕のアルテミスト』（合同会社Instansys）＝12-15 17:00 にサービス開始。事前登録者へ女神石 100 個（ガチャ 20 連分）をメール BOX で配布、★3 シトリー（本渡楓）・★3 ランファ（鈴木あやか）のピックアップ祈願を 12-23 15:00 まで開催する。",
+          "【更新・配信開始】『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』（クリプトン・フューチャー・メディア）＝12-15 に App Store／Google Play で配信開始。マージパズルとカード収集を組み合わせた構成で、前場まで公式一次源で未確認だった配信日が確定した。",
+          "【新規・スマホ】『廻天リベリオン』（株式会社enish）＝12-15 15:30 に GREE で配信開始のスロット RPG。英雄ペルセウス・アタランテら最大 5 体のパーティで、リールに同絵柄を 3 つ以上揃えて攻撃する。事前登録なしの直配信。",
+          "【新規・スマホ】『青春BREAXING（ブレイクシング）』（グロバランス）＝12-16 に App Store／Google Play で配信開始の一人称視点ボクシングゲーム。全 8 章・エンディング 3 種の青春ストーリーを備え、基本プレイ無料・リワード広告あり・アプリ内課金なし。",
+          "【見送り・口径】中国資本の開発・配信による新作スマホ 2 件（12-15 付の配信開始報道を含む）は、社名・作品名とも記載せず口径外。『幻想水滸伝 STAR LEAP』（KONAMI）のグローバル事前登録開始は、国内で既に配信中（2026-08）の在営作品に対する海外版展開のため不収録。『Pocket Tree』（スクウェア・エニックス×ENECHANGE、12-16）はエコ活動・ポイ活アプリでゲームではないため条目化しない。『違う冬のぼくら』PS5／PS4 版（講談社ゲームラボ、12-16）は主机・PC 区の他機種展開だが、本場は追加収録を見送った。『LINE どうぶつ界隈』の追加報道は 12-08 配信済み在営作品の内容更新のため不収録。",
+          "【漏収核查】4Gamer の 12-15・12-16 分、gamebiz の新作ゲーム／事前登録カテゴリ、AppBank の 12-15・12-16 分、ファミ通「12月発売スマホ新作ゲーム」まとめを照合。IP 別に鬼滅の刃・桃源暗鬼・呪術廻戦・ホロライブ・ブルーロック・ONE PIECE・薬屋のひとりごと・初音ミク関連の新作スマホを確認し、前場で「12-15 19:00 の番組で公表予定」としていた鬼滅の刃の新作スマホを本場で新規収録した。他の IP は新作スマホの発表なし。",
+          "【期待榜】ファミ通の読者期待榜は 12-12 付（mostWanted asOf 2026-12-12）より新しい一次集計が確認できず据え置き。次回は 12-19 付の見込み。",
+          "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で、住所・座標・officeKind・hqLat／hqLng は無変更。アニプレックスとガンホーの gameIds に鬼滅の刃 血風剣戟モバイル、enish に廻天リベリオンを追加し、games はアニプレックス 5→6、ガンホー 6→7、enish 3→4。全社を機械再計算してドリフト 0。グロバランスは会社概要（本社住所）の一次源を取得できていないため extra／地図への追加を見送った。geo-check 111 件・要確認 0。",
+          "【次場】12-17 7:00『Rockman Anniversary Special』、12-17『雨のちハレ女』配信・『異世界のんびり農家 ドリーミーライフ』開服、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信、12-26 まで『青春BREAXING』の聖夜イベント。『鬼滅の刃 血風剣戟モバイル』の CBT 募集（1-14〜17 実施）特設サイトの公開を追う。"
+        ]
+      },
       {
         at: "2026-12-14 19:00",
         scene: "定時巡検（12-14 夜の部・実実行 19:00）",
@@ -19382,22 +19628,6 @@ window.OBSERVATORY = {
           "【期待榜】ファミ通の読者期待榜は 12-12 付（mostWanted asOf 2026-12-12）より新しい一次集計が確認できず据え置き。次回は 12-19 付の見込み。",
           "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で、住所・座標・officeKind・hqLat／hqLng は無変更。CTW の games を 4→5 に更新し、全社を機械再計算してドリフト 0。ふんどしパレードは 50 社・extra のいずれにも未登録で、会社概要（本社住所）の一次源を取得できていないため extra／地図への追加は見送った。geo-check 111 件・要確認 0。",
           "【次場】12-15 19:00 鬼滅の刃『鬼殺隊報 特別版』（本命・タイトル／ジャンル公表）／『桃源暗鬼 Crimson Inferno』サービス開始／『聖痕のアルテミスト』配信、12-17『Rockman Anniversary Special』7:00 と『雨のちハレ女』配信と『異世界のんびり農家 ドリーミーライフ』開服、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信。『ミクコレ Re:Merge』の配信開始と DIGIMON ALYSION の配信日も一次源で再確認する。"
-        ]
-      },
-      {
-        at: "2026-12-14 09:00",
-        scene: "定時巡検（12-14 朝の部・実実行 09:05）",
-        items: [
-          "【結論】増分区間＝12-13 19:12（前場コミット a23abb9／meta.updatedAt 19:00）〜12-14 09:05（日本時間 12-13 20:12〜12-14 10:05）。条目は 314 → 315。日本勢のスマホ新作は発表・事前登録・配信開始ともゼロで、増分は主机・PC 区の 1 本（本体は窓外、家庭用・PC への他機種展開）のみ。",
-          "【新規・主机PC／他機種展開】『アルファディアF』（KEMCO／コトブキソリューション）＝12-11 に Switch 2／Switch・PS5／4・Xbox Series X|S／One・Steam 向けに配信開始。ガラケー期『アルファディア 4』（2010-11）のリメイクで、スマホ版は 2026-02 配信済み。本体が窓外のため新規ではなく update で収録し、国内報道は 12-13 17:41 の gamebiz。",
-          "【スマホ】新作発表・事前登録開始・配信開始のいずれもゼロ。gamebiz の「事前登録」カテゴリは 12-13 19:39 の海外インディー 3 件（2D 探索『VARA』、『Shadows of Chroma Tower』、『Besiege Together』）のみ。AppBank の 12-13 分も Steam の小規模 PC タイトルと既存タイトルの更新（周年生放送の告知、コミケ特設サイト、海外資本タイトルのバージョン更新）で、日本資本のスマホ新作は含まれない。12-14 の配信カレンダーも非日系の大型タイトルだけだった。",
-          "【窓スライド】窓左端が 10-14 に滑り、本体 2026-10-13 の『さわる物理 ― 高校物理を実験で覚える』（合同会社SNAPLACE）が bucket=new のままでは違反になるため update に修正（内容・capturedAt は据え置き）。4 場連続で同種の是正が出ている。",
-          "【据え置き・要確認】『初音ミク ぐらふぃコレクション なぞの音楽すい星 Re:Merge』（クリプトン）＝ファミ通の 12 月スマホ新作まとめは 12-10 配信と記載するが、クリプトン公式ページは今も「2026年秋 配信予定！」、App Store の公開日も 2026-12-31 表示（予約状態）で、配信開始を一次源で確認できず。mobile.status は配信予定のまま据え置く。",
-          "【見送り・口径】『サモンピース』（flow Incorporated、iOS 12-10、ジグソーパズル型カード対戦）＝日本語対応の新作スマホだが、公式サイトに会社概要がなく Google Play の開発者情報も取得できず、運営法人の国籍・登記住所を一次源で確定できないため条目化を見送る。『EGO DESCENT』（RAIDENWORKS、Steam 12-11、845 円）も開発主体の国籍を確認できず保留。中資資本の新作（12-14 世界同時配信）は従来どおり口径外。",
-          "【漏収核查】ファミ通「【12月発売スマホ新作ゲーム】」の 12 月まとめ（12-06 付）とゲームウィズの配信カレンダー、AppBank の 12-13 分を機械照合。12 月配信の国内スマホは『ウィズジェネレーション』『ミクコレ Re:Merge』『混血のカレコレ ミラーラッシュ』『ラグナロク：アドベンチャーズ』『モンスタートレイル』などで、既収録分以外に日方主導の未収録は『サモンピース』1 本のみ（上記の理由で保留）。IP 別では鬼滅の刃・呪術廻戦・ポケモンを照合し、新規の日方主導スマホは 0 本。",
-          "【期待榜】ファミ通の読者期待榜は 12-12 付（mostWanted asOf 2026-12-12）より新しい一次集計が確認できず据え置き。次回は 12-19 付の見込み。",
-          "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で住所・座標・officeKind・hqLat／hqLng は無変更。KEMCO の games を 2→3 に更新し、全社を機械再計算してドリフト 0。geo-check 111 件・要確認 0。",
-          "【次場】12-15 19:00 鬼滅の刃『鬼殺隊報 特別版』（アプリゲーム最新情報）／『桃源暗鬼 Crimson Inferno』配信／『聖痕のアルテミスト』配信、12-17『Rockman Anniversary Special』と『雨のちハレ女』配信、12-18『Fate/EXTRA Record』体験版、12-21『ポーカークイーンズ』配信。『ミクコレ Re:Merge』の配信開始と DIGIMON ALYSION の配信日も一次源で再確認する。"
         ]
       },
     ]
