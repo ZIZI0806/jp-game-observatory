@@ -24,7 +24,7 @@
 
 window.OBSERVATORY_MAP = {
   meta: {
-    asOf: "2026-12-16",
+    asOf: "2026-12-17",
     count: 101,
     onMap: 91,
     outsideTokyo: 10,
@@ -549,7 +549,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都中野区中央1-38-1 住友中野坂上ビル", pref: "東京都",
       lat: 35.69735, lng: 139.68335, hqLat: 35.69735, hqLng: 139.68335, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/bushiroad.png", games: 1,
+      logo: "assets/logo/bushiroad.png", games: 2,
       match: ["ブシロード", "Bushiroad"],
       top: {"t":"ヴァイスシュヴァルツ","b":"TCG とメディアミックスが同社の両輪"},
       eq: [
