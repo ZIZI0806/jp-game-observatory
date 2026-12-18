@@ -16,9 +16,9 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-17T09:42:00+08:00",
-    edition: "2026-12-17",
-    window: "2026-10-17 ~ 2026-12-17（滚动最近 2 个月）",
+    updatedAt: "2026-12-18T14:59:00+08:00",
+    edition: "2026-12-18",
+    window: "2026-10-18 ~ 2026-12-18（滚动最近 2 个月）",
     sources: [
       { name: "Famitsu (週刊ファミ通)", url: "https://www.famitsu.com/" },
       { name: "AppBank ゲーム", url: "https://www.appbank.net/category/game" },
@@ -2133,24 +2133,24 @@ window.OBSERVATORY = {
       companyJp: "株式会社ゲームフリーク",
       bucket: "update",
       platformClass: "mobile",
-      announceDate: "2026-12-02（配信日 12-17 決定）",
-      capturedAt: "2026-12-02",
+      announceDate: "2026-12-17（正式サービス開始）",
+      capturedAt: "2026-12-18",
       title: { jp: "雨のちハレ女", cn: "雨过天晴女", en: "Ame nochi Hare Onna / Rainy Day, Sunny Girl" },
       genre: "天气联动魔法少女（官方自称「洗衣游戏」）",
       platforms: ["iOS", "Android"],
       release: "2026-12-17",
       releasePrecision: "日",
-      summary: "《宝可梦》系列开发商 GAME FREAK 的完全新作手游，2026-12-02 正式定档 12 月 17 日上线，iOS／Android 双平台，App Store 与 Google Play 均在受理事前预约。舞台为现代日本，主角是能把天气转化为魔力的「晴女（ハレ女）」，与搭档「クモリン」一同行动。核心机制接入 Weathernews 实时天气数据——现实中的晴雨会直接改变战斗与可选择行动，官方把品类称作「洗濯ゲーム（洗衣游戏）」：除与敌方角色对战、街区巡逻外，洗衣过程中还会出题测验，本次同步公开了战斗、巡逻、答题与洗衣完成四个画面。12 月 5 日播出官方直播「ハレ女部ミーティング#2」，首次公开实机游玩影像，总监兼制作人大森滋出演。",
-      highlight: "【12-02 配信日 12-17 決定】ゲームフリークの新作スマホ『雨のちハレ女』の配信日が 2026-12-17 に決まった。App Store／Google Play で事前予約を受付中で、12-05 配信の公式生放送「ハレ女部ミーティング#2」でプレイ映像を初公開する（ディレクター兼プロデューサーの大森滋氏が出演）。　ジャンルは公式に「洗濯ゲーム」。敵キャラクターとのバトル、パトロール、洗濯中に出題されるクイズという 3 つの画面が新たに公開された。現実の天気（Weathernews のデータ）が攻略に直結する設計は当初発表から変わらない。",
+      summary: "《宝可梦》系列开发商 GAME FREAK 的完全新作手游，2026-12-17 正式上线，iOS／Android 双平台。舞台为现代日本，主角是能把天气转化为魔力的「晴女（ハレ女）」，与搭档「クモリン」一同行动；核心机制接入 Weathernews 实时天气数据，现实中的晴雨会直接改变战斗与可行动选项，官方把品类称作「洗濯ゲーム（洗衣游戏）」。正式服务首日公布：通关教学即可获得「バブルジュエル」2,500 个（10 连份）与「カフェ店員」晴女服装（ひまわり／ユーリ／イズ），并公开由 南野あき 绘制的 15 名晴女纪念插画、主题歌完整版与官方 YouTube 的「ハレ女部活動紹介 PV」；当晚 20:00 起还与 Weathernews LiVE 联动直播，山岸愛梨 出镜。",
+      highlight: "【12-17 正式サービス開始】ゲームフリークの新作スマホ『雨のちハレ女』が予定どおり 2026-12-17 に正式サービスを開始した。チュートリアルクリアで「バブルジュエル」2,500 個（10 連分）と「カフェ店員」ハレ着（ひまわり／ユーリ／イズ）を配布。南野あき 氏による晴女 15 名の記念イラスト、主題歌のフル版、公式 YouTube の「ハレ女部活動紹介 PV」も公開され、12-17 20:00 からはウェザーニュースLiVE との連動放送も行われた。　ジャンルは公式に「洗濯ゲーム」。敵キャラクターとのバトル、パトロール、洗濯中に出題されるクイズという 3 つの画面が公開され、現実の天気（Weathernews のデータ）が攻略に直結する設計は当初発表から変わらない。",
       mobile: {
-        status: "事前登録受付中（2026-12-17 配信予定）",
+        status: "正式サービス中（2026-12-17 サービス開始）",
         os: ["iOS", "Android"],
         monetization: "基本無料（アイテム課金あり）",
-        preReg: { open: true, since: "2026-09-16", reward: "App Store・Google Play および公式サイトで事前予約を受付中（2026-09-16 開始）。開始と同時に公式サイト・最新キービジュアル 2 種・ゲーム画面・主要キャラクター詳細を公開。人数マイルストーン型の特典内容は公式発表待ち。" },
+        preReg: { open: false, since: "2026-09-16", reward: "事前登録キャンペーンは 2026-12-17 の正式サービス開始をもって終了。リリース記念として、チュートリアルクリアで「バブルジュエル」2,500 個（10 連分）と「カフェ店員」ハレ着（ひまわり／ユーリ／イズ）を全員に配布した。" },
         developer: "GAME FREAK × CHRONOGATE",
         publisher: "GAME FREAK",
         region: "日本先行（海外配信は未発表）",
-        distribution: "App Store / Google Play（日本先行配信。両ストアで予約受付中）",
+        distribution: "App Store / Google Play（日本先行配信。2026-12-17 配信開始）",
         payment: [],
         ipSource: "GAME FREAK の完全新規オリジナル IP。ポケットモンスターシリーズとは無関係で、The Pokémon Company は関与していない。",
         series: "GAME FREAK は『ポケットモンスター』シリーズのほか、オリジナル作品として『Beast of Reincarnation』などを手がけてきた。本作は同社のオリジナル IP によるスマホ向けタイトル。共同開発は横浜拠点の CHRONOGATE（『Pokémon Champions』『TRIBE NINE』などに関与）。監督兼プロデューサーは大森滋。",
@@ -2159,6 +2159,8 @@ window.OBSERVATORY = {
         cast: "晴渡向日葵：河野日和／洗井ぽん：長野佑紀／天ノ原ゆうり：河野みりか ほか"
       },
       news: [
+        { source: "AppBank（2026-12-17 正式サービス開始・リリース記念キャンペーン）", url: "https://www.appbank.net/2026/12/17/game/3207124.php" },
+        { source: "4Gamer（遊び方紹介：天気に合わせた部隊編成とカードバトル）", url: "https://www.4gamer.net/games/042/G104241/20261217005/" },
         { source: "Anime News Network", url: "https://animenewsnetwork.com/news/2026-09-14/pokemon-developer-game-freak-announces-ame-nochi-hare-onna-mobile-game/.241755" },
         { source: "巴哈姆特 GNN（事前予約開始・TGS 参展情報）", url: "https://gnn.gamer.com.tw/detail.php?sn=311703" },
         { source: "ThisIsGame SEA（開発体制と気象連動の解説）", url: "https://thisisgamesea.com/game/mobile-game/game-freak-ame-no-chi-hare-onna-mobile-laundry-game" },
@@ -2170,6 +2172,8 @@ window.OBSERVATORY = {
         { source: "公式サイト（雨のちハレ女）", url: "https://www.hare-onna.jp/" }
       ],
       videos: [
+        { label: "AppBank 記事（正式サービス開始・リリース記念特典の内容）", platform: "媒体", url: "https://www.appbank.net/2026/12/17/game/3207124.php" },
+        { label: "4Gamer 記事（遊び方紹介・ゲーム画面）", platform: "媒体", url: "https://www.4gamer.net/games/042/G104241/20261217005/" },
         { label: "公式サイト（最新キービジュアル「巡回」「戦闘」・ゲーム画面を公開）", platform: "官方站", url: "https://hare-onna.jp/" },
         { label: "巴哈姆特 GNN 报道（事前予約開始・TGS2026 展位情报）", platform: "媒体", url: "https://gnn.gamer.com.tw/detail.php?sn=311703" },
         { label: "Anime News Network 报道（含正式预告 PV 与角色视觉）", platform: "媒体", url: "https://animenewsnetwork.com/news/2026-09-14/pokemon-developer-game-freak-announces-ame-nochi-hare-onna-mobile-game/.241755" },
@@ -2178,8 +2182,9 @@ window.OBSERVATORY = {
         { label: "公式生放送「ハレ女部ミーティング#2」（12-05・プレイ映像初公開）", platform: "YouTube", url: "https://www.youtube.com/live/oJN4qDGx7Zg" }
       ],
       hype: {
-        score: 80,
+        score: 84,
         signals: [
+          "2026-12-17 に正式サービス開始。リリース記念の 10 連分ジュエル・晴女 15 名の記念イラスト・ウェザーニュースLiVE との連動放送と、配信当日から露出が重なった",
           "宝可梦开发商 + 大森滋监督，IP 关注度天然高",
           "9/16 事前预约开放当日即被日台两地媒体同步报道，事前登录启动本身成为二次话题",
           "「现实天气联动」机制在日英双语媒体被反复解读为话题点",
@@ -2387,17 +2392,17 @@ window.OBSERVATORY = {
       companyJp: "株式会社コロプラ",
       bucket: "update",
       platformClass: "mobile",
-      announceDate: "2026-09-01",
-      capturedAt: "2026-09-15",
+      announceDate: "2026-12-17（LINE ミニアプリ版の配信開始）",
+      capturedAt: "2026-12-18",
       title: { jp: "アクティブシネマRPG 369", cn: "Active Cinema RPG 369", en: "Active Cinema RPG 369" },
       genre: "浏览器 RPG（影视化叙事）",
-      platforms: ["Web（手机 / PC 浏览器）"],
+      platforms: ["Web（手机 / PC 浏览器）", "LINE ミニアプリ"],
       release: "2026-09-01 已开服",
       releasePrecision: "日",
-      summary: "COLOPL 旗下品牌「Kuma the Bear」新作，已正式开服。最大特点是不经 App 商店、以浏览器技术直接呈现影视级画质，无需下载安装。舞台围绕拥有灵感的女子高中生「草薙ウル」与特务机关 369 的阴阳搜查官「立丸シノ」，二人追查怪异事件并与异形「モウジャ」对峙。战斗为即时制，含式神「シキガミ」养成。",
-      highlight: "绕开 App Store / Google Play 的浏览器分发路线，支付已接 PayPay / Apple Pay / 信用卡。",
+      summary: "COLOPL 旗下品牌「Kuma the Bear」新作，已正式开服。最大特点是不经 App 商店、以浏览器技术直接呈现影视级画质，无需下载安装。舞台围绕拥有灵感的女子高中生「草薙ウル」与特务机关 369 的阴阳搜查官「立丸シノ」，二人追查怪异事件并与异形「モウジャ」对峙。战斗为即时制，含式神「シキガミ」养成。2026-12-17 起追加 LINE ミニアプリ版，是 COLOPL 首个 LINE ミニアプリ游戏：在 LINE 内免安装即可启动，但与浏览器版存档不互通；同日上线 roguelite 新内容「無人島でサバイバル」与式神个别剧情。",
+      highlight: "【12-17 LINEミニアプリ版 配信開始】コロプラ初の LINE ミニアプリ向けゲームとして、『アクティブシネマRPG 369』の LINE ミニアプリ版が 12-17 に配信開始された。LINE 内からインストールなしで起動できるが、LINE ミニアプリ版とブラウザ版のデータは引き継げない。同日、ローグライト要素の新コンテンツ「無人島でサバイバル」とシキガミの個別ストーリーも追加された。　绕开 App Store / Google Play 的浏览器分发路线，支付已接 PayPay / Apple Pay / 信用卡。",
       mobile: {
-        status: "正式サービス中（2026-09-01 開服）",
+        status: "正式サービス中（2026-09-01 開服／2026-12-17 LINE ミニアプリ版 配信開始）",
         os: ["iOS", "Android", "PC ブラウザ"],
         monetization: "基本無料（アイテム課金）",
         preReg: { open: false, reward: "事前登録キャンペーンは実施していない。2026年8月5日の第3四半期決算説明会でタイトルのみを電撃発表し、9月1日にそのままサービス開始した。" },
@@ -2405,7 +2410,7 @@ window.OBSERVATORY = {
         developer: "COLOPL",
         publisher: "COLOPL（ブランド：Kuma the Bear）",
         region: "日本",
-        distribution: "ブラウザ配信（App ストア経由なし）",
+        distribution: "ブラウザ配信（App ストア経由なし）＋ LINE ミニアプリ（2026-12-17 配信開始）",
         payment: ["PayPay", "Apple Pay", "クレジットカード"],
         ipSource: "COLOPL のオリジナル IP（新ブランド「Kuma the Bear」）。既存 IP のタイアップではなく完全新作。読みは「ミロク」。",
         series: "COLOPL は『白猫プロジェクト』や『ドラゴンクエストウォーク』（スクウェア・エニックスとの共同開発）を手がけてきた。本作はクリエイティブと先端技術を組み合わせる新ブランド「Kuma the Bear」の第1弾で、生成 AI による実写ドラマ風映像をゲームの中核に据えた点が特徴。",
@@ -2414,15 +2419,19 @@ window.OBSERVATORY = {
         cast: "実写俳優によるアンサンブルドラマ形式。個別のキャストクレジットは未確認。",
       },
       news: [
+        { source: "AppBank（2026-12-17 コロプラ初の LINE ミニアプリ展開・配信開始）", url: "https://www.appbank.net/2026/12/17/game/3207504.php" },
         { source: "Ludens Media（引自 GameBiz）", url: "https://www.ludens.com.tw/colopl-active-cinema-rpg-369-browser-game" }
       ],
       videos: [
+        { label: "AppBank 記事（LINE ミニアプリ版 12-17 配信開始・新コンテンツ）", platform: "媒体", url: "https://www.appbank.net/2026/12/17/game/3207504.php" },
+        { label: "公式サイト（アクティブシネマRPG 369）", platform: "官方站", url: "https://369.online/" },
         { label: "开服报道（含玩法、世界观与支付方式说明）", platform: "媒体", url: "https://www.ludens.com.tw/colopl-active-cinema-rpg-369-browser-game" },
         { label: "COLOPL 官方站", platform: "官方站", url: "https://www.colopl.co.jp/" }
       ],
       hype: {
-        score: 52,
+        score: 54,
         signals: [
+          "2026-12-17 にコロプラ初の LINE ミニアプリ版を配信開始し、プラットフォーム展開の話題が出た",
           "已开服，靠运营数据而非 PV 声量说话",
           "浏览器分发属差异化尝试，业界关注点在商业模式",
           "海外媒体报道量有限"
@@ -4366,17 +4375,17 @@ window.OBSERVATORY = {
       companyJp: "株式会社アニプレックス（企画：有限会社ノーツ／開発：メテオライズ）",
       bucket: "new",
       platformClass: "console",
-      announceDate: "2026-12-04（体験版 12-18 配信決定）",
-      capturedAt: "2026-12-04",
+      announceDate: "2026-12-18（体験版配信開始）",
+      capturedAt: "2026-12-18",
       title: { jp: "Fate/EXTRA Record", cn: "Fate/EXTRA Record", en: "Fate/EXTRA Record" },
       genre: "ダンジョン探索型 RPG（コマンドカードバトル）",
       platforms: ["PlayStation 5", "PlayStation 4", "Nintendo Switch 2", "Nintendo Switch", "PC (Steam)"],
       release: "2027-01-28",
       releasePrecision: "日",
-      summary: "2010 年 PSP 作品《Fate/EXTRA》的完全重制版，2027-01-28 全球同步发售，登陆 PS5／PS4／Switch 2／Switch／Steam。舞台是月球内部庞大的数字世界 SE.RA.PH，128 组御主与从者围绕万能许愿机「圣杯」展开淘汰战；玩家探索迷宫、收集情报以揭开对手从者的「真名」，再在本战日取得决定性优势。战斗是自组牌组的指令卡式，保留原作底子的同时提升节奏与技能演出。企划由 TYPE-MOON／Notes 担当，奈须きのこ 负责原作・剧本监修、武内崇 负责角色原案、ワダアルコ 负责角色设计，开发交由メテオライズ，销售由アニプレックス承接原バンダイナムコエンターテインメント的发行位。9/9 起连续公开 Saber、Archer、Caster 三支角色 PV。TGS2026 首日的展位内容为 Saber／Archer／Caster 三名从者的试玩，以及模切贴纸赠品与以 Coser 参与的摄影会。",
-      highlight: "【12-04 体験版 12-18 配信決定】アニプレックスが『Fate/EXTRA Record』の体験版を 2026-12-18 に配信すると発表した。冒頭から第 1 回戦の終わりまでの内容で、セーブデータは製品版へ引き継げる。　【TGS2026 9/17】アニプレックス 展位（4 号馆 04-C04）提供试玩版，可操作 Saber／Archer／Caster 三名从者；试玩者获 4 种原创模切贴纸，展位另办 Saber（Yamohachiko）与 Caster（伊織もえ／Kichipiyo）的 cosplay 摄影会及迷你隊士・竈門炭治郎 见面会。　延期与发行方更替折腾两年后终于定档 2027-01-28：TYPE-MOON 交企画、メテオライズ 接手开发、アニプレックス 接盘销售，三条线同时在 TGS 前收口。",
+      summary: "2010 年 PSP 作品《Fate/EXTRA》的完全重制版，2027-01-28 全球同步发售，登陆 PS5／PS4／Switch 2／Switch／Steam。舞台是月球内部庞大的数字世界 SE.RA.PH，128 组御主与从者围绕万能许愿机「圣杯」展开淘汰战；玩家探索迷宫、收集情报以揭开对手从者的「真名」，再在本战日取得决定性优势。战斗由原作指令式改为类似《杀戮尖塔》的回合制构筑卡牌：消耗 AP 使用「指令」，部分指令可生成追加伤害的「薔薇指令」；体验版确认全语音化、新 NPC 久遠寺累珠 提供指令强化、迷宫加入解谜与 QTE、房间可购买家具。企划由 TYPE-MOON／Notes 担当，奈须きのこ 负责原作・剧本监修、武内崇 负责角色原案、ワダアルコ 负责角色设计，开发メテオライズ，销售アニプレックス。2026-12-18 体验版正式配信，收录序章至第 1 回戦结束，存档可继承正式版。",
+      highlight: "【12-18 体験版 配信開始】アニプレックスが『Fate/EXTRA Record』の体験版を予定どおり 2026-12-18 に配信開始した。冒頭から第 1 回戦の終わりまでを収録し、セーブデータは 2027-01-28 発売の製品版へ引き継げる。バトルは AP を消費して「指令」を使うデッキ構築型のカードバトルに刷新され、新 NPC「久遠寺累珠」が指令の強化を担う。全语音化・迷宮の立体化・「サーヴァントタイム」や家具購入といった新要素も試遊記事で確認された。　【TGS2026 9/17】アニプレックス 展位（4 号馆 04-C04）提供试玩版，可操作 Saber／Archer／Caster 三名从者；试玩者获 4 种原创模切贴纸，展位另办 Saber（Yamohachiko）与 Caster（伊織もえ／Kichipiyo）的 cosplay 摄影会及迷你隊士・竈門炭治郎 见面会。　延期与发行方更替折腾两年后终于定档 2027-01-28：TYPE-MOON 交企画、メテオライズ 接手开发、アニプレックス 接盘销售。",
       console: {
-        status: "2027-01-28 発売予定（予約受付中）",
+        status: "2027-01-28 発売予定（予約受付中・体験版 2026-12-18 配信開始）",
         os: ["PlayStation 5", "PlayStation 4", "Nintendo Switch 2", "Nintendo Switch", "PC（Steam）"],
         monetization: "パッケージ版：通常版 8,910 円／限定版 16,830 円、TYPE-MOON 公式通販限定の特装版 27,830 円・超特装版 39,380 円。ダウンロード版：通常版 8,910 円／デジタルデラックスエディション 13,200 円（すべて税込、CERO:C）",
         developer: "メテオライズ（企画：TYPE-MOON／有限会社ノーツ）",
@@ -4397,6 +4406,8 @@ window.OBSERVATORY = {
         series: "Extraverse は『Fate/EXTRA CCC』『Fate/EXTELLA』『Fate/EXTELLA LINK』、TV アニメ『Fate/EXTRA Last Encore』へ展開。本作は 2020 年 7 月に原作 10 周年記念として TYPE-MOON studio BB が発表、2025 年→2026 年春と発売時期を延期し、2026 年 3 月にバンダイナムコエンターテインメントが Notes との合意で販売から撤退。アニプレックスが販売を引き継ぎ、開発もメテオライズへ移管されたうえで 2027-01-28 の世界同時発売が確定した"
       },
       news: [
+        { source: "巴哈姆特 GNN（2026-12-18 体験版試玩報導・カードバトルと新 NPC 久遠寺累珠）", url: "https://gnn.gamer.com.tw/detail.php?sn=317042" },
+        { source: "游民星空 GamerSky（2026-12-18 《Fate/EXTRA Record》体验版现已发布）", url: "https://www.gamersky.com/news/202612/2273232.shtml" },
         { source: "AppBank（キャラクター PV 第 1 弾・発売日と価格帯の公式発表ベースの記事）", url: "https://www.appbank.net/2026/09/12/game/3100547.php" },
         { source: "Nintendo Everything（キャスターのキャラクター PV 公開と作品概要）", url: "https://nintendoeverything.com/fate-extra-record-character-trailer-introduces-caster/" },
         { source: "Final Weapon（TGS2026 アニプレックスブースの試遊と各エディションの内容）", url: "https://finalweapon.net/2026/09/14/fate-extra-record-character-trailer-introduces-caster" },
@@ -4404,16 +4415,17 @@ window.OBSERVATORY = {
         { source: "ファミ通（2026-12-04 体験版の配信日と収録範囲）", url: "https://www.famitsu.com/article/202612/96026" }
       ],
       videos: [
+        { label: "巴哈姆特 GNN 體驗版試玩報導（系統・演出・新要素の解説）", platform: "媒体", url: "https://gnn.gamer.com.tw/detail.php?sn=317042" },
         { label: "公式サイト（キャラクター PV と各エディション情報）", platform: "官方站", url: "https://fate-extra-record.typemoon.com/" },
         { label: "キャスターのキャラクター PV（記事内に埋め込み）", platform: "媒体", url: "https://nintendoeverything.com/fate-extra-record-character-trailer-introduces-caster/" }
       ],
       hype: {
-        score: 82,
+        score: 85,
         signals: [
+          "2026-12-18 に体験版が配信開始され、全音声化・カードバトルへの刷新点が各媒体の試遊記事で報じられた",
           "Fate シリーズ初の RPG という位置づけの作品で、原作発表から 6 年越し・延期を経ての発売日確定に関心が集まっている",
           "奈須きのこ（原作・シナリオ監修）／武内崇（キャラクター原案）／ワダアルコ（キャラクターデザイン）と主要スタッフが揃う",
-          "9/9 のセイバー、9/12 のアーチャー、9/14 のキャスターと 3 本連続でキャラクター PV を公開し、発売 4 か月前から露出を積み上げている",
-          "TGS2026 のアニプレックスブースで 3 サーヴァントを操作できる試遊を実施。販売元がアニプレックスへ移管されてから初の大型出展となる"
+          "TGS2026 のアニプレックスブースで 3 サーヴァントを操作できる試遊を実施し、発売 4 か月前から露出を積み上げている"
         ]
       },
       tags: ["新作発表", "リメイク", "定档", "TGS2026", "RPG", "アニプレックス"]
@@ -4816,20 +4828,20 @@ window.OBSERVATORY = {
       companyJp: "株式会社KADOKAWA",
       bucket: "new",
       platformClass: "multi",
-      announceDate: "2026-10-05（KADOKAWA 公式 X で発売時期を 2026 年内から 2027 年 2 月へ変更と発表）",
-      capturedAt: "2026-10-08",
+      announceDate: "2026-12-18（正式リリース日 2027-02-18 決定）",
+      capturedAt: "2026-12-18",
       title: { jp: "この素晴らしい世界に祝福を！～この愛すべき街に繁栄を！～", cn: "为美好的世界献上祝福！～为这可爱的城镇献上繁荣！～", en: "KonoSuba: God's Blessing on This Wonderful World! - Prosperity to This Beloved City!" },
       genre: "異世界トラブル生活 RPG（3D バトル＋生活パート、基本無料＋アイテム課金）",
       platforms: ["iOS", "Android", "PC"],
-      release: "2027年2月（日本先行、海外配信は未発表。発売日は未発表）",
-      releasePrecision: "月",
-      summary: "角川（KADOKAWA）以《为美好的世界献上祝福！》为原作推出的官方新作，简称「まちすば」，定位为「异世界麻烦生活 RPG」。舞台设在阿克塞尔，玩法由 3D 演出的战斗与日常／城镇生活两部分组成，战斗中用 3D 动画还原惠惠的爆裂魔法等角色标志性技能；剧情为完全原创，而非复刻动画或小说既有篇章。原作轻小说作者晓夏目亲自担任剧情监修，原作插画师三嶋黑音参与制作协力。手机版由角川自行发行，PC 版另定由 DMM GAMES 配信。",
-      highlight: "【2026-10-05 発売延期】KADOKAWA が公式 X で、発売時期を「2026 年内」から 2027 年 2 月へ変更すると発表した（日付は未公表。開発・調整のための期間確保が理由で、事前登録と対応機種は変更なし）。　IP 持有方角川首次亲自下场做手游：原作作者监修剧情、原班声优回归，接替 2025 年初停服的《このすば Fantastic Days》。",
+      release: "2027-02-18（日本先行、海外配信は未発表）",
+      releasePrecision: "日",
+      summary: "角川（KADOKAWA）以《为美好的世界献上祝福！》为原作推出的官方新作，简称「まちすば」，定位为「异世界麻烦生活 RPG」。舞台设在阿克塞尔，玩法由 3D 演出的战斗与日常／城镇生活两部分组成，战斗中用 3D 动画还原惠惠的爆裂魔法等角色标志性技能；剧情为完全原创，原作轻小说作者晓夏目亲自担任剧情监修，原作插画师三嶋黑音参与制作协力。手机版由角川自行发行，PC 版另定由 DMM GAMES 配信。2026-12-18 正式发售日定为 2027-02-18，同时公开公式 PV、特别映像「カズマたちからの“大事なお願い”」，开设公式 YouTube 频道，并启动事前登录人数里程碑与 X 转推抽奖活动。",
+      highlight: "【12-18 発売日 2027-02-18 決定】KADOKAWA が『この素晴らしい世界に祝福を！～この愛すべき街に繁栄を！～』の正式リリース日を 2027-02-18 に決定した。公式 PV と特別映像「カズマたちからの“大事なお願い”」を公開し、公式 YouTube チャンネルも開設。12-18〜12-25 23:59 の X プレゼントキャンペーン（アニメ公式 X と作品公式 X の両フォロー＆リポスト、抽選 10 名：ちょむすけぬいぐるみキーホルダー 5 名／Amazon ギフトカード 1 万円分 5 名）と、事前登録の人数マイルストーン型キャンペーンを同時に展開する。　IP 持有方角川首次下场做手游：原作作者监修剧情、原班声优回归，接替 2025 年初停服的《このすば Fantastic Days》。2026-10-05 曾把发售时期从 2026 年内推迟到 2027 年 2 月，本次确定到具体日期。",
       mobile: {
-        status: "事前登録受付中（発売時期は 2027 年 2 月へ変更）",
+        status: "事前登録受付中（2027-02-18 正式リリース予定）",
         os: ["iOS", "Android"],
         monetization: "基本無料（アイテム課金あり）",
-        preReg: { open: true, since: "2026-07-26", reward: "日本国内の App Store / Google Play で事前登録を受付中（2026-07-26 開始、延期後も継続）。ティザー PV とキービジュアルは 7/26 公開。人数マイルストーン型の特典内容は公式発表待ち。" },
+        preReg: { open: true, since: "2026-07-26", reward: "日本国内の App Store / Google Play で事前登録を受付中（2026-07-26 開始、延期後も継続）。2026-12-18 に正式リリース日が 2027-02-18 に決定し、人数マイルストーン型のキャンペーンと、公式 X のフォロー＆リポスト抽選（12-18〜12-25 23:59、ちょむすけぬいぐるみキーホルダー 5 名／Amazon ギフトカード 1 万円分 5 名）を実施中。" },
         developer: "未公表（KADOKAWA が企画・製作・配信。開発会社名は非公開）",
         publisher: "KADOKAWA（スマホ版）。PC 版は DMM GAMES で配信",
         region: "日本先行（海外配信は未発表）",
@@ -4842,6 +4854,7 @@ window.OBSERVATORY = {
         cast: "カズマ：福島潤／アクア：雨宮天／めぐみん：高橋李依／ダクネス：茅野愛衣（アニメ版から続投）"
       },
       news: [
+        { source: "gamebiz（2026-12-18 12:45 正式リリース日 2027-02-18 決定・特別映像と公式 PV 公開）", url: "https://gamebiz.jp/news/436963" },
         { source: "KADOKAWA 公式作品サイト", url: "https://konosuba-machisuba.com/" },
         { source: "Yomimono（PC 版 DMM GAMES 配信決定・TGS2026 ステージ情報／4Gamer・電ファミ・Game Spark・INSIDE の4社を出典）", url: "http://yomimono.id/konosuba-game-machisuba-pc-version-heads-to-dmm-games" },
         { source: "Anime United（KADOKAWA 発表・キャスト・世界観の整理）", url: "https://www.animeunited.com.br/noticias/ultimas/konosuba-novo-rpg-machisuba-4a-temporada-anime" },
@@ -4849,17 +4862,18 @@ window.OBSERVATORY = {
         { source: "Gacha Go!（KADOKAWA が 2026-10-05 に延期を発表／事前登録・対応機種は不変）", url: "https://gachago.com/?p=18312" },
       ],
       videos: [
+        { label: "gamebiz 記事（正式リリース日決定・特別映像と公式 PV）", platform: "媒体", url: "https://gamebiz.jp/news/436963" },
         { label: "公式作品サイト（ティザー PV・キービジュアルを公開）", platform: "官方站", url: "https://konosuba-machisuba.com/" },
         { label: "Yomimono 报道（PC 版 DMM GAMES 配信决定＋9/20 TGS2026 特别舞台）", platform: "媒体", url: "http://yomimono.id/konosuba-game-machisuba-pc-version-heads-to-dmm-games" }
       ],
       hype: {
-          score: 70,
+        score: 76,
         signals: [
+          "2026-12-18 に正式リリース日 2027-02-18 が決定し、公式 PV・特別映像・公式 YouTube チャンネル開設と X キャンペーンを一斉に展開した",
           "アニメ10周年イベントで発表され、原作小説はシリーズ累計 1,000 万部超。同時に TV アニメ第 4 期（2027年）も告知され IP の勢いが高い",
           "原作者・暁なつめ がストーリー監修、原作イラストの三嶋くろね が製作協力、主要声優 4 名が続投と、原作準拠の体制が明示されている",
-          "TGS2026 の DMM GAMES ブースで 9/20 15:00 から特別ステージを実施し、カズマ役の福島潤と KADOKAWA プロデューサーが登壇予定",
           "前作『ファンタスティックデイズ』が 2025 年初頭にサービス終了しており、シリーズのスマホ復帰作として既存ファンの関心が集まっている",
-          "2026-10-05 に発売時期が 2026 年内から 2027 年 2 月へ延期され、開発と調整に時間をかける方針が示された"
+          "2026-10-05 に発売時期が 2026 年内から 2027 年 2 月へ延期され、12-18 に 2027-02-18 と確定した"
         ]
       },
       tags: ["IP授权", "手游", "跨平台", "KADOKAWA", "TGS2026"]
@@ -14612,40 +14626,38 @@ window.OBSERVATORY = {
       companyJp: "株式会社日本ファルコム",
       bucket: "new",
       platformClass: "console",
-      announceDate: "2026-11-11（決算補足資料で『界の軌跡』完結作の発売を決定）",
-      capturedAt: "2026-11-11",
-      title: {
-        jp: "英雄伝説 界の軌跡 完結編（正式タイトル未発表）",
-        cn: "英雄传说 界之轨迹 完结篇（暂译，正式标题未发表）",
-        en: "The Legend of Heroes: Kai no Kiseki - Finale (working title)"
-      },
-      genre: "物語 RPG（軌跡シリーズ完結作）",
-      platforms: ["未発表"],
-      release: "2027年9月期（機種・価格・詳細は未発表）",
-      releasePrecision: "期",
-      summary: "日本ファルコム于 2026-11-11 公开的 2026 年 9 月期决算补充资料中，把『英雄伝説 界の軌跡 -Farewell, O Zemuria-』的续篇列入 2027 年 9 月期发售预定的产品线，并明确该作将成为『界の軌跡』的完结作。前作 2024-09-26 在 PS5／PS4 发售，是『軌跡』系列 20 周年纪念作，描写『黎の軌跡II』之后的世界，以ヴァン、リィン、ケビン 三位主角的视点推进，让泽姆利亚大陆的故事迎来剧变。同一份资料还提到 2027 年 9 月期将推进多款移植作品的展开，以及作为新挑战的新规标题制作。机种、标题、发售日等细节目前均未公布。",
-      highlight: "【11-11 発売決定】日本ファルコムが 2026 年 9 月期決算の補足資料で、『英雄伝説 界の軌跡』の続編＝完結作を 2027 年 9 月期に発売すると明示した。　機種・正式タイトル・価格はいずれも未発表。同じ資料で 2027 年 9 月期に複数の移植タイトルと新規タイトルの制作も進めるとしている。前作は 2024-09-26 発売の PS5／PS4 向け 20 周年記念作。",
+      announceDate: "2026-12-17（正式タイトル・対応機種・ティザーサイト公開）",
+      capturedAt: "2026-12-18",
+      title: { jp: "英雄伝説 界の軌跡II -Welcome to NO WORLD-", cn: "英雄传说 界之轨迹II -Welcome to NO WORLD-", en: "The Legend of Heroes: Kai no Kiseki II -Welcome to NO WORLD-" },
+      genre: "物語 RPG（カルバード共和国編・完結作）",
+      platforms: ["PlayStation 5", "Nintendo Switch 2", "PC (Steam)"],
+      release: "2027年（月・価格は未発表）",
+      releasePrecision: "年",
+      summary: "日本ファルコム于 2026-12-17 正式发表『英雄伝説 界の軌跡II -Welcome to NO WORLD-』，2027 年发售（月与价格未定），对应 PC（Steam）／Nintendo Switch 2／PlayStation 5，ティザーサイト同步开放并公开プロローグ与开发中画面。本作是『界の軌跡 -Farewell, O Zemuria-』的续篇，也是自 2021 年『黎の軌跡』起的カルバード共和国編完结作，主人公ヴァン・アークライド将踏上「最后的旅程」，プロローグ描绘了「Xデイ」后崩坏的原泽姆利亚世界。系列累计销量已突破 1,000 万本。此前 2026-11-11 决算补充资料已预告该作于 2027 年 9 月期发售，本次正式定名『界の軌跡II』并确定机种。",
+      highlight: "【12-17 正式タイトル発表】日本ファルコムが『英雄伝説 界の軌跡II -Welcome to NO WORLD-』を正式発表した。2027 年発売、対応機種は PC／Nintendo Switch 2／PlayStation 5、価格は未定。『黎の軌跡』から続くカルバード共和国編の完結作で、主人公ヴァン・アークライドの「最後の旅」が描かれる。ティザーサイトではプロローグと開発中の画面が公開された。　11-11 時点では機種・正式タイトル・価格がいずれも未発表だった完結作。前作『界の軌跡』は 2024-09-26 発売のシリーズ 20 周年記念作で、『軌跡』シリーズ累計販売本数は 1,000 万本を突破した。",
       console: {
-        status: "2027年9月期 発売予定（機種・価格・正式タイトル未発表）",
-        os: ["未発表"],
-        monetization: "未発表",
+        status: "2027年 発売予定（PC／Nintendo Switch 2／PlayStation 5、価格未定）",
+        os: ["PC (Steam)", "Nintendo Switch 2", "PlayStation 5"],
+        monetization: "未発表（価格未定）",
         developer: "日本ファルコム",
         publisher: "日本ファルコム",
         region: "未発表",
-        distribution: "未発表",
-        stores: [],
+        distribution: "パッケージ版・ダウンロード版（詳細未発表）",
+        stores: ["Steam"],
         features: [
-          "『英雄伝説 界の軌跡 -Farewell, O Zemuria-』の続編で、同作をもって『界の軌跡』が完結する見込み",
-          "発売時期は 2027 年 9 月期。2026 年 9 月期決算の補足説明資料に製品ラインアップとして記載された",
-          "同一資料で 2027 年 9 月期に複数の移植タイトル展開と、新たなチャレンジとなる新規タイトルの制作を進める方針も示された",
-          "前作は『軌跡』シリーズ 20 周年記念作として 2024-09-26 に PS5／PS4 で発売。ヴァン・リィン・ケビンの 3 主人公制でゼムリア大陸の物語を大きく動かした"
+          "2027 年発売予定。PC（Steam）／Nintendo Switch 2／PlayStation 5 に対応し、価格は未定",
+          "2021 年の『英雄伝説 黎の軌跡』から始まるカルバード共和国編の完結作。前作『界の軌跡 -Farewell, O Zemuria-』の続編にあたる",
+          "主人公は裏解決屋（スプリガン）のヴァン・アークライド。ティザーサイトのプロローグでは「Xデイ」で崩壊した世界と彼の「最後の旅」が語られる",
+          "『軌跡』シリーズの累計販売本数は 1,000 万本を突破。ティザーサイトではプロローグと開発中のゲーム画面が公開されている"
         ],
-        synopsis: "『英雄伝説 界の軌跡』の完結作。前作でゼムリア大陸の物語が激変を迎えたあと、その続きが描かれる。対応機種や物語の詳細、正式タイトルは現時点で公表されていない。",
+        synopsis: "「Xデイ」によって崩壊し、かつてゼムリアと呼ばれていた世界。裏解決屋（スプリガン）ヴァン・アークライドは、この世界で最後の旅に出る。『英雄伝説 黎の軌跡』から続くカルバード共和国編の完結作として、前作『界の軌跡』の物語を引き継ぐ。",
         ipSource: "日本ファルコム『軌跡』シリーズ（自社 IP）",
-        series: "『英雄伝説 界の軌跡 -Farewell, O Zemuria-』（2024-09-26 発売）の続編",
+        series: "『英雄伝説 界の軌跡 -Farewell, O Zemuria-』（2024-09-26 発売）の続編で、2021 年の『黎の軌跡』から続くカルバード共和国編の完結作。シリーズ累計販売本数は 1,000 万本を突破した",
         cast: "公式発表なし"
       },
       news: [
+        { source: "4Gamer.net（2026-12-17 14:00 正式タイトル・2027 年発売・PC／Switch2／PS5）", url: "https://www.4gamer.net/games/067/G106739/20261215042/" },
+        { source: "AppBank（2026-12-17 界の軌跡II 発売決定・カルバード共和国編完結／Switch 2・PS5・Steam 対応）", url: "https://www.appbank.net/2026/12/17/game/3207177.php" },
         {
           source: "ファミ通.com（11-11 15:04 決算補足資料で完結編の発売決定・前作概要）",
           url: "https://www.famitsu.com/article/202611/93715"
@@ -14656,6 +14668,8 @@ window.OBSERVATORY = {
         }
       ],
       videos: [
+        { label: "ティザーサイト（英雄伝説 界の軌跡II -Welcome to NO WORLD-・プロローグと開発中画面）", platform: "官方站", url: "https://www.falcom.co.jp/kai2/" },
+        { label: "4Gamer.net 記事（発表内容・画面写真）", platform: "媒体", url: "https://www.4gamer.net/games/067/G106739/20261215042/" },
         {
           label: "4Gamer.net 記事（発表内容・決算資料の図版）",
           platform: "媒体",
@@ -14668,12 +14682,12 @@ window.OBSERVATORY = {
         }
       ],
       hype: {
-        score: 62,
+        score: 80,
         signals: [
-          "『軌跡』シリーズの完結作という位置づけで、発表当日からファミ通・4Gamer ら国内主要媒体が一斉に報じた",
-          "前作『界の軌跡』は 2024-09-26 発売の 20 周年記念作で、シリーズ累計の固定ファン層が厚い",
-          "情報源が決算補足資料のみで、トレーラーや公式特設サイトは未公開。関心は高いが現時点で具体情報は乏しい",
-          "Famitsu 期待榜の次回集計以降に登場する可能性が高い"
+          "『軌跡』シリーズの完結作としてカルバード共和国編の完結・ヴァン最後の旅という内容が、発表当日から国内主要媒体で大きく報じられた",
+          "対応機種が PC／Nintendo Switch 2／PlayStation 5 に確定し、ティザーサイトでプロローグと開発中画面が公開された",
+          "シリーズ累計販売本数 1,000 万本突破というアナウンスが同時に出された",
+          "発売は 2027 年とされ、月・価格は未定。Famitsu 期待榜に登場すれば順位が上がる要素がそろっている"
         ]
       },
       tags: ["主机PC", "新作", "RPG", "軌跡シリーズ", "日本ファルコム", "2027年"]
@@ -19676,7 +19690,234 @@ window.OBSERVATORY = {
         ]
       },
       tags: ["新作発表", "定档", "ADV", "ブシロード", "Nintendo Switch", "Steam"]
+    },
+
+    {
+      id: "karma-de-momoka",
+      company: "合同会社ショコラ",
+      companyJp: "合同会社ショコラ（CHOCOLAT LLC）",
+      bucket: "new",
+      platformClass: "multi",
+      announceDate: "2026-12-16（作品発表・事前登録受付開始）",
+      capturedAt: "2026-12-18",
+      title: { jp: "カルマドモモカ<KARMA-de-MOΣOKA>", cn: "カルマドモモカ（KARMA-de-MOΣOKA）", en: "KARMA-de-MOΣOKA" },
+      genre: "ターン制美少女RPG",
+      platforms: ["PC", "iOS", "Android"],
+      release: "2027年1月下旬（予定）",
+      releasePrecision: "月",
+      summary: "合同会社ショコラ（CHOCOLAT LLC）于 2026-12-16 发表的美少女 RPG 新作，2027 年 1 月下旬上线，对应 PC 与智能手机，基本免费＋游戏内购。舞台是 2103 年的东京，人的不安与恐惧具现化的不可视存在「シェイド」威胁日常，玩家作为调查主任加入民间企业「合同会社MOΣOKA」，与新人员工神代アイ一起对抗「認知災害」。战斗为回合制，需看时间轴上的敌我行动顺序、用技能在强敌出手前打出弱点；另有换装、触摸互动与聊天分支的好感系统。角色 15 名以上，已公开神代アイ（CV 飴川紫乃）、久遠真白（CV そらまめ。）、東雲あむ（CV 藍沢夏癒）、戦術支援AI ハル、百花春音（CV 柚原みう）。事前登录通过 animate GO！接受，公式站另设「MOΣOKA適性検査」。",
+      highlight: "【12-16 事前登録受付開始】合同会社ショコラの新作美少女 RPG『カルマドモモカ<KARMA-de-MOΣOKA>』が 2026-12-16 に発表され、animate GO！で事前登録の受付を開始した。配信は 2027 年 1 月下旬予定で、PC・スマートフォン向け、基本プレイ無料＋ゲーム内課金。2103 年の東京、認知災害に立ち向かう合同会社MOΣOKA の隊員たちと、時間軸を見て行動順を読むターン制バトルが示された。　公式サイトでは全 10 問の「MOΣOKA適性検査」も公開されている。",
+      mobile: {
+        status: "事前登録受付中（2027 年 1 月下旬 配信予定）",
+        os: ["iOS", "Android", "PC"],
+        monetization: "基本プレイ無料（アイテム課金あり）",
+        preReg: { open: true, since: "2026-12-16", reward: "animate GO！事前予約サイトで受付中（2026-12-16 開始）。マイルストーン型の特典内容は公式発表待ち。" },
+        developer: "合同会社ショコラ（CHOCOLAT LLC）",
+        publisher: "合同会社ショコラ（CHOCOLAT LLC）",
+        region: "日本先行（海外配信は未発表）",
+        distribution: "PC・スマートフォン向け配信（配信先ストアの詳細は未発表）",
+        payment: [],
+        ipSource: "合同会社ショコラのオリジナル IP。既存 IP のタイアップではない。",
+        series: "同社のオリジナルタイトルとして発表された。作中に登場する「合同会社MOΣOKA」は世界観上の組織名で、開発・運営は「合同会社ショコラ」。",
+        features: [
+          "時間軸を見て敵味方の行動順を読み、スキルの使用タイミングを決めるターン制バトル",
+          "弱点属性に合わせたチーム編成と指令の組み合わせ",
+          "着せ替え・タッチふれあい・プレゼントによる好感度変化と、選択肢で返答が変わるチャット",
+          "季節イベントとキャラクターごとの個別エピソードを収録",
+          "全 10 問の「MOΣOKA適性検査」を公式サイトで公開"
+        ],
+        synopsis: "A.D.2103、東京。人の不安や恐怖を増幅させる不可視の存在「シェイド」による「認知災害」が都市を脅かし、都市は広域防護システム「天蓋」と専門機関・民間企業の力で守られている。プレイヤーは民間企業「合同会社MOΣOKA」の調査主任として、新入社員の神代アイたちとともに災害現場へ向かう。",
+        cast: "神代アイ：飴川紫乃／久遠真白：そらまめ。／東雲あむ：藍沢夏癒／百花春音：柚原みう／ハル（戦術支援AI）",
+        caution: "開発・運営の合同会社ショコラは小規模な国内法人で、資本構成の一次資料は未確認。公式表記は日本語のみで、海外版の存在は確認されていない。"
+      },
+      news: [
+        { source: "AppBank（2026-12-17 事前登録開始・世界観とシステム解説）", url: "https://www.appbank.net/2026/12/17/game/3205371.php" },
+        { source: "公式サイト（カルマドモモカ）", url: "https://official.karmomo.net/" },
+        { source: "animate GO！事前予約サイト", url: "https://animate-go.com/game/detail/karmomo" }
+      ],
+      videos: [
+        { label: "公式サイト（世界観・キャラクター・システム）", platform: "官方站", url: "https://official.karmomo.net/" },
+        { label: "公式 X（カルマドモモカ 公式）", platform: "X", url: "https://x.com/karma_de_momoka" },
+        { label: "AppBank 記事（事前登録開始・キャラクター紹介）", platform: "媒体", url: "https://www.appbank.net/2026/12/17/game/3205371.php" }
+      ],
+      hype: {
+        score: 58,
+        signals: [
+          "事前登録開始当日に AppBank が記事化。animate GO！での事前予約と公式サイトの適性検査を同時展開",
+          "ターン制バトル＋着せ替え・チャットなど、美少女 RPG の定番要素を備えた新規 IP",
+          "大手パブリッシャーではないため露出は限定的。公式 X・YouTube 中心の発信になる見込み"
+        ]
+      },
+      tags: ["新IP", "手游", "美少女RPG", "事前登录", "跨平台"]
+    },
+
+    {
+      id: "nyankart",
+      company: "ねこポッポ株式会社",
+      companyJp: "ねこポッポ株式会社（NEKO POPPO K.K.）",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-16（iPhone・iPad 版 配信開始）",
+      capturedAt: "2026-12-18",
+      title: { jp: "にゃんカート – ねこたちの全力カートレース！", cn: "喵卡丁车 – 猫咪们的全力卡丁车竞速！", en: "Meow Kart – Cat Racing Game" },
+      genre: "3D カートレース",
+      platforms: ["iOS", "Android"],
+      release: "2026-12-16（iPhone・iPad 版 配信開始。Android 版は先行配信中）",
+      releasePrecision: "日",
+      summary: "ねこポッポ株式会社的 3D 猫咪卡丁车竞速手游，2026-12-16 在 App Store 上线 iPhone／iPad 版，Android 版此前已先行配信，两端排行榜共通。猫们分别骑着扫地机器人、宇宙船、魔法飞毯、纸箱号等载具出场，共 11 只猫＋隐藏角色，性能各异；全 15 条赛道与练习场，含漂移蓄力冲刺、11 种道具与大奖赛／计时赛模式。免费范围含 3 条赛道与 2 只猫，无广告无抽卡，300 日元的买断「ぜんぶあそぶ」解锁其余 4 个杯赛（12 条赛道）与 9 只猫；支持 Xbox／PlayStation／Switch 手柄与 14 种语言，可离线游玩。",
+      highlight: "【12-16 iPhone・iPad 版 配信開始】ねこポッポ株式会社の 3D カートレース『にゃんカート – ねこたちの全力カートレース！』が、先行配信中の Android 版に続いて 2026-12-16 に App Store で iPhone・iPad 版の配信を開始した。無料で 3 コースとねこ 2 匹を遊べ、広告・ガチャなし。300 円の買い切り「ぜんぶあそぶ」で残り 4 カップ（12 コース）とねこ 9 匹が解放される。　レースはオフラインでも遊べ、世界／週間／国内の 3 種のタイムアタックランキングは iPhone・iPad・Android 共通。",
+      mobile: {
+        status: "配信中（iPhone・iPad 版 2026-12-16 配信開始、Android 版は先行配信中）",
+        os: ["iOS", "Android"],
+        monetization: "基本プレイ無料＋買い切り 300 円（「ぜんぶあそぶ」）。広告・ガチャなし",
+        preReg: { open: false, reward: "事前登録キャンペーンは実施していない。Android 版を先行配信したうえで、2026-12-16 に iPhone・iPad 版を配信した。" },
+        launch: "2026-12-16",
+        developer: "ねこポッポ株式会社",
+        publisher: "ねこポッポ株式会社",
+        region: "日本（ストア配信は 14 言語対応）",
+        distribution: "App Store / Google Play",
+        ipSource: "ねこポッポ株式会社のオリジナル IP",
+        series: "同社のオリジナル作品として配信された。続編・シリーズ展開は未発表。",
+        features: [
+          "ねこがロボット掃除機や宇宙船、魔法の絨毯など 11 種類の乗り物で走る 3D カートレース",
+          "ドリフトで溜めた火花が青→オレンジ→むらさきと変わり、離すとダッシュ",
+          "11 種のアイテムと 15 コース＋練習場、グランプリ・タイムアタックを収録",
+          "120 種類以上のアクセサリーで着せかえ（頭・顔・首）",
+          "広告・ガチャなし。買い切りで全 5 カップとねこ 9 匹が解放"
+        ],
+        synopsis: "とらまる（ロボット掃除機）やくろみつ（宇宙船）など 11 匹のねこが、それぞれの乗り物でサーキットを駆ける 3D カートレース。全 5 カップのグランプリと、世界・週間・国内のランキングを備えたタイムアタックに挑戦できる。"
+      },
+      news: [
+        { source: "AppBank（2026-12-18 iPhone・iPad 版配信開始・全 15 コースと価格）", url: "https://www.appbank.net/2026/12/18/game/3207318.php" },
+        { source: "公式サイト（にゃんカート紹介ページ）", url: "https://necopo.com/nyankart/" },
+        { source: "App Store（にゃんカート）", url: "https://apps.apple.com/jp/app/id6834803944" },
+        { source: "Google Play（にゃんカート）", url: "https://play.google.com/store/apps/details?id=com.nekopoppo.nyankart" }
+      ],
+      videos: [
+        { label: "公式紹介ページ（ねこ・コース・対応環境）", platform: "官方站", url: "https://necopo.com/nyankart/" },
+        { label: "AppBank 記事（配信開始・紹介動画）", platform: "媒体", url: "https://www.appbank.net/2026/12/18/game/3207318.php" }
+      ],
+      hype: {
+        score: 40,
+        signals: [
+          "小規模スタジオの作品で、国内メディア露出は AppBank 1 社",
+          "広告・ガチャなし＋買い切り 300 円という設計が SNS で話題になりやすい",
+          "14 言語対応とオフライン対応で海外プレイヤーも取り込む設計"
+        ]
+      },
+      tags: ["新IP", "手游", "レース", "买断制", "配信開始"]
+    },
+
+    {
+      id: "oku",
+      company: "松竹ゲームズ",
+      companyJp: "松竹株式会社 ゲーム事業室",
+      bucket: "update",
+      platformClass: "multi",
+      announceDate: "2026-12-17（発売時期 2027 年決定・Google Play 版同時発売を発表）",
+      capturedAt: "2026-12-18",
+      title: { jp: "OKU", cn: "OKU", en: "OKU" },
+      genre: "俳句アドベンチャー（ADV）",
+      platforms: ["PC (Steam)", "Android (Google Play)", "Windows PC (Google Play Games)"],
+      release: "2027年（月・価格は未発表）",
+      releasePrecision: "年",
+      summary: "松竹ゲームズ发行、德国 Irox Games 开发的俳句冒险游戏『OKU』。玩家扮演行踪不明的师父的唯一弟子僧侣，在被遗忘、逐渐失去色彩的世界里旅行，将旅途中拾得的词语填入句型空位作成俳句，唤醒被遗忘的道路。画面灵感取自浮世绘、日本画与水彩画，间或能遇到其他玩家吟咏的句子并赠送「感謝のしるし」。2026-12-17 官方宣布发售时期定为 2027 年，除既有的 Steam 版外将同时推出 Google Play 版——一次购买即可在 Windows PC（Google Play Games 版）与 Android 两端游玩并同步进度，售价未定（两版同价），Google Play 已开放事前登录；Steam 愿望单数在 2026 年 12 月突破 40 万。",
+      highlight: "【12-17 発売時期 2027 年決定】松竹ゲームズが『OKU』の発売時期を 2027 年に決定し、Steam 版と同時に Google Play 版を発売すると発表した。Google Play 版は一度の購入で Windows PC（Google Play Games PC 版）と Android の両方でプレイでき、進行状況を引き継げる。価格は未定で Steam 版と同額の予定、Google Play では事前登録を受付中。　俳句を詠んで日本各地の忘れられた道をよみがえらせる、ドイツの Irox Games が手がける俳句アドベンチャー。Steam のウィッシュリスト登録数は 2026 年 12 月時点で 40 万件を超えている。",
+      mobile: {
+        status: "事前登録受付中（Google Play、2027 年発売予定）",
+        os: ["Android", "Windows PC（Google Play Games）"],
+        monetization: "買い切り（価格未定。Steam 版と同額予定）",
+        preReg: { open: true, since: "2026-12-17", reward: "Google Play で事前登録を受付中（2026-12-17 開始）。事前登録特典の内容は未発表。" },
+        developer: "Irox Games（ドイツ）",
+        publisher: "松竹ゲームズ（松竹株式会社 ゲーム事業室）",
+        region: "日本／海外（Steam ストアページは世界向け）",
+        distribution: "Steam／Google Play（Google Play 版は Windows PC と Android の両対応）",
+        payment: [],
+        ipSource: "Irox Games のオリジナル作品。日本での発売・販売元は松竹ゲームズ。",
+        series: "松竹ゲームズが海外スタジオの作品を届けるレーベル展開の一作。既存シリーズではない。",
+        features: [
+          "日本各地の情景を俳句に詠んで、忘れられた道をよみがえらせる旅",
+          "見つけた言葉を名詞・動詞・形容詞に分け、用意された文型に当てはめて句を作る",
+          "ほかのプレイヤーが詠んだ句を見つけて「感謝のしるし」を贈る間接交流",
+          "浮世絵・日本画・水彩画から着想を得たグラフィック",
+          "Google Play 版は Windows PC と Android で購入・進行状況を共有"
+        ],
+        synopsis: "芸術が忘れられ、色を失いつつある世界。行方知れずになった師の唯一の弟子である僧侶となったプレイヤーは、各地を旅して俳句を詠み、忘れられた道をよみがえらせていく。旅先で出会う事情を抱えた旅人たちの物語も少しずつ明かされる。"
+      },
+      news: [
+        { source: "4Gamer.net（2026-12-17 18:00 発売時期 2027 年決定・Google Play 版同時発売）", url: "https://www.4gamer.net/games/939/G093968/20261217031/" },
+        { source: "Google Play（OKU・事前登録受付中）", url: "https://play.google.com/store/apps/details?id=de.BRG.OKU" }
+      ],
+      videos: [
+        { label: "4Gamer.net 記事（最新トレーラー・画面写真）", platform: "媒体", url: "https://www.4gamer.net/games/939/G093968/20261217031/" }
+      ],
+      hype: {
+        score: 48,
+        signals: [
+          "Steam ウィッシュリスト 40 万件超という具体的な数字が示された",
+          "Google Play 版で PC と Android の購入・進行を共有する新方式を提示",
+          "国内メディアは 4Gamer 中心の露出で、家庭用機は対象外"
+        ]
+      },
+      tags: ["跨平台", "ADV", "松竹ゲームズ", "2027年", "発売時期決定"]
+    },
+
+    {
+      id: "marfusha-smartphone",
+      company: "PLAYISM",
+      companyJp: "株式会社アクティブゲーミングメディア（PLAYISM）",
+      bucket: "update",
+      platformClass: "mobile",
+      announceDate: "2026-12-17（スマホ版 配信開始）",
+      capturedAt: "2026-12-18",
+      title: { jp: "溶鉄のマルフーシャ", cn: "溶铁的玛露芙莎", en: "Marfusha" },
+      genre: "シューティング／防衛アクション",
+      platforms: ["iOS", "Android"],
+      release: "2026-12-17（スマホ版 配信開始。790 円の買い切り）",
+      releasePrecision: "日",
+      summary: "hinyari9 的射击游戏『溶鉄のマルフーシャ』（2021 年 Steam 发行，后移植家用机）于 2026-12-17 推出 iOS／Android 版，买断制 790 日元，由 PLAYISM 发行。作品以战争为背景，玩家操作被征召为士兵的少女守卫防线，在射击与有限补给之间撑过一轮轮进攻；手绘质感的角色美术与厚重的战争描写是其特色。本次条目记录的是智能手机移植版的配信（本体 2021 年已发售、位于观测窗口之外）。",
+      highlight: "【12-17 スマホ版 配信開始】アクティブゲーミングメディア（PLAYISM）が、hinyari9 によるシューティング『溶鉄のマルフーシャ』のスマートフォン版（iOS／Android）を 2026-12-17 に配信開始した。買い切り 790 円。　2021 年に Steam で発売された本体をスマホ向けに移植したもので、PS5／PS4／Nintendo Switch／Xbox Series X|S／Xbox One 版も展開済み。本体は観測窓の外の作品にあたるため、本条目は他機種版の配信を記録するもの。",
+      mobile: {
+        status: "配信中（2026-12-17 iOS／Android 配信開始）",
+        os: ["iOS", "Android"],
+        monetization: "買い切り 790 円（追加課金なし）",
+        preReg: { open: false, reward: "事前登録なし。2026-12-17 に各ストアで直接配信を開始した。" },
+        launch: "2026-12-17",
+        developer: "hinyari9",
+        publisher: "アクティブゲーミングメディア（PLAYISM）",
+        region: "日本",
+        distribution: "App Store / Google Play",
+        payment: [],
+        ipSource: "hinyari9 のオリジナル作品。",
+        series: "2021 年に Steam で発売された『溶鉄のマルフーシャ』のスマートフォン移植版。PS5／PS4／Nintendo Switch／Xbox Series X|S／Xbox One 版も PLAYISM から展開されている。",
+        features: [
+          "戦争のただなか、兵士として招集された少女を操作し、迫る敵部隊から防衛線を守るシューティング",
+          "ラウンド制で押し寄せる敵と戦い、武器と補給をやりくりする",
+          "hinyari9 ならではの手描きの画風と、重い戦争描写",
+          "スマートフォン向けに操作系を調整した買い切り版"
+        ],
+        synopsis: "戦争のただなか、兵士として招集された少女を操作し、迫る敵部隊から国を守る。手持ちの武器と限られた補給で、次々と押し寄せる戦線を支えていく。"
+      },
+      news: [
+        { source: "4Gamer.net（2026-12-17 19:50 スマホ版 本日配信開始）", url: "https://www.4gamer.net/games/068/G106819/20261217042/" },
+        { source: "PLAYISM 公式（溶鉄のマルフーシャ）", url: "https://playism.com/game/marfusha/" },
+        { source: "App Store（溶鉄のマルフーシャ）", url: "https://apps.apple.com/jp/app/id6802967717" }
+      ],
+      videos: [
+        { label: "PLAYISM 公式作品ページ（作品紹介）", platform: "官方站", url: "https://playism.com/game/marfusha/" },
+        { label: "4Gamer.net 記事（スマホ版配信開始・画面）", platform: "媒体", url: "https://www.4gamer.net/games/068/G106819/20261217042/" }
+      ],
+      hype: {
+        score: 36,
+        signals: [
+          "元の Steam 版が 2021 年発売の既存作で、今回のニュースはスマホ移植の配信開始",
+          "国内メディアは 4Gamer のみが記事化",
+          "買い切り 790 円の価格設定で、移植の出来が話題になりやすい"
+        ]
+      },
+      tags: ["手游", "移植", "买断制", "PLAYISM", "配信開始"]
     }
+
   ],
   /* ---------------------------------------------------------
    * C. 厂商监测名单 — 按用户指定清单建档（50 社 + 40 社补充）
@@ -19770,7 +20011,7 @@ window.OBSERVATORY = {
       label: "指定清单外 · 补充监测",
       note: "以下厂商不在指定清单内，但本期已有实际新作动态，或为新手游发行方，故纳入监测。",
       items: [
-        { name: "松竹株式会社 ゲーム事業室", short: "松竹ゲームズ", status: "covered", gameIds: ["shochiku-tgs-2026", "digging-a-hole-together", "invokyr", "muugen-oukakaku", "algorithm-prescription"] },
+        { name: "松竹株式会社 ゲーム事業室", short: "松竹ゲームズ", status: "covered", gameIds: ["shochiku-tgs-2026", "digging-a-hole-together", "invokyr", "muugen-oukakaku", "algorithm-prescription", "oku"] },
         { name: "株式会社産経デジタル「HYPER REAL」", short: "HYPER REAL", status: "covered", gameIds: ["hyperreal-tgs-new"] },
           { name: "株式会社グッドスマイルカンパニー", short: "Good Smile", status: "covered", gameIds: ["dawngazer-ignisphere", "patlabor-the-case-files", "magical-girl-incustom-village", "nekopara-sekai-connect", "grisaia-shuuketsu-no-hyakka", "grisaia-shin-kajitsu-shuuketsu-no-hyakka", "valkyrie-tune-synthesis-of-souls", "obey-me-sinners-choice-mammon"] },
         { name: "株式会社インテリジェントシステムズ", short: "Intelligent Systems", status: "covered", gameIds: ["fire-emblem-fortunes-weave"] },
@@ -19799,7 +20040,7 @@ window.OBSERVATORY = {
         { name: "東映株式会社 ゲーム事業ブランド「東映ゲームス」", short: "TOEI Games", status: "covered", gameIds: ["toei-games-hino", "toei-games-killa", "toei-games-debug-nephemee"], focus: true, note: "映画・テレビ・特撮・アニメを扱ってきた東映が 2026-04-21 に立ち上げた自社ゲームブランド。既存の影视・アニメ IP のゲーム化ではなく、国内外のクリエイター／スタジオと組んだ完全新規オリジナル企画のパブリッシングを柱に据える。TGS2026 に初出展し『HINO』『KILLA』『DEBUG NEPHEMEE』3 作の展場特別試玩版を提供した。これで東宝（TOHO Games）・松竹ゲームズ と合わせ、映画大手 3 社の自営ゲームブランドが揃った" },
         { name: "株式会社ジー・モード", short: "G-MODE", status: "covered", gameIds: ["haishin-shoujo-no-uraaka-meikyuu", "zoku-portpia"], note: "『クリミナルガールズ』ではなく『ククリよみ』系のノベルや、DATA EAST ライセンス事業・フィーチャーフォン復刻企画『G-MODEアーカイブス』を手がける老舗パブリッシャー。Acacia 原作の『配信少女ノ裏垢迷宮』（PC／Switch、2026 年内）を発売し、TGS2026 のインディーゲームコーナー（09-E03）で初の試遊出展を行った" },
         { name: "株式会社工画堂スタジオ", short: "Kogado Studio", status: "covered", gameIds: ["sugar-lies"], note: "東京都立川市の老舗パブリッシャーで、短編ビジュアルノベルや音楽・教育関連ソフトを手がけてきた。2026-09-18 の KONAMI TGS2026 生放送で新作『Sugar Lies』（PC／Steam 2026 年末、Nintendo Switch 2027 年春）を発表したため補充監視に追加" },
-        { name: "株式会社アクティブゲーミングメディア（PLAYISM）", short: "PLAYISM", status: "covered", gameIds: ["devil-connection"], note: "インディーゲームのローカライズとパブリッシングを手がける日本企業。PLAYISM ブランドで家庭用・モバイル向けの発行を行い、『DevilConnection』（開発：ChaoGames）の Switch／iOS／Android 版を 2027-01-21 に発売する。PLAYISM GAME SHOW: TGS 2026 Preview で本作の発売日を発表し、TGS2026 会場ではプレイアブル出展も行った" },
+        { name: "株式会社アクティブゲーミングメディア（PLAYISM）", short: "PLAYISM", status: "covered", gameIds: ["devil-connection", "marfusha-smartphone"], note: "インディーゲームのローカライズとパブリッシングを手がける日本企業。PLAYISM ブランドで家庭用・モバイル向けの発行を行い、『DevilConnection』（開発：ChaoGames）の Switch／iOS／Android 版を 2027-01-21 に発売する。PLAYISM GAME SHOW: TGS 2026 Preview で本作の発売日を発表し、TGS2026 会場ではプレイアブル出展も行った" },
         { name: "株式会社エンターグラム", short: "ENTERGRAM", status: "covered", gameIds: ["koyorenium", "sentimental-graffiti-remake", "azure-memoria"], note: "ビジュアルノベルのパッケージ・ダウンロード販売を手がける日本企業。ホロライブ関連では『おかゆにゅ～～む！』『おかゆにゅ～～む！R』を展開してきた。『コヨリニウム』は カバー（COVER）が企画・製作し、同社が配信を担当する 2026-09-17 発表の新規企画" },
         { name: "株式会社講談社（講談社ゲームラボ）", short: "講談社ゲームラボ", status: "covered", gameIds: ["legacy-code", "buzz-or-die", "1999tokoyo-building", "catharsis-last-atelier"], note: "大手出版社の講談社が擁するゲーム事業レーベル。既存 IP のゲーム化ではなく新規オリジナル企画の発掘を主眼に置く。『Legacy Code』（開発：127号室）を 2026-09-16 に Steam ストアページ公開で発表し、TGS2026 のインディーコンテスト「センス・オブ・ワンダー ナイト 2026」のファイナリスト 8 作品に選出された。2026-10-13 には凡（Bon）開発の『BUZZ or DIE』を 2026-10-28 に Steam で発売すると発表し、体験版を配信した。2026-10-15 には Mana 開発の没入型アート ADV『カタルシス〜最後のアトリエ〜』の無料体験版を Steam で配信開始し、Steam Next Fest 2026 年 10 月版への参加も発表した" },
         { name: "株式会社ディースリー・パブリッシャー", short: "D3 Publisher", status: "covered", gameIds: ["dream-club-zero-r-plus", "edf-6-2-invaders-from-another-world", "girls-und-panzer-all-star-tank-carnival"], note: "『地球防衛軍』『ドリームクラブ』などの自社シリーズを持つ日本のパブリッシャー。TGS2026 のステージ配信で『地球防衛軍6.2 INVADERS FROM ANOTHER WORLD』と『ドリームクラブZERO R+』を発表した。2026-10-09 には『ガールズ＆パンツァー オールスター・タンク・カーニバル』の Nintendo Switch 2 版を 2027 年内発売と発表" },
@@ -19889,8 +20130,29 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    headline: "12-17 朝の部：カプコン『ロックマン デュアルオーバーライド』が 2027-04-23 発売・予約開始。スマホは AI 恋愛シミュレーション『Luna』『Étoile』2 本とスマホブラウザ『タンポポは耐える。』を追加し、『異世界のんびり農家 ドリーミーライフ』が正式サービス開始。",
+    headline: "12-18 朝の部：日本ファルコム『英雄伝説 界の軌跡II -Welcome to NO WORLD-』発表、『雨のちハレ女』サービス開始、『まちすば』2027-02-18 発売決定。スマホは『カルマドモモカ』、『にゃんカート』iPhone 版、『溶鉄のマルフーシャ』スマホ版。",
     history: [
+      {
+        at: "2026-12-18 09:00",
+        scene: "定時巡検（12-18 朝の部・実実行 14:59）",
+        items: [
+          "【結論】増分区間＝12-17 09:42（前場コミット 1d4363e／meta.updatedAt 09:42）〜12-18 14:59（日本時間 12-17 10:42〜12-18 14:59）。条目は 325 → 329（新規 4・更新 5）。スマホは新作美少女 RPG『カルマドモモカ』『にゃんカート』iPhone 版と『溶鉄のマルフーシャ』スマホ版、主机・PC は『英雄伝説 界の軌跡II -Welcome to NO WORLD-』正式発表、『Fate/EXTRA Record』体験版配信開始、松竹ゲームズ『OKU』発売時期決定が中心。",
+          "【更新・スマホ】『雨のちハレ女』（GAME FREAK）＝12-17 正式サービス開始。チュートリアルクリアでバブルジュエル 2,500 個（10 連分）と「カフェ店員」ハレ着（ひまわり／ユーリ／イズ）を配布、晴女 15 名の記念イラスト・主題歌フル版・「ハレ女部活動紹介 PV」を公開し、12-17 20:00 からウェザーニュースLiVE と連動放送。前場が持ち越した正式サービス中への更新。",
+          "【更新・主机】『英雄伝説 界の軌跡II -Welcome to NO WORLD-』（日本ファルコム）＝12-17 14:00、正式タイトルと 2027 年発売・PC／Nintendo Switch 2／PlayStation 5 対応を発表しティザーサイトを公開。『黎の軌跡』から続くカルバード共和国編の完結作で、ヴァン・アークライドの「最後の旅」を描く。『軌跡』シリーズ累計 1,000 万本突破。11-11 の決算補足資料で予告された完結作の正式発表にあたり、条目は既存カードを更新（重複カードは作らない）。",
+          "【更新・スマホ】『この素晴らしい世界に祝福を！～この愛すべき街に繁栄を！～』（KADOKAWA）＝12-18 12:45、正式リリース日を 2027-02-18 に決定。公式 PV と特別映像「カズマたちからの“大事なお願い”」を公開、公式 YouTube チャンネルを開設し、X フォロー＆リポスト抽選（12-18〜12-25 23:59、10 名）と事前登録マイルストーンを実施。",
+          "【新規・スマホ／PC】『カルマドモモカ<KARMA-de-MOΣOKA>』（合同会社ショコラ）＝12-16 発表・事前登録開始。2103 年東京を舞台に、認知災害に立ち向かう合同会社MOΣOKA の隊員たちを描くターン制美少女 RPG。2027 年 1 月下旬配信予定、基本無料＋課金、PC・スマートフォン向け。事前登録は animate GO！、公式サイトに「MOΣOKA適性検査」。資本構成の一次資料が未確認のため caution 付きで収録。",
+          "【更新・スマホ】『アクティブシネマRPG 369』（COLOPL）＝12-17 コロプラ初の LINE ミニアプリ向けゲームとして LINE ミニアプリ版を配信開始。ブラウザ版とはデータ非互換。同日ローグライト新コンテンツ「無人島でサバイバル」とシキガミの個別ストーリーを追加。",
+          "【新規・スマホ】『にゃんカート – ねこたちの全力カートレース！』（ねこポッポ）＝12-16 iPhone・iPad 版を App Store で配信開始（Android 版は先行配信）。11 匹のねこ＋15 コース、広告・ガチャなしの買い切り 300 円「ぜんぶあそぶ」で全編解放。",
+          "【更新・主机】『Fate/EXTRA Record』（アニプレックス）＝12-18 体験版配信開始。冒頭から第 1 回戦までを収録し、セーブは製品版へ引き継ぎ。AP を消費するデッキ構築型カードバトルに刷新、新 NPC 久遠寺累珠が指令強化を担当。",
+          "【新規・スマホ】『溶鉄のマルフーシャ』スマホ版（PLAYISM／hinyari9）＝12-17 iOS／Android 配信開始、買い切り 790 円。2021 年 Steam 版の移植で本体は窓外のため bucket=update 記録。",
+          "【新規・PC／スマホ】『OKU』（松竹ゲームズ／開発 Irox Games）＝12-17 発売時期 2027 年決定、Steam 版と Google Play 版を同時発売。Google Play 版は Windows PC と Android で購入・進行を共有し、事前登録開始。Steam ウィッシュリスト 40 万件突破。",
+          "【見送り・口径】在営作品の内容更新（新章・キャンペーン等）は不収録。中資資本と判定した案件は件数のみで社名・作品名は記載しない。初出時期や資本確認が取れていない新作は次場以降に確認する。",
+          "【漏収核查】AppBank・4Gamer・gamebiz・ファミ通を 12-18 朝まで照合。ジャンプ系 IP（呪術廻戦・鬼滅の刃・ONE PIECE・ハイキュー!!・ブルーロック）に新作スマホの発表はなし。既収録『呪術廻戦 RUMBLE: SURVIVATON』の実機映像は記事化を確認できず更新を見送った。",
+          "【期待榜】週刊ファミ通 12-19 付の読者期待榜は本場実行時点で一次集計を確認できず、mostWanted は 12-12 付のまま据え置き。",
+          "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で無変更、map.js は meta.asOf を 2026-12-18 に更新。松竹ゲームズの gameIds に『OKU』、アクティブゲーミングメディアの gameIds に『溶鉄のマルフーシャ』スマホ版を追加。全社を機械再計算してドリフト 0。ねこポッポと合同会社ショコラは extra／地図に未登録のため追加を見送った。geo-check 111 件・要確認 0。",
+          "【次場】12-19・20 ジャンプフェスタ 2027、12-21『ポーカークイーンズ』配信、12-22『鳴潮』Ver.4.0、12-19 付ファミ通期待榜、年末年始の新作発表。"
+        ]
+      },
       {
         at: "2026-12-17 09:00",
         scene: "定時巡検（12-17 朝の部・実実行 09:15）",
@@ -19908,16 +20170,6 @@ window.OBSERVATORY = {
           "【次場】12-17 夕方〜18 朝は『雨のちハレ女』の配信開始確認、12-18『Fate/EXTRA Record』体験版、12-19・20 ジャンプフェスタ 2027（『鬼滅の刃 血風剣戟モバイル』アニプレックスブース出展）、12-21『ポーカークイーンズ』配信、12-22『鳴潮』Ver.4.0。ファミ通 12-19 付期待榜と『ミクコレ Re:Merge』の動向を追う。"
         ]
       },
-      {
-        at: "2026-12-16 19:00",
-        scene: "定時巡検（12-16 夜の部・実実行 19:00）",
-        items: [
-          "【結論】増分区間＝12-16 17:34（前場コミット c7c3a8a／meta.updatedAt 17:34）〜12-16 19:00（日本時間 18:34〜20:00）。条目は 320 → 321。日方主導のスマホ新作は 1 本（株式会社サクセスの Android 向けスライドパズル）のみで、夜の部は在営作品のアップデート・体験版告知が中心だった。",
-          "【新規・スマホ】『この絵何の絵』（株式会社サクセス）＝12-15 に Google Play で第 1 弾「ハムスター編①」を配信開始、12-16 18:40 に AppBank が報道。完成すると絵が動き出すスライドパズルで、各弾ノーマル 45＋スペシャル 9 の計 54 ステージ、買い切り 330 円（税込）。無料トライアル（全 21 問）を含む全 15 弾を毎週 1 作品ずつ配信する。",
-          "【見送り・口径】4Gamer の 12-16 夕方以降は海外スタジオ・カナダの個人開発者・復刻タイトルが中心で、日方主導スマホ新作は前項の 1 本のみ。『Pocket Tree』（スクウェア・エニックス×ENECHANGE）はエコ活・ポイ活アプリでゲームでないため不収録。中資資本の作品は社名・作品名とも記載せず口径外。",
-          "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で無変更。全社を機械再計算してドリフト 0。geo-check 111 件・要確認 0。"
-        ]
-      }
     ]
   }
 };

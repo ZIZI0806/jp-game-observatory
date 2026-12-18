@@ -24,7 +24,7 @@
 
 window.OBSERVATORY_MAP = {
   meta: {
-    asOf: "2026-12-17",
+    asOf: "2026-12-18",
     count: 101,
     onMap: 91,
     outsideTokyo: 10,
@@ -683,7 +683,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都中央区築地4-1-1 東劇ビル", pref: "東京都",
       lat: 35.667961, lng: 139.76857, hqLat: 35.667961, hqLng: 139.76857, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: null, games: 5,
+      logo: null, games: 6,
       match: ["松竹"],
       top: null,
       eq: [
@@ -959,7 +959,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都千代田区神田練塀町3 大東ビル4F", pref: "東京都",
       lat: 35.699333, lng: 139.774689, hqLat: 35.699333, hqLng: 139.774689, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/playism.png", games: 1,
+      logo: "assets/logo/playism.png", games: 2,
       match: ["PLAYISM", "アクティブゲーミング"],
       top: null,
       eq: [
