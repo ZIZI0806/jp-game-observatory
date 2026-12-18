@@ -16,7 +16,7 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-18T14:59:00+08:00",
+    updatedAt: "2026-12-18T15:05:00+08:00",
     edition: "2026-12-18",
     window: "2026-10-18 ~ 2026-12-18（滚动最近 2 个月）",
     sources: [
@@ -19916,7 +19916,465 @@ window.OBSERVATORY = {
         ]
       },
       tags: ["手游", "移植", "买断制", "PLAYISM", "配信開始"]
-    }
+    },
+    {
+      id: "trails-sora-the-3rd-remake",
+      company: "日本ファルコム",
+      companyJp: "株式会社日本ファルコム",
+      bucket: "new",
+      platformClass: "console",
+      announceDate: "2026-12-17（フルリメイク化決定を発表）",
+      capturedAt: "2026-12-18",
+      title: {
+        jp: "英雄伝説 空の軌跡 the 3rd",
+        cn: "英雄传说 空之轨迹 the 3rd",
+        en: "The Legend of Heroes: Trails in the Sky the 3rd"
+      },
+      genre: "物語 RPG（フル 3D リメイク）",
+      platforms: [
+        "未発表"
+      ],
+      release: "未発表",
+      releasePrecision: "未発表",
+      summary: "日本ファルコム于 2026-12-17 宣布，把 2007 年 PSP 原作《英雄传说 空之轨迹 the 3rd》列为「轨迹」系列全 3D 完全重制企划的第三弹。本作是《空之轨迹》三部曲的完结篇，描写星杯骑士凯文·格拉汉姆被隐藏的过去与利贝尔王国的后日谈，并收录大量衔接《零之轨迹》的支线篇章。重制企划在《空之轨迹 the 1st》《the 2nd》之后继续推进，系列累计销量已突破 1,000 万套；对应机种、发售时期与价格均未发表。",
+      highlight: "【12-17 フルリメイク化決定】日本ファルコムが『英雄伝説 空の軌跡 the 3rd』の完全フルリメイク化を発表した。　『空の軌跡 the 1st』『the 2nd』に続くフルリメイク企画の第 3 弾。星杯騎士ケビン・グラハムの秘められた過去とリベール王国のアフターストーリーを全 3D で描く。対応機種・発売時期は未発表。",
+      console: {
+        status: "発売日・対応機種ともに未発表（2026-12-17 にフルリメイク化のみ発表）",
+        monetization: "未発表",
+        developer: "日本ファルコム",
+        publisher: "日本ファルコム",
+        region: "未発表",
+        distribution: "未発表",
+        features: [
+          "『空の軌跡 the 1st』『空の軌跡 the 2nd』に続く、軌跡シリーズのフルリメイク企画第 3 弾",
+          "星杯騎士ケビン・グラハムの秘められた過去と、リベール王国のアフターストーリーを全 3D で再構築",
+          "『英雄伝説 零の軌跡』へと繋がるサイドエピソードも収録",
+          "対応機種・発売時期・価格・新規要素は現時点で未発表"
+        ],
+        synopsis: "2007 年に発売された『空の軌跡 the 3rd』の完全フルリメイク。星杯騎士ケビン・グラハムの秘められた過去とともにリベール王国のアフターストーリーを描き、『零の軌跡』へと繋がるサイドエピソードも収録する。",
+        ipSource: "『英雄伝説 空の軌跡 the 3rd』（日本ファルコム）の完全フルリメイク",
+        series: "『軌跡』シリーズの『空の軌跡』三部作を締めくくる 2007 年発売作のリメイク。フルリメイク企画は『the 1st』『the 2nd』に続く第 3 弾。シリーズ累計販売本数は 1,000 万本を突破している",
+        caution: "対応機種・発売時期・価格・新規要素は未発表。公式サイトおよび公式 X の発表のみ確認。"
+      },
+      news: [
+        {
+          source: "日本ファルコム 公式サイト（2026-12-17・『空の軌跡 the 3rd』『零の軌跡』フルリメイク化決定）",
+          url: "https://www.falcom.co.jp/archives/252422"
+        },
+        {
+          source: "AppBank（2026-12-18・『空の軌跡 the 3rd』『零の軌跡』フルリメイク決定・第3弾・第4弾）",
+          url: "https://www.appbank.net/2026/12/18/game/3207184.php"
+        },
+        {
+          source: "Game8（2026-12-17・Trails in the Sky the 3rd and Trails from Zero Are Getting Full 3D Remakes／株主総会で発表）",
+          url: "https://game8.co/articles/latest/trails-in-the-sky-the-3rd-and-trails-from-zero-are-getting-full-3d-remakes"
+        }
+      ],
+      videos: [
+        {
+          label: "日本ファルコム 公式サイト（フルリメイク化決定の告知）",
+          platform: "官方站",
+          url: "https://www.falcom.co.jp/archives/252422"
+        },
+        {
+          label: "軌跡シリーズ ポータルサイト",
+          platform: "官方站",
+          url: "https://www.falcom.co.jp/kiseki/"
+        },
+        {
+          label: "AppBank 記事（発表内容）",
+          platform: "媒体",
+          url: "https://www.appbank.net/2026/12/18/game/3207184.php"
+        }
+      ],
+      hype: {
+        score: 72,
+        signals: [
+          "同日発表の『界の軌跡II』とあわせ、軌跡シリーズの動向として国内主要媒体で報じられた",
+          "『空の軌跡 the 1st』『the 2nd』の好評を受けた企画継続で、シリーズ累計 1,000 万本突破という文脈が付く",
+          "対応機種・発売時期が未発表で、続報が出るほど話題が積み上がる構造",
+          "Famitsu 期待榜には本体となるリメイク作が未登場（発表直後で集計前）"
+        ]
+      },
+      tags: [
+        "新作発表",
+        "RPG",
+        "重制",
+        "軌跡シリーズ",
+        "日本ファルコム",
+        "3Dリメイク"
+      ]
+    },
+    {
+      id: "trails-zero-no-kiseki-remake",
+      company: "日本ファルコム",
+      companyJp: "株式会社日本ファルコム",
+      bucket: "new",
+      platformClass: "console",
+      announceDate: "2026-12-17（フルリメイク化決定を発表）",
+      capturedAt: "2026-12-18",
+      title: {
+        jp: "英雄伝説 零の軌跡",
+        cn: "英雄传说 零之轨迹",
+        en: "The Legend of Heroes: Trails from Zero"
+      },
+      genre: "物語 RPG（フル 3D リメイク）",
+      platforms: [
+        "未発表"
+      ],
+      release: "未発表",
+      releasePrecision: "未発表",
+      summary: "日本ファルコム于 2026-12-17 宣布，把 2010 年 PSP 原作《英雄传说 零之轨迹》列为「轨迹」系列全 3D 完全重制企划的第四弹。本作以大陆屈指可数的贸易·金融都市克罗斯贝尔自治州为舞台，描写克罗斯贝尔警察「特务支援课」的年轻人们直面严峻现实、跨越「壁垒」的故事，是克罗斯贝尔篇的起点。重制企划在《空之轨迹 the 1st》《the 2nd》之后继续推进，系列累计销量已突破 1,000 万套；对应机种、发售时期与价格均未发表。",
+      highlight: "【12-17 フルリメイク化決定】日本ファルコムが『英雄伝説 零の軌跡』の完全フルリメイク化を発表した。　『空の軌跡 the 1st』『the 2nd』に続くフルリメイク企画の第 4 弾。魔都クロスベル自治州を舞台に、クロスベル警察《特務支援課》の若者たちの物語を全 3D で描く。対応機種・発売時期は未発表。",
+      console: {
+        status: "発売日・対応機種ともに未発表（2026-12-17 にフルリメイク化のみ発表）",
+        monetization: "未発表",
+        developer: "日本ファルコム",
+        publisher: "日本ファルコム",
+        region: "未発表",
+        distribution: "未発表",
+        features: [
+          "『空の軌跡 the 1st』『空の軌跡 the 2nd』に続く、軌跡シリーズのフルリメイク企画第 4 弾",
+          "大陸有数の貿易・金融都市として発展し続ける魔都・クロスベル自治州が舞台",
+          "クロスベル警察《特務支援課》の若者たちが厳しい現実に直面しながらも「壁」を乗り越えていく姿を全 3D で描く",
+          "対応機種・発売時期・価格・新規要素は現時点で未発表"
+        ],
+        synopsis: "2010 年に発売された『零の軌跡』の完全フルリメイク。魔都・クロスベル自治州を舞台に、クロスベル警察《特務支援課》の若者たちが厳しい現実に直面しながらも「壁」を乗り越えていく姿を描く。クロスベル編の起点となる作品。",
+        ipSource: "『英雄伝説 零の軌跡』（日本ファルコム）の完全フルリメイク",
+        series: "『軌跡』シリーズのクロスベル編の起点となる 2010 年発売作のリメイク。フルリメイク企画は『the 1st』『the 2nd』に続く第 4 弾。シリーズ累計販売本数は 1,000 万本を突破している",
+        caution: "対応機種・発売時期・価格・新規要素は未発表。公式サイトおよび公式 X の発表のみ確認。"
+      },
+      news: [
+        {
+          source: "日本ファルコム 公式サイト（2026-12-17・『空の軌跡 the 3rd』『零の軌跡』フルリメイク化決定）",
+          url: "https://www.falcom.co.jp/archives/252422"
+        },
+        {
+          source: "AppBank（2026-12-18・『空の軌跡 the 3rd』『零の軌跡』フルリメイク決定・第3弾・第4弾）",
+          url: "https://www.appbank.net/2026/12/18/game/3207184.php"
+        },
+        {
+          source: "Game8（2026-12-17・Trails in the Sky the 3rd and Trails from Zero Are Getting Full 3D Remakes／株主総会で発表）",
+          url: "https://game8.co/articles/latest/trails-in-the-sky-the-3rd-and-trails-from-zero-are-getting-full-3d-remakes"
+        }
+      ],
+      videos: [
+        {
+          label: "日本ファルコム 公式サイト（フルリメイク化決定の告知）",
+          platform: "官方站",
+          url: "https://www.falcom.co.jp/archives/252422"
+        },
+        {
+          label: "軌跡シリーズ ポータルサイト",
+          platform: "官方站",
+          url: "https://www.falcom.co.jp/kiseki/"
+        },
+        {
+          label: "AppBank 記事（発表内容）",
+          platform: "媒体",
+          url: "https://www.appbank.net/2026/12/18/game/3207184.php"
+        }
+      ],
+      hype: {
+        score: 75,
+        signals: [
+          "クロスベル編の起点として人気の高い作品のリメイク決定で、国内主要媒体が一斉に報道",
+          "『空の軌跡 the 1st』『the 2nd』の好評を受けた企画継続。シリーズ累計 1,000 万本突破の発表と同時",
+          "対応機種・発売時期が未発表で、続報待ちの状態",
+          "Famitsu 期待榜は本体作が未登場（発表直後で集計前）"
+        ]
+      },
+      tags: [
+        "新作発表",
+        "RPG",
+        "重制",
+        "軌跡シリーズ",
+        "日本ファルコム",
+        "3Dリメイク"
+      ]
+    },
+    {
+      id: "tetsuman-bunny-garden",
+      company: "qureate",
+      companyJp: "qureate（キュリエイト）",
+      bucket: "new",
+      platformClass: "console",
+      announceDate: "2026-12-17（公式サイト公開・2027年発売を発表）",
+      capturedAt: "2026-12-18",
+      title: {
+        jp: "てつまん ばにーがーでん",
+        cn: "彻夜麻将 兔兔秘密花园（官方简中译名未公布）",
+        en: "All Night Mahjong Bunny Garden"
+      },
+      genre: "4人打ち麻雀（お紳士様のためのスーパーアンリアル麻雀）",
+      platforms: [
+        "Nintendo Switch（ダウンロード専用）",
+        "PC (Steam)"
+      ],
+      release: "2027年（月・価格は未発表）",
+      releasePrecision: "年",
+      summary: "qureate 于 2026-12-17 发表《Bunny Garden》衍生系列第二弹《彻夜麻将 兔兔秘密花园》，2027 年登陆 Nintendo Switch（下载专用）与 PC（Steam），支持日文、英文、繁体中文、简体中文，售价未定。玩家与《Bunny Garden》的兔女郎角色同桌进行四人麻将：既可认真读牌，也能出老千，还能请酒助兴，角色喝醉后会触发各种意外插曲；胡牌时附带夸张华丽的演出。角色设计乾和音、剧本武藤隆义（株式会社ジンテーゼ）、制作人臼田裕次郎。",
+      highlight: "【12-17 発売決定】qureateが『バニーガーデン』スピンオフ第2弾『てつまん ばにーがーでん』を発表した。　2027年にNintendo Switch（ダウンロード専用）とSteamで発売予定、価格未定。4人打ち麻雀で、イカサマや酒によるカオスな展開、派手なアガリ演出を盛り込む。",
+      console: {
+        status: "2027年 発売予定（月・価格は未発表）",
+        os: [
+          "Nintendo Switch",
+          "PC (Steam)"
+        ],
+        monetization: "未発表（価格未定）",
+        developer: "qureate",
+        publisher: "qureate",
+        region: "日本ほか（日本語・英語・繁体字・簡体字対応）",
+        distribution: "Nintendo Switch はダウンロード専用、PC は Steam 配信",
+        stores: [
+          "Nintendo eShop",
+          "Steam"
+        ],
+        features: [
+          "『バニーガーデン』のキャストたちと打つ、4人打ち麻雀大会",
+          "ガチで読み合うほか、イカサマでズルをすることも可能",
+          "お酒を飲んで酔うと、思わぬハプニングやカオスな展開が発生",
+          "アガリ時にはキャラクターごとの派手な演出が入る。対応言語は日本語・英語・繁体字・簡体字"
+        ],
+        synopsis: "『バニーガーデン』のキャストと一緒に楽しむ 4 人打ち麻雀。読み合いやイカサマ、酒による酔いなどで卓上がカオスに染まっていく。",
+        ipSource: "qureate『バニーガーデン』シリーズ（自社 IP）のスピンオフ",
+        series: "『バニーガーデン』（2024-04-19 発売）のスピンオフ第 2 弾。スピンオフ第 1 弾は『へべれけ ばにーがーでん』（2025-10-09 発売）",
+        cast: "カナ、リン、ミウカ、エリサ、クオン、ルナ（『バニーガーデン』キャスト）",
+        caution: "価格・CERO レーティングは審査予定・未発表。発売時期は 2027 年とだけ公表。"
+      },
+      news: [
+        {
+          source: "qureate 公式サイト（2026-12-17・てつまん ばにーがーでん 公式サイト公開）",
+          url: "https://qureate.co.jp/all-night-mahjong-bunnygarden/"
+        },
+        {
+          source: "Blockazine（2026-12-17・Bunny Garden four-player mahjong spin-off planned for PC and Switch in 2027／12-17 配信で発表）",
+          url: "https://blockazine.com/2026/12/17/bunny-gardens-four-player-mahjong-spin-off-is-planned-for-pc-and-switch-in-2027"
+        },
+        {
+          source: "AOF.gg（2026-12-17・All Night Mahjong Bunny Garden announced for Switch, PC／Steam ストア説明より）",
+          url: "https://www.aof.gg/news/119575"
+        }
+      ],
+      videos: [
+        {
+          label: "qureate 公式サイト（ティザー映像・作品情報）",
+          platform: "官方站",
+          url: "https://qureate.co.jp/all-night-mahjong-bunnygarden/"
+        },
+        {
+          label: "qureate 公式サイト ニュース一覧",
+          platform: "官方站",
+          url: "https://qureate.co.jp/"
+        }
+      ],
+      hype: {
+        score: 42,
+        signals: [
+          "『バニーガーデン』は国外でも人気を得た qureate の看板 IP で、スピンオフ第 2 弾として注目される",
+          "12-17 の配信で発表されたばかりで、国内メディアの記事化は限定的",
+          "対応言語に簡体字・繁体字・英語を含み、海外からの関心も見込める",
+          "価格・CERO レーティングは未発表"
+        ]
+      },
+      tags: [
+        "新作発表",
+        "麻雀",
+        "qureate",
+        "Nintendo Switch",
+        "Steam",
+        "2027年"
+      ]
+    },
+    {
+      id: "record-noah",
+      company: "Voltage",
+      companyJp: "株式会社ボルテージ",
+      bucket: "update",
+      platformClass: "console",
+      announceDate: "2026-12-18（Switch 配信予定日 2027-02-25 決定・OP ムービー公開）",
+      capturedAt: "2026-12-18",
+      title: {
+        jp: "Re:cord NOAH 忘却のフラクタル",
+        cn: "Re:cord NOAH 忘却的碎片（暂译）",
+        en: "Re:cord NOAH: Fractal of Oblivion"
+      },
+      genre: "女性向けダークファンタジーアドベンチャー（乙女ゲーム）",
+      platforms: [
+        "Nintendo Switch（ダウンロード専用）"
+      ],
+      release: "2027-02-25",
+      releasePrecision: "日",
+      summary: "Voltage 于 2026-12-18 宣布，与声优梶裕贵综合制作的声音 AI 企划「そよぎフラクタル」联动的原创乙女游戏《Re:cord NOAH 忘却のフラクタル》将于 2027-02-25 在 Nintendo Switch（下载专用）配信，售价 8,580 日元，支持日语、英语。舞台是漂浮在海面上的都市「诺亚」，拥有将情感转化为能量的能力者「シルフィード」在此生存；主角リラ在命运指引下邂逅人形机器人「50Y-O-61（梵そよぎ）」，揭开被封印的遗产。剧本トム／カナエアリス、角色设计尾崎ドミノ、音乐林ゆうき，主题曲水槽「ノエマ」。",
+      highlight: "【12-18 Switch 配信日 2027-02-25 決定】ボルテージの乙女ゲーム『Re:cord NOAH 忘却のフラクタル』が Nintendo Switch（ダウンロード専用）で 2027-02-25 に配信決定。　価格は 8,580 円。オープニングムービーも公開された。",
+      console: {
+        status: "2027-02-25 配信予定（Nintendo Switch ダウンロード専用）",
+        os: [
+          "Nintendo Switch"
+        ],
+        monetization: "8,580円（税込・ダウンロード専用）",
+        developer: "ボルテージ（企画・制作）／開発・グラフィックデザイン：unico",
+        publisher: "ボルテージ",
+        region: "日本ほか（日本語・英語）",
+        distribution: "ダウンロード専用（Nintendo Switch）",
+        stores: [
+          "Nintendo eShop"
+        ],
+        features: [
+          "声優・梶裕貴氏が総合プロデュースを務める音声AIプロジェクト「そよぎフラクタル」とのコラボレーションによる完全オリジナル乙女ゲーム",
+          "海面に浮かぶ都市「ノア」を舞台に、感情をエネルギーとする能力者“シルフィード”たちの運命と宿命を描くダークファンタジー",
+          "メインキャラクターを浦和希・下野紘・小西克幸・佐藤拓也が演じ、謎のアンドロイド「50Y-O-61」役に音声AI「梵そよぎ」が起用。総勢21名の声優が出演",
+          "キャラクターデザイン尾崎ドミノ、シナリオトム／カナエアリス、音楽プロデュース林ゆうき。主題歌は水槽の書き下ろし「ノエマ」"
+        ],
+        synopsis: "海面に浮かぶ都市「ノア」。感情をエネルギーとする能力者“シルフィード”が暮らすその場所で、主人公リラは人形のように静かに眠る少年と出会う。謎のアンドロイド「50Y-O-61」との邂逅が、封印された遺産を呼び覚ましていく。",
+        ipSource: "完全オリジナル作品（ボルテージ企画・制作、そよぎフラクタルとのコラボレーション）",
+        series: "単独作品（ボルテージのオリジナル乙女ゲーム）",
+        cast: "浦和希／下野紘／小西克幸／佐藤拓也／梵そよぎ／寺島拓篤／島﨑信長／蒼井翔太／ファイルーズあい／梶裕貴 ほか総勢21名",
+        caution: "2026-09-18 に公式サイトを公開済みのため、本条目は配信日決定を本体レベルの展開として update 記録。"
+      },
+      news: [
+        {
+          source: "gamebiz（2026-12-18 14:12・ボルテージ、『Re:cord NOAH 忘却のフラクタル』Switch向け配信予定日が2月25日に決定）",
+          url: "https://gamebiz.jp/news/436967"
+        },
+        {
+          source: "ボルテージ 公式サイト（Re:cord NOAH 忘却のフラクタル・2026-12-18 オープニングムービー追加）",
+          url: "https://products.voltage.co.jp/recordnoah/"
+        }
+      ],
+      videos: [
+        {
+          label: "ボルテージ 公式サイト オープニングムービー（Special > Movie）",
+          platform: "官方站",
+          url: "https://products.voltage.co.jp/recordnoah/special/?page=movie"
+        },
+        {
+          label: "ボルテージ 公式サイト（作品情報・キャラクター）",
+          platform: "官方站",
+          url: "https://products.voltage.co.jp/recordnoah/"
+        }
+      ],
+      hype: {
+        score: 36,
+        signals: [
+          "梶裕貴氏の音声AIプロジェクト「そよぎフラクタル」とのコラボという話題性",
+          "キャラクターデザイン尾崎ドミノ、音楽林ゆうき、主題歌水槽とスタッフ陣が厚い",
+          "配信日決定を報じた国内メディアは gamebiz のみで、海外メディアの露出は確認できず",
+          "Nintendo Switch ダウンロード専用・8,580 円の乙女ゲームで、期待榜には未登場"
+        ]
+      },
+      tags: [
+        "定档",
+        "乙女ゲーム",
+        "ボルテージ",
+        "Nintendo Switch",
+        "2027年",
+        "そよぎフラクタル"
+      ]
+    },
+    {
+      id: "estpolis-i-ii",
+      company: "Taito",
+      companyJp: "株式会社タイトー",
+      bucket: "update",
+      platformClass: "console",
+      announceDate: "2026-12-17（発売日 2027-04-22 決定・予約受付開始）",
+      capturedAt: "2026-12-18",
+      title: {
+        jp: "エストポリス伝記 I&II",
+        cn: "四狂神战记 I&II",
+        en: "Lufia I & II"
+      },
+      genre: "ロールプレイング（SFC 期 2 作のカップリングリマスター）",
+      platforms: [
+        "Nintendo Switch 2",
+        "Nintendo Switch",
+        "PlayStation 5",
+        "PC (Steam)"
+      ],
+      release: "2027-04-22",
+      releasePrecision: "日",
+      summary: "Taito 于 2026-12-17 宣布，《エストポリス伝記 I&II》定于 2027-04-22 在 Nintendo Switch 2／Switch／PlayStation 5／Steam 发售，同日开启预约，开发由 M2（エムツー）负责。本作把 1993 年 SFC《四狂神战记》与 1995 年前传《四狂神战记 II》合二为一，保留原作像素画面并新增即时存档、倒带、地图显示、图鉴、音乐模式（全 147 首）与「マキシマム・モード」。Switch 2 实体版 7,018 日元、Switch／PS5 版 6,380 日元、下载版 5,478 日元，另有附资料集与现场专辑的「シンフォニック・エディション」。",
+      highlight: "【12-17 発売日 2027-04-22 決定・予約開始】タイトーが『エストポリス伝記 I&II』の予約受付を開始した。　SFC 期 2 作をカップリングしたリマスターで、開発はエムツー。Switch 2／Switch／PS5／Steam 対応、通常版は 6,380 円〜（Switch 2 版 7,018 円）、ダウンロード版 5,478 円。",
+      console: {
+        status: "2027-04-22 発売予定（予約受付中）",
+        os: [
+          "Nintendo Switch 2",
+          "Nintendo Switch",
+          "PlayStation 5",
+          "PC (Steam)"
+        ],
+        monetization: "パッケージ通常版：Nintendo Switch 2 7,018 円（税込）／Nintendo Switch・PlayStation 5 6,380 円（税込）、ダウンロード版 5,478 円（税込）、シンフォニック・エディションあり",
+        developer: "株式会社エムツー",
+        publisher: "株式会社タイトー",
+        region: "日本・アジア（日本語・韓国語・中国語 簡体字／繁体字）／欧米（日本語・英語・フランス語・ドイツ語・スペイン語）",
+        distribution: "パッケージ版・ダウンロード版",
+        stores: [
+          "Nintendo eShop",
+          "PlayStation Store",
+          "Steam",
+          "全国のゲーム取扱店"
+        ],
+        preOrder: {
+          open: true,
+          since: "2026-12-17",
+          reward: "シンフォニック・エディションは公式資料集・2 枚組布マップ・『エストポリス伝記 II 30th Anniversary Concert -LIVE ALBUM-』を同梱。店舗ごとの特典・ファミ通DXパックなどあり"
+        },
+        features: [
+          "1993 年『エストポリス伝記』と 1995 年『エストポリス伝記 II』をカップリング収録したリマスター",
+          "クイックセーブ／ロード、巻き戻し、マップ表示、ギャラリーモード、ミュージックモード（全 147 曲）を追加",
+          "経験値やお金を増やしエフェクトをカットできる「マキシマム・モード」を搭載",
+          "開発はエムツー。パッケージ版・ダウンロード版のほか、豪華特典付きのシンフォニック・エディションも展開"
+        ],
+        synopsis: "1993 年発売の『エストポリス伝記』と、1995 年発売で『エストポリス伝記』より前の時代を描いた『エストポリス伝記 II』を 1 本にまとめたリマスター。原作の雰囲気を保ちつつ、利便性を高める機能を追加している。",
+        ipSource: "『エストポリス伝記』『エストポリス伝記 II』（タイトー）のリマスター",
+        series: "スーパーファミコン期の 2 作品を収録したカップリング。CERO B・プレイ人数 1 人",
+        caution: "初回発表は 2026-09-24（発売決定）。本条目は発売日決定・予約開始を本体レベルの展開として update 記録。"
+      },
+      news: [
+        {
+          source: "タイトー 公式サイト（エストポリス伝記 I&II・2027-04-22 発売予定）",
+          url: "https://www.taito.co.jp/estpolis"
+        },
+        {
+          source: "タイトー トピックス（2026-12-17・発売日決定・予約開始・商品ラインナップ公開）",
+          url: "https://www.taito.co.jp/mob/topics/47502"
+        },
+        {
+          source: "AppBank（2026-12-18・『エストポリス伝記 I＆II』2027年4月22日発売・予約開始／商品ラインナップ）",
+          url: "https://www.appbank.net/2026/12/18/game/3206724.php"
+        }
+      ],
+      videos: [
+        {
+          label: "タイトー 公式サイト（最新トレーラー・商品情報）",
+          platform: "官方站",
+          url: "https://www.taito.co.jp/estpolis"
+        },
+        {
+          label: "AppBank 記事（トレーラー・追加機能・商品ラインナップ）",
+          platform: "媒体",
+          url: "https://www.appbank.net/2026/12/18/game/3206724.php"
+        }
+      ],
+      hype: {
+        score: 50,
+        signals: [
+          "SFC 期の名作 RPG 2 作をまとめたリマスターとして、発売日決定が国内メディアで報じられた",
+          "開発はエムツー、海外版は Clear River Games が担当し、対応言語も広い",
+          "シンフォニック・エディションや 30 周年コンサートのライブアルバムなど特典が充実",
+          "Famitsu 期待榜には未登場（集計前）"
+        ]
+      },
+      tags: [
+        "定档",
+        "RPG",
+        "リマスター",
+        "タイトー",
+        "Nintendo Switch 2",
+        "Steam"
+      ]
+    },
 
   ],
   /* ---------------------------------------------------------
@@ -19955,7 +20413,7 @@ window.OBSERVATORY = {
           { name: "株式会社スパイク・チュンソフト", short: "Spike Chunsoft", status: "covered", gameIds: ["danganronpa-2x2"] },
           { name: "株式会社マーベラス", short: "Marvelous", status: "covered", gameIds: ["eternal-anima", "shinobi-nexus-senran-kagura", "oboromuramasa-kaikitan"], note: "子会社 HONEY∞PARADE GAMES が『シノビNEXUS –閃乱カグラ–』を企画（事前登録中）。9/10 に『朧村正怪奇譚』（ヴァニラウェア開発）を 2027-02-04 発売で発表" },
           { name: "アイディアファクトリー株式会社", short: "Idea Factory", status: "covered", gameIds: ["hakuoki-ibun-berezinsky-no-majo","kimi-ni-madoi-kimi-ni-oboreru","black-wolves-saga-switch","mix-dunk-king-of-basketball","hakuoki-shinkai-kiwame","kimi-wa-yukima-koimusubi","shinso-no-doppelt","velvet-candy-tint-kiss","genroh-switch","iconology", "dokapon-kingdom-connect-2", "kamishinrei-shinju", "aya-ari-alias"], focus: true, note: "女性向ブランド「オトメイト」を擁し、2026 年に 5 作を連続投入。『薄桜鬼異聞 ベレジンスキーの魔女』（8/27）、オトメイト初のオメガバース題材『君に惑い、君に溺れる。』（7/30）、移植作『BLACK WOLVES SAGA -Weiβ und Schwarz- for Nintendo Switch』（9/10）が発売済み、『MIX DUNK -KING OF BASKETBALL-』（11/26）が予約受付中（9/13 の Otomate Party 2026 で『薄桜鬼 真改 極』『深窓のドッペルト』『VELVET CANDY TINT KISS』『君は雪間に希う -恋結び-』『源狼 GENROH』の 5 作を追加発表し、本台も同日付で 5 件を建卡）。9/30 にはアドベンチャー専門の新ブランド「IFChronicle」を設立し、第 1 弾『ICONOLOGY』を同日付で建卡した" },
-          { name: "日本ファルコム株式会社", short: "Nihon Falcom", status: "covered", gameIds: ["trails-2nd-chapter", "kyoto-xanadu", "trails-kai-no-kiseki-finale"] },
+          { name: "日本ファルコム株式会社", short: "Nihon Falcom", status: "covered", gameIds: ["trails-2nd-chapter", "kyoto-xanadu", "trails-kai-no-kiseki-finale", "trails-sora-the-3rd-remake", "trails-zero-no-kiseki-remake"] },
           { name: "プラチナゲームズ株式会社", short: "PlatinumGames", status: "watch" },
           { name: "株式会社SNK", short: "SNK", status: "watch" },
           { name: "株式会社ゲームフリーク", short: "GAME FREAK", status: "covered", gameIds: ["ame-nochi-hare-onna", "pokemon-winds-waves", "beast-of-reincarnation"], note: "『Beast of Reincarnation』(8/4) は同社初の非ポケモン AAA 作品" },
@@ -20130,8 +20588,24 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    headline: "12-18 朝の部：日本ファルコム『英雄伝説 界の軌跡II -Welcome to NO WORLD-』発表、『雨のちハレ女』サービス開始、『まちすば』2027-02-18 発売決定。スマホは『カルマドモモカ』、『にゃんカート』iPhone 版、『溶鉄のマルフーシャ』スマホ版。",
+    headline: "12-18 夜の部：実質増分ゼロで新作スマホなし。前場の漏収を補収し、日本ファルコム『空の軌跡 the 3rd』『零の軌跡』リメイク決定、qureate『てつまん ばにーがーでん』、ボルテージ『Re:cord NOAH』配信日、タイトー『エストポリス伝記 I&II』発売日を追加。",
     history: [
+      {
+        at: "2026-12-18 19:00",
+        scene: "定時巡検（12-18 夜の部・実実行 15:05／追補巡検）",
+        items: [
+          "【結論】実実行が 15:05、前場コミット c7cfa6c（15:02:02）の直後で、未巡検区間は 12-18 14:59〜15:05（日本時間 15:59〜16:05）とほぼゼロ。新規の日媒通稿・夜間発表は確認できず、新作スマホの追加はなし。一方、前場（朝の部）が取りこぼしていた 12-17〜12-18 の主机・PC 既報を漏収核查で 5 条補収した。条目は 329 → 334（新規 3・update 2）。",
+          "【補収・主机】『英雄伝説 空の軌跡 the 3rd』『英雄伝説 零の軌跡』（日本ファルコム）＝12-17 に『空の軌跡 the 1st』『the 2nd』に続くフルリメイク企画の第 3 弾・第 4 弾として完全フルリメイク化が決定。全 3D で蘇り、対応機種・発売時期は未発表。前場は同日発表の『界の軌跡II』のみを収録し、2 作のリメイク発表を取りこぼしていた。",
+          "【補収・主机】『てつまん ばにーがーでん』（qureate）＝『バニーガーデン』スピンオフ第 2 弾。12-17 の配信で発表、2027 年に Nintendo Switch（ダウンロード専用）と Steam で発売予定。4 人打ち麻雀で、イカサマ・酒によるカオス展開・派手なアガリ演出を盛り込む。価格未定。",
+          "【補収・主机】『Re:cord NOAH 忘却のフラクタル』（ボルテージ）＝12-18 14:12 に Nintendo Switch（ダウンロード専用）の配信予定日が 2027-02-25 に決定。価格 8,580 円。梶裕貴総合プロデュースの音声 AI 企画「そよぎフラクタル」とのコラボによる完全オリジナル乙女ゲームで、OP ムービーも公開された。",
+          "【補収・主机】『エストポリス伝記 I&II』（タイトー／開発エムツー）＝12-17 に発売日 2027-04-22 が決定し予約開始。SFC 期 2 作のカップリングで Switch 2／Switch／PS5／Steam 対応。Switch 2 版 7,018 円、Switch・PS5 版 6,380 円、DL 版 5,478 円。",
+          "【見送り・口径】在営作品の内容更新（Cygames『プリコネR』ミニゲーム、バンナム『SDガンダム ジージェネ エターナル』生配信予告など）は不収録。韓国資本の『ヴェンデッタ2』は対象外。中資資本および資本・初出を確認できない小規模 PC インディーは社名・作品名とも記載しない。",
+          "【漏収核查】4Gamer 12-18 分（15:32 まで）・gamebiz 12-18 分（15:48 まで）・AppBank 12-18 分・ファミ通を照合。後退区間の新着に日方主導スマホ新作なし。IP 別（鬼滅の刃・呪術廻戦・ONE PIECE・ハイキュー!!・ブルーロック・ホロライブ）も新作スマホの発表なし。",
+          "【期待榜】12-12 付より新しい一次集計を確認できず、mostWanted は 12-12 付のまま据え置き（次回は 12-19 付見込み）。",
+          "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）。日本ファルコムの gameIds に『空の軌跡 the 3rd』『零の軌跡』のリメイク 2 条を追加し、map.js の nihon-falcom games を 3 → 5 に更新。全社を機械再計算してドリフト 0。geo-check 111 件・要確認 0。",
+          "【次場】12-19・20 ジャンプフェスタ 2027（アニプレックス『鬼滅の刃 血風剣戟モバイル』出展）、12-21『ポーカークイーンズ』配信、12-22『鳴潮』Ver.4.0、12-19 付ファミ通期待榜、年末年始セール。"
+        ]
+      },
       {
         at: "2026-12-18 09:00",
         scene: "定時巡検（12-18 朝の部・実実行 14:59）",
@@ -20151,23 +20625,6 @@ window.OBSERVATORY = {
           "【期待榜】週刊ファミ通 12-19 付の読者期待榜は本場実行時点で一次集計を確認できず、mostWanted は 12-12 付のまま据え置き。",
           "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で無変更、map.js は meta.asOf を 2026-12-18 に更新。松竹ゲームズの gameIds に『OKU』、アクティブゲーミングメディアの gameIds に『溶鉄のマルフーシャ』スマホ版を追加。全社を機械再計算してドリフト 0。ねこポッポと合同会社ショコラは extra／地図に未登録のため追加を見送った。geo-check 111 件・要確認 0。",
           "【次場】12-19・20 ジャンプフェスタ 2027、12-21『ポーカークイーンズ』配信、12-22『鳴潮』Ver.4.0、12-19 付ファミ通期待榜、年末年始の新作発表。"
-        ]
-      },
-      {
-        at: "2026-12-17 09:00",
-        scene: "定時巡検（12-17 朝の部・実実行 09:15）",
-        items: [
-          "【結論】増分区間＝12-16 19:00（前場コミット de163fb／meta.updatedAt 19:00）〜12-17 09:15（日本時間 12-16 20:00〜12-17 10:15）。条目は 321 → 325（新規 4・更新 2）。スマホは AI 恋愛シミュレーション 2 本とスマホブラウザ 1 本を追加、『異世界のんびり農家 ドリーミーライフ』が正式サービス開始、『ロックマン デュアルオーバーライド』が発売日確定。",
-          "【新規・スマホ】『Luna ～君だけのAIロマンス～』『Étoile ～私だけのAIロマンス～』（合同会社ファービヨンド）＝12-16、ブラウザ・スマホ向けの AI 恋愛シミュレーション 2 作品を公開。固定の選択肢を選ばず自分の言葉で話しかけると AI が即座に返答し、好感度・信頼度で恋人・婚約・結婚から破局まで関係が変化する。男性向け『Luna』は女性キャラ 5 人＋隠し 1 人、女性向け『Étoile』は男性キャラ 5 人＋隠し 1 人。本編は無料で、月額 480／980／1,980 円のサブスクと衣装・部屋などの装飾ガチャを用意（追加課金は月 5,000 円上限）。",
-          "【新規・スマホ（漏収補完）】『タンポポは耐える。』（無限オリーゲームズ開発／Rikuya Waki 発売）＝12-16、PC ゲームをスマホのブラウザで遊べる「viviON GAMES」にて配信開始。道端のタンポポとなり光合成と細胞分裂で能力を強化、猫パンチ・ベビーカー・降ってくるサラリーマンなどの試練に耐えて綿毛で旅立つ。1 プレイ 30 分〜1 時間、買い切り 330 円（12-29 23:59 まで 297 円）。前場が拾い漏れていた 12-16 16:00 JST の発表を補完した。",
-          "【更新・スマホ】『異世界のんびり農家 ドリーミーライフ』（CTW／G123）＝12-17 に正式サービス開始。G123 公式ページがプレイ開始（Start）導線に切り替わり、4Gamer 作品ページも発売日 2026/12/17 を表示。ヒラク（CV：阿部敦）・ルー（CV：下地紫野）の撮り下ろしボイスを実装し、ダウンロード・会員登録不要のブラウザ配信で基本無料＋アイテム課金。",
-          "【更新・主机】『ロックマン デュアルオーバーライド』（カプコン）＝12-17 7:00 の「Rockman Anniversary Special」で 2027-04-23 発売決定・予約受付開始。最後の新ボス Sand Woman と Build Men を公開して新ボス 8 体が出そろい、『ロックマン 3』の Magnet Man が「Magnet Man R」で復帰、新キャラ Melo（伊瀬茉莉也）が登場。通常版 5,490 円／デジタルデラックス版 6,490 円。",
-          "【新規・主机】『ディスディスディスカッション』（ブシロード×フロントウイングラボ）＝12-16 に発売日 2027-01-28・マスターアップ・ED テーマ「青い風」（やないも。）を発表。Switch／PC（Steam・DMM GAMES・DLsite）同日 3,800 円、藤真拓哉がキャラクターデザイン・原画を担当。前場 19:00 場が取りこぼした 12-16 17:00 の発表を補完した。",
-          "【見送り・口径】『雨のちハレ女』（GAME FREAK）は配信日当日（12-17）だが、本場 10:15 JST 時点で公式サイトに配信開始告知がなく、App Store の公開日時は 17:00 JST 表示のため、正式サービス中への変更は次場に持ち越した。中資資本と判定したテスト開催案件 1 件（12-17 00:17）は社名・作品名とも記載せず口径外。『Bless You Again』（Gino、PC）・『PackStorm』（Goyoung Games、Steam）は国内勢の資本確認が取れず、アーケードアーカイブス／コンソールアーカイブス系の復刻 3 本（ラジカルラジアル・リッジレーサー2・猫侍）は不収録。",
-          "【漏収核查】4Gamer RSS（12-17 10:00 まで）・4Gamer トップ・gamebiz（12-17 09:45 まで）・ファミ通（12-17 朝）・AppBank・PR TIMES「スマホゲーム」タグを照合。IP 別に鬼滅の刃・呪術廻戦・ホロライブ・ブルーロック・ONE PIECE・BLEACH・ポケモン・名探偵プリキュアを確認し、鬼滅の刃は既収録の『血風剣戟モバイル』の CBT 募集開始が本場では未確認、他 IP に新作スマホなし。12-16 16:00 JST の『タンポポは耐える。』を漏収として補完した。",
-          "【期待榜】ファミ通の読者期待榜は 12-12 付（mostWanted asOf 2026-12-12）より新しい週刊ファミ通の一次集計が本場 10:15 JST 時点で確認できず据え置き。12-19 付は 12-17〜18 に公開見込み。",
-          "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で、住所・座標・officeKind・hqLat／hqLng は無変更。ブシロードの gameIds に『ディスディスディスカッション』を追加し、map の games はブシロード 1→2。全社を機械再計算してドリフト 0。ファービヨンドと無限オリーゲームズは extra／地図に未登録のため追加を見送った。geo-check 111 件・要確認 0。",
-          "【次場】12-17 夕方〜18 朝は『雨のちハレ女』の配信開始確認、12-18『Fate/EXTRA Record』体験版、12-19・20 ジャンプフェスタ 2027（『鬼滅の刃 血風剣戟モバイル』アニプレックスブース出展）、12-21『ポーカークイーンズ』配信、12-22『鳴潮』Ver.4.0。ファミ通 12-19 付期待榜と『ミクコレ Re:Merge』の動向を追う。"
         ]
       },
     ]
