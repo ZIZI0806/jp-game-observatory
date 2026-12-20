@@ -1,7 +1,7 @@
 /* ============================================================
  * 日本ゲーム観測台 / Japan Game Observatory
  * 数据文件 — 由每日自动巡检任务维护
- * 最后更新: 2026-12-16
+ * 最后更新: 2026-12-20
  *
  * 数据结构:
  *   meta    — 元信息与数据源清单
@@ -16,9 +16,9 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-19T19:10:00+08:00",
-    edition: "2026-12-19",
-    window: "2026-10-19 ~ 2026-12-19（滚动最近 2 个月）",
+    updatedAt: "2026-12-20T09:20:00+08:00",
+    edition: "2026-12-20",
+    window: "2026-10-20 ~ 2026-12-20（滚动最近 2 个月）",
     sources: [
       { name: "Famitsu (週刊ファミ通)", url: "https://www.famitsu.com/" },
       { name: "AppBank ゲーム", url: "https://www.appbank.net/category/game" },
@@ -4073,15 +4073,15 @@ window.OBSERVATORY = {
       companyJp: "株式会社集英社ゲームズ（開発：poncle）",
       bucket: "new",
       platformClass: "console",
-      announceDate: "2026-10-19（ジャンプフェスタ2027 出展決定・TGS2026 の試遊版を再出展）",
-      capturedAt: "2026-10-19",
+      announceDate: "2026-12-19（ジャンプフェスタ2027 ステージでパンダ・東堂葵のプレイアブル参戦を発表）",
+      capturedAt: "2026-12-20",
       title: { jp: "呪術廻戦 RUMBLE: SURVIVATON", cn: "咒术回战 RUMBLE: SURVIVATON", en: "Jujutsu Kaisen Rumble: Survivaton" },
       genre: "サバイバーズロワイヤル（Survivors Royale）",
       platforms: ["Nintendo Switch 2", "PlayStation 5", "Xbox Series X|S", "PC (Steam)"],
       release: "2027年（具体的な日付は未発表）",
       releasePrecision: "年",
       summary: "集英社游戏品牌「SHUEISHA GAMES」自营发行、由《吸血鬼幸存者》开发方 poncle 制作的《咒术回战》衍生「幸存者大逃杀」。玩家操作原作角色扫荡咒灵、在局内升级构筑，再与对手争夺最后席位；每 100 分可发动一次「规则追加」干扰对手，等级提升时还能把其他角色的普通攻击并入自己的构筑，形成所谓「协动构筑」。上线规模为最多 8 人线上对战＋单人模式。2026 年 6 月 9 日 Nintendo Direct 首次公开，原定 2026 年内发售，本轮确认延期至 2027 年。",
-      highlight: "【2026-10-19 JF2027 出展】集英社ゲームズが 12-19／20 開催のジャンプフェスタ2027（幕張メッセ）への出展を発表し、TGS2026 で好評だった試遊版を会場で再出展する。　【TGS2026 9/17】集英社ゲームズ 展位（5 号馆 05-C10）开幕日起提供全球首次公开试玩，8 名 Boss 全部可打；比赛画面在展台屏幕直播并配电竞解说，登记愿望单或试玩可获像素贴纸与纸扇套装。　用「规则追加」把 PVP 干扰做成每 100 分一次的关键抉择；延期到 2027 年后，靠「全球首次可玩」对冲负面观感。",
+      highlight: "【2026-12-19 JF2027 ステージ】パンダと東堂葵のプレイアブル参戦が決定し、キャラクター紹介トレーラーを公開。パンダは基礎攻撃「Knuckle Breaker」と必殺「Gorilla Mode」、東堂葵は基礎「武術」と必殺「Boogie Woogie」を持ち、発売時点から使用可能（12-19・20 の会場試遊版では未実装）。　【2026-10-19 JF2027 出展】集英社ゲームズが 12-19／20 開催のジャンプフェスタ2027（幕張メッセ）への出展を発表し、TGS2026 で好評だった試遊版を会場で再出展する。　【TGS2026 9/17】集英社ゲームズ 展位（5 号馆 05-C10）开幕日起提供全球首次公开试玩，8 名 Boss 全部可打；比赛画面在展台屏幕直播并配电竞解说，登记愿望单或试玩可获像素贴纸与纸扇套装。　用「规则追加」把 PVP 干扰做成每 100 分一次的关键抉择；延期到 2027 年后，靠「全球首次可玩」对冲负面观感。",
       console: {
         status: "2027年発売予定（具体的な日付は未発表）。2026 年内予定から延期が発表された",
         os: ["Nintendo Switch 2", "PlayStation 5", "Xbox Series X|S", "PC（Steam）"],
@@ -4098,7 +4098,8 @@ window.OBSERVATORY = {
           "100 ポイントごとに発動する「ルール追加」で相手の勢いを削ぐ",
           "レベルアップ時に他キャラクターの通常攻撃を自分のビルドへ組み込める「協力ビルド」",
           "ピクセルアートで描かれた 8 体のボス（禅院直哉・羂索・吉野順平・漏瑚・真人・裏梅・エソ・伏黒甚爾）",
-          "ソロプレイモードを収録し、一人で攻略することも可能"
+          "ソロプレイモードを収録し、一人で攻略することも可能",
+          "パンダ（基礎攻撃「Knuckle Breaker」／必殺「Gorilla Mode」）と東堂葵（基礎「武術」／必殺「Boogie Woogie」）のプレイアブル参戦が決定。発売時点から使用可能"
         ],
         synopsis: "プレイヤーは『呪術廻戦』のキャラクターとなって呪霊の大群と rival を同時に相手取り、なぎ倒しながら強くなって最後まで生き残ることを目指す。原作の「死滅回游」と呪術高専をモチーフに、Vampire Survivors の手触りをそのまま持ち込んだ設計で、試合中に自分だけの攻撃ビルドを組み上げる点が中心にある。",
         ipSource: "『呪術廻戦』（芥見下々／集英社）。原作は全世界累計発行部数 1 億 5,000 万部以上",
@@ -4108,20 +4109,25 @@ window.OBSERVATORY = {
         { source: "Wasabi POP（集英社ゲームズのジャンプフェスタ2027 出展発表／4Gamer 報道の整理）", url: "https://wasabipop.com/article/shueisha-games-jump-festa-2027-hoshin-engi-jujutsu-kaisen" },
         { source: "Holiday Travel（延期発表と TGS2026 試遊の詳細・公式発表ベース）", url: "https://haveagood-holiday.com/en/articles/jujutsu-kaisen-rumble-survivaton-delayed-2027" },
         { source: "Wasabi POP（延期の経緯と第 2 弾トレーラー解説）", url: "https://wasabipop.com/article/jujutsu-kaisen-rumble-survivaton-delayed-2027-tgs-playtest" },
-        { source: "Shorty News（延期報道・プラットフォーム情報）", url: "https://shorty-news.com/tech/jujutsu-kaisen-rumble-delay" }
+        { source: "Shorty News（延期報道・プラットフォーム情報）", url: "https://shorty-news.com/tech/jujutsu-kaisen-rumble-delay" },
+        { source: "Anime News Network（2026-12-19・JF2027 ステージ：パンダ・東堂葵の参戦発表）", url: "https://www.animenewsnetwork.com/news/2026-12-19/jujutsu-kaisen-rumble-survivaton-game-reveals-playable-characters-panda-aoi-todo/.244995" },
+        { source: "AnimeNewsWire（2026-12-19・パンダと東堂葵が発売時点から参戦）", url: "https://animenewswire.com/news/jujutsu-kaisen-rumble-survivaton-panda-and-todo-join-at-launch" },
+        { source: "GoNintendo（2026-12-19・パンダ／東堂葵のトレーラー公開）", url: "https://www.gonintendo.com/contents/68398-panda-aoi-todo-revealed-for-jujutsu-kaisen-rumble-survivaton" }
       ],
       videos: [
         { label: "公式サイト（第 2 弾トレーラーと TGS2026 試遊情報）", platform: "官方站", url: "https://jjkrsurvivaton.shueisha-games.com/" },
-        { label: "公式 X（@JJKRS_JP・公式発表に明記）", platform: "X", url: "https://x.com/JJKRS_JP" }
+        { label: "公式 X（@JJKRS_JP・公式発表に明記）", platform: "X", url: "https://x.com/JJKRS_JP" },
+        { label: "パンダ・東堂葵 参戦発表トレーラー", platform: "YouTube", url: "https://youtu.be/6L7bFgqamOE" }
       ],
       hype: {
-        score: 76,
+        score: 80,
         signals: [
           "原作は全世界累計 1 億 5,000 万部以上、TV アニメ第 3 期「死滅回游」も進行中で IP の勢いが高い",
           "『Vampire Survivors』の開発元 poncle が手がけることで、ローグライト既存層からの関心が大きい",
           "TGS2026（9月17〜21日）で世界初の一般試遊を実施し、8 体のボスすべてを体験できる",
           "ファミ通読者期待榜に名前が出るシリーズだが、今回の延期で 2027 年に持ち越しとなった",
-          "TGS2026 の集英社ゲームズ展台で世界初の一般試遊を実施し、会場では試合を大型スクリーンで実況する構成が組まれている"
+          "TGS2026 の集英社ゲームズ展台で世界初の一般試遊を実施し、会場では試合を大型スクリーンで実況する構成が組まれている",
+          "2026-12-19 の JF2027 ステージでパンダと東堂葵の参戦を発表。発売時点からの使用可能で、同時にトレーラーも公開された"
         ]
       },
       tags: ["新作発表", "延期", "IP授权", "ローグライト", "TGS2026", "集英社ゲームズ"]
@@ -7159,8 +7165,8 @@ window.OBSERVATORY = {
       companyJp: "株式会社集英社ゲームズ（開発：LASTWONDER）",
       bucket: "new",
       platformClass: "console",
-      announceDate: "2026-10-19（ジャンプフェスタ2027 出展決定・世界初の一般試遊を実施）",
-      capturedAt: "2026-10-19",
+      announceDate: "2026-12-19（ジャンプフェスタ2027 特設ステージで第 2 弾トレーラー公開・新ボス／声優発表、世界初の一般試遊を実施）",
+      capturedAt: "2026-12-20",
       title: {
         jp: "HOSHiN ENGi Re:surrection（封神演義 Re:surrection）",
         cn: "封神演义 Re:surrection",
@@ -7171,7 +7177,7 @@ window.OBSERVATORY = {
       release: "2027年",
       releasePrecision: "年",
       summary: "集英社のゲームパブリッシングブランド「集英社ゲームズ」と、コンシューマー向けを中心に企画・開発を行う LASTWONDER が組んだ『封神演義』の新作ゲーム。藤崎竜の原作漫画（集英社『週刊少年ジャンプ』1996〜2000 年連載、全 23 巻、累計 2,200 万部）の完結後を舞台に、原作者が自らデザインした新主人公トウシン（Toshin）を操るローグライト・アクション。戦闘は原作の宝貝（パオペ）を主軸に据え、メイン枠が攻撃性能を、サブ枠が戦況の流れを変える二枠カスタマイズで、強化を進めると組み合わせから進化攻撃が解放される。霊獣チュエチュエ童子は地上で自動的にトウシンを援護し、騎乗すると空中機動と敵の死角への奇襲が可能になる。ダンジョンは挑戦ごとに構造が変わる分岐型で、経路と報酬が事前に提示され、道中で集めた素材は拠点へ持ち帰って恒久強化に充てられる。太公望・四不象・楊戩・哪吒・黄天化 ら原作キャラクターも登場し、交流と手合わせを通じて戦闘支援が解放される。対応機種は Nintendo Switch 2／PlayStation 5／PC（Steam）、2027 年発売予定。",
-      highlight: "【2026-10-19 JF2027 世界初試遊】集英社ゲームズが 12-19／20 開催のジャンプフェスタ2027（幕張メッセ）への出展を発表し、本作を世界で初めて一般プレイできる試遊台を用意する。　【2026-09-26 全 204 話無料公開】原作漫画 30 周年企画の一環として、藤崎竜『封神演義』全 23 巻・全 204 話が 2026-09-26 から 2027-04-23 まで無料公開された（少年ジャンプ＋・ゼブラック・ヤングジャンプ＋）。ゲーム本編は Nintendo Switch 2／PlayStation 5／Steam 向けに 2027 年発売予定のまま。　発表の起点は 2026-09-09 の Nintendo Direct で、対応機種 3 種と原作者 藤崎竜 がデザインする新主人公トウシンが告知されている。集英社ゲームズにとっては『UN:Me』に続く 2 本目の大型 IP タイトルで、TGS2026（5 号館 05-C10）でも両作を出展していた。過去 20 年で家庭用ゲーム化がなかった IP の復活となる。",
+      highlight: "【2026-12-19 JF2027 第2弾トレーラー】集英社ゲームズと LASTWONDER が 12-19 16:15 のジャンプフェスタ2027 特設ステージで第 2 弾トレーラーを公開し、桃辰＝戸谷菊之介、朱雀童子＝伊瀬結陸、新ボス「龍王」＝中屋和宏（藤崎竜 描き下ろし）を発表した。会場では世界初の一般試遊を実施し、申公豹との戦いを遊べる。　【2026-10-19 JF2027 世界初試遊】集英社ゲームズが 12-19／20 開催のジャンプフェスタ2027（幕張メッセ）への出展を発表し、本作を世界で初めて一般プレイできる試遊台を用意する。　【2026-09-26 全 204 話無料公開】原作漫画 30 周年企画の一環として、藤崎竜『封神演義』全 23 巻・全 204 話が 2026-09-26 から 2027-04-23 まで無料公開された（少年ジャンプ＋・ゼブラック・ヤングジャンプ＋）。ゲーム本編は Nintendo Switch 2／PlayStation 5／Steam 向けに 2027 年発売予定のまま。　発表の起点は 2026-09-09 の Nintendo Direct で、対応機種 3 種と原作者 藤崎竜 がデザインする新主人公トウシンが告知されている。集英社ゲームズにとっては『UN:Me』に続く 2 本目の大型 IP タイトルで、TGS2026（5 号館 05-C10）でも両作を出展していた。過去 20 年で家庭用ゲーム化がなかった IP の復活となる。",
       console: {
         status: "2027年発売予定（Nintendo Switch 2／PlayStation 5／PC）",
         os: ["Nintendo Switch 2", "PlayStation 5", "Windows（Steam）"],
@@ -7194,7 +7200,7 @@ window.OBSERVATORY = {
         synopsis: "原作漫画の最終話より後の世界。一度は平和を取り戻したはずの地に新たな脅威が牙を剥く。師父 太公望 の命を受け、弟子のトウシンと相棒の霊獣チュエチュエ童子が、数多の宝貝を手に再び旅立つ。神仙・妖魔・人間が入り乱れる古代中国を思わせる世界で、仙人や妖怪が支配するダンジョンを踏破していく。",
         ipSource: "藤崎竜『封神演義』（集英社『週刊少年ジャンプ』1996〜2000 年連載、全 23 巻、累計 2,200 万部）。原作は中国明代の神怪小説『封神演義（封神榜）』を下敷きにした作品で、アニメ化 2 作・舞台化 2 作が制作されている",
         series: "『封神演義』のゲーム化は、2018 年版アニメを原作としたスマートフォン向け『覇穹 封神演義 〜仙界クロニクル〜』（2019-01 配信、サービス終了）以来。家庭用ゲーム機向けの新作はこれが初となる。集英社ゲームズは『UN:Me』『呪術廻戦 RUMBLE: SURVIVATON』に続く出展作として本作を擁し、TGS2026 に 2 作を体験出展した",
-        cast: "未発表（原作キャラクターの 太公望・四不象・楊戩・哪吒・黄天化 が登場することのみ告知されている）"
+        cast: "桃辰＝戸谷菊之介／朱雀童子＝伊瀬結陸／新ボス「龍王」＝中屋和宏（2026-12-19 のジャンプフェスタ2027 特設ステージで発表）",
       },
       news: [
         { source: "Wasabi POP（集英社ゲームズのジャンプフェスタ2027 出展発表／4Gamer 報道の整理）", url: "https://wasabipop.com/article/shueisha-games-jump-festa-2027-hoshin-engi-jujutsu-kaisen" },
@@ -7203,20 +7209,24 @@ window.OBSERVATORY = {
         { source: "FinalBoss.io（ループ構造・宝貝の二枠システム・未発表項目の整理）", url: "https://finalboss.io/hoshin-engi-re-surrection-turns-its-manga-afterstory-into-roguelite-runs" },
         { source: "Thisisgame SEA（Steam ストア情報・対応機種・発売時期）", url: "https://thisisgamesea.com/game/hoshin-engi-resurrection-action-roguelite-pc-2027" },
         { source: "Seasonal Anime News（シリーズのメディア展開史とスマホ版からの復帰）", url: "https://news.seasonalanime.com/shueisha-games-reveals-hoshin-engi-roguelite-game-55827b" },
-        { source: "GameTrader.SG（30 周年企画の全 204 話無料公開の報道・本作の位置づけ）", url: "https://www.gametrader.sg/blog/tag/fujisaki-ryu" }
+        { source: "GameTrader.SG（30 周年企画の全 204 話無料公開の報道・本作の位置づけ）", url: "https://www.gametrader.sg/blog/tag/fujisaki-ryu" },
+        { source: "Anime News Network（2026-12-19・JF2027 特設ステージ：第 2 弾トレーラーと新キャラクター・声優発表）", url: "https://www.animenewsnetwork.com/news/2026-12-19/shueisha-games-streams-2nd-trailer-for-hoshin-engi-re-surrection-game/.245006" },
+        { source: "AnimeNewsWire（2026-12-19・第 2 弾トレーラー／主人公と龍王の公開）", url: "https://animenewswire.com/news/hoshin-engi-resurrection-trailer-2-names-its-hero-and-dragon-king" }
       ],
       videos: [
         { label: "Nintendo Direct 初公開映像（Anime News Network の発表記事に掲載）", platform: "媒体", url: "https://www.animenewsnetwork.com/news/2026-09-09/shueisha-games-reveals-hoshin-engi-roguelite-game/.241588" },
         { label: "公式プレスリリース（スクリーンショット・対応機種・言語対応の一覧）", platform: "官方", url: "https://animenewsnetwork.com/press-release/2026-09-09/hoshin-engi-re-surrection-turns-shonen-jump-epic-into-hand-drawn-roguelite-coming-in-2027/.241585" },
-        { label: "FinalBoss.io の発表整理（ビルド構成の考え方と未公表項目）", platform: "媒体", url: "https://finalboss.io/hoshin-engi-re-surrection-turns-its-manga-afterstory-into-roguelite-runs" }
+        { label: "FinalBoss.io の発表整理（ビルド構成の考え方と未公表項目）", platform: "媒体", url: "https://finalboss.io/hoshin-engi-re-surrection-turns-its-manga-afterstory-into-roguelite-runs" },
+        { label: "第 2 弾トレーラー（JF2027 公開・YouTube）", platform: "YouTube", url: "https://www.youtube.com/watch?v=-GR8c9utoQM" }
       ],
       hype: {
-        score: 63,
+        score: 68,
         signals: [
           "原作は週刊少年ジャンプで 1996〜2000 年に連載され累計 2,200 万部。アニメ 2 作・舞台 2 作を経た知名度の高い IP",
           "Nintendo Direct 枠内での発表で、北米・欧州の主要ゲームメディアが同日に一斉報導した",
           "原作者 藤崎竜 が新主人公と霊獣をデザインし監修する体制が明示され、原作ファンの関心を集めている",
-          "家庭用ゲーム化は 20 年以上なく、2019 年のスマホ版以来の新作という希少性がある一方、発売は 2027 年で時期・価格は未発表"
+          "家庭用ゲーム化は 20 年以上なく、2019 年のスマホ版以来の新作という希少性がある一方、発売は 2027 年で時期・価格は未発表",
+          "2026-12-19 の JF2027 特設ステージで第 2 弾トレーラーと新ボス「龍王」・声優 3 名を発表し、会場で世界初の一般試遊を実施した"
         ]
       },
       tags: ["主机", "ローグライト", "IP授权", "集英社ゲームズ", "Nintendo Direct", "新作発表"]
@@ -11202,7 +11212,7 @@ window.OBSERVATORY = {
       id: "umawalk",
       company: "Switch Media",
       companyJp: "合同会社スイッチメディア",
-      bucket: "new",
+      bucket: "update",
       platformClass: "mobile",
       announceDate: "2026-10-19（配信開始）",
       capturedAt: "2026-10-20",
@@ -11384,7 +11394,7 @@ window.OBSERVATORY = {
       id: "umeshiwa-365",
       company: "SNAPLACE",
       companyJp: "合同会社SNAPLACE",
-      bucket: "new",
+      bucket: "update",
       platformClass: "mobile",
       announceDate: "2026-10-20（配信開始の告知）",
       capturedAt: "2026-10-20",
@@ -20702,6 +20712,105 @@ window.OBSERVATORY = {
         "個人開発",
         "配信予定"
       ]
+    },
+    {
+      id: "sakamoto-days-pocket",
+      company: "PIED PIXELS",
+      companyJp: "PIED PIXELS Inc.（韓国・ソウル／開発：QUEST SEVEN studio）",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-19（ジャンプフェスタ2027 で発表・Android で事前登録受付開始）",
+      capturedAt: "2026-12-20",
+      title: {
+        jp: "SAKAMOTO DAYS POCKET（サカポケ）",
+        cn: "SAKAMOTO DAYS POCKET（サカポケ／官方简中未公布）",
+        en: "Sakamoto Days Pocket"
+      },
+      genre: "チーム編成バトル（基本無料＋アイテム課金）",
+      platforms: [
+        "Android"
+      ],
+      release: "未発表（配信時期は未公表）",
+      releasePrecision: "未発表",
+      summary: "韩国首尔 PIED PIXELS 于 2026-12-19 在 Jump Festa 2027 公开 TV 动画《SAKAMOTO DAYS》题材新作手游《SAKAMOTO DAYS POCKET》（サカポケ），同日在日本 Google Play 开放 Android 事前登录，配信时间与 iOS 版尚未公布。玩家以坂本太郎、朝仓シン等动画角色组队，靠简单按键释放各角色的个性技能与必杀技对抗成群敌人，也能把坂本这边的对手角色编入队伍。收录可重温动画名场面与战斗的「アニメストーリー」、Boss 模式与 PvP 模式，并同时支持竖屏与横屏。事前登录按 5 万～30 万人分档发放钻石、SR 陸少糖与最终档的 SSR 可选角色选择券。",
+      highlight: "【12-19 JF2027 発表・事前登録開始】PIED PIXELS が TV アニメ『SAKAMOTO DAYS』を原作とするスマホゲーム『SAKAMOTO DAYS POCKET』（サカポケ）を発表し、Google Play（Android・日本）で事前登録を開始した。　坂本太郎・朝倉シンらを編成するチームバトルで、キャラクターごとの必殺技、アニメの名場面を追体験する「アニメストーリー」、ボスモード、PvP モードを収録。縦持ち・横持ちの両方に対応し、事前登録 30 万人で「SSR 選抜キャラ選択チケット I」を配布する。開発・配信は韓国・ソウルの PIED PIXELS（開発：QUEST SEVEN studio）。",
+      mobile: {
+        status: "事前登録受付中（Android）",
+        os: [
+          "Android"
+        ],
+        monetization: "基本プレイ無料（アイテム課金・ガチャあり）",
+        preReg: {
+          open: true,
+          since: "2026-12-19",
+          reward: "5 万人＝ダイヤ 500、10 万人＝ダイヤ 1,000、15 万人＝ダイヤ 1,500、20 万人＝SR 陸少糖、25 万人＝ダイヤ 3,000、30 万人（FINAL）＝SSR 選抜キャラ選択チケット I。13 歳未満は応募不可、報酬は正式サービス開始後に付与"
+        },
+        developer: "PIED PIXELS Inc.（韓国・ソウル）／開発：QUEST SEVEN studio",
+        publisher: "PIED PIXELS Inc.",
+        region: "日本（日本語。2026-12-19 時点の事前登録は Android／Google Play のみ）",
+        distribution: "Google Play（事前登録受付中）。App Store は未発表",
+        payment: [
+          "基本プレイ無料＋アイテム課金（ガチャ）"
+        ],
+        ipSource: "鈴木祐斗『SAKAMOTO DAYS』（集英社「週刊少年ジャンプ」連載）を原作とする TV アニメ。©Pied Pixels Inc. developed by QUEST SEVEN studio. ©鈴木祐斗／集英社・SAKAMOTO DAYS製作委員会",
+        series: "TV アニメ『SAKAMOTO DAYS』を題材とするスマートフォンゲーム。同 IP では Rudel の『SAKAMOTO DAYS Mission: Rogue Dawn』（12-09 発表）も進行中",
+        features: [
+          "坂本太郎・朝倉シンら TV アニメのキャラクターを編成し、敵の大群に挑むチームバトル",
+          "キャラクターごとの個性スキルと必殺技をボタン操作で発動",
+          "TV アニメの名場面とバトルを追体験する「アニメストーリー」",
+          "ボスモードと PvP モードを収録",
+          "縦持ち・横持ちの両方に対応",
+          "坂本の仲間だけでなく、敵側のキャラクターも編成に加えられる"
+        ],
+        synopsis: "かつて最強と恐れられた殺し屋・坂本太郎は、妻と娘のために店を構え、第 2 の人生を歩んでいた。しかし本人に懸けられた懸賞金を狙う殺し屋たちが次々と押し寄せる。テレビアニメ『SAKAMOTO DAYS』の世界観を、スマートフォンでチームバトルとして追体験する作品。",
+        cast: "公式発表なし（声優の記載は公式サイト・Google Play に未掲載）",
+        caution: "開発・配信は韓国・ソウルの PIED PIXELS Inc.（開発：QUEST SEVEN studio。©Pied Pixels Inc.）。中資紅線には該当しないが、日本企業が開発・配信する作品ではないため、収録可否はユーザー裁定の余地がある（国内アニメ IP のライセンス作品として、12-15 の Com2uS『桃源暗鬼 Crimson Inferno』と同じ扱いで収録した）。配信時期・価格は未発表。2026-12-19 時点の事前登録は Android（Google Play）のみで、iOS 版の案内はない。GamingOnPhone は日本限定の見通しと報じたが、公式サイトに地域・言語の明示は確認できておらず、ANN は世界同時展開と報道してソース間で食い違う。"
+      },
+      news: [
+        {
+          source: "公式X（@sakapoke_jp・2026-12-19 事前登録開始の告知／事前登録キャンペーンでガチャ 20 連分のダイヤと SR 陸少糖）",
+          url: "https://x.com/sakapoke_jp"
+        },
+        {
+          source: "Google Play（SAKAMOTO DAYS POCKET 事前登録ページ・開発者情報）",
+          url: "https://play.google.com/store/apps/details?id=com.piedpixels.skp"
+        },
+        {
+          source: "公式サイト（SAKAMOTO DAYS POCKET 事前登録受付中）",
+          url: "https://sakapoke.jp/"
+        },
+        {
+          source: "GamingOnPhone（2026-12-19・Android で事前登録開始／アニメストーリー・ボス・PvP・縦横対応・日本限定の見通し）",
+          url: "https://gamingonphone.com/news/sakamoto-days-pocket-opens-pre-registration-in-japan-to-reveal-animes-hitmen-and-chaotic-battles-to-mobile"
+        }
+      ],
+      videos: [
+        {
+          label: "公式サイト（事前登録受付中・PV 映像）",
+          platform: "官方站",
+          url: "https://sakapoke.jp/"
+        },
+        {
+          label: "Google Play ストアページ（スクリーンショット・事前登録）",
+          platform: "Google Play",
+          url: "https://play.google.com/store/apps/details?id=com.piedpixels.skp"
+        },
+        {
+          label: "公式X（@sakapoke_jp）",
+          platform: "X",
+          url: "https://x.com/sakapoke_jp"
+        }
+      ],
+      hype: {
+        score: 58,
+        signals: [
+          "TV アニメ『SAKAMOTO DAYS』は『週刊少年ジャンプ』連載のヒット作で、2026 年にはアニメ第 2 期も放送された集英社の主要 IP",
+          "ジャンプフェスタ 2027 初日に発表され、公式 X の告知と海外ゲームメディアが同日に反応",
+          "事前登録は 5 万〜30 万人の段階報酬で、最終報酬に SSR 選抜キャラ選択チケットを用意",
+          "開発・配信は韓国の PIED PIXELS で、配信時期と iOS 版は未発表。国内大手メディアの一次報道は本場時点で未確認"
+        ]
+      },
+      tags: ["新作発表", "手游", "アニメIP", "SAKAMOTO DAYS", "事前登録受付中"]
     }
   ],
   /* ---------------------------------------------------------
@@ -20856,20 +20965,20 @@ window.OBSERVATORY = {
    * D. 期待榜 — Famitsu 读者期待榜（2026-09-13 发表）
    * ------------------------------------------------------- */
   mostWanted: {
-    asOf: "2026-12-12",
-    source: "Famitsu 週刊ファミ通 読者期待榜（12-12 付）",
-    url: "https://www.gonintendo.com/contents/68168-famitsu-most-wanted-games-for-dec-12th-2026",
+    asOf: "2026-12-19",
+    source: "Famitsu 週刊ファミ通 読者期待榜（12-19 付）",
+    url: "https://www.gonintendo.com/contents/68402-famitsu-most-wanted-games-for-dec-19th-2026",
     list: [
-      { rank: 1, title: "Pokemon Winds / Waves", platform: "NS2", votes: 588 },
-      { rank: 2, title: "Persona 6", platform: "PS5", votes: 440 },
-      { rank: 3, title: "Final Fantasy 7 Revelation", platform: "PS5", votes: 398 },
-      { rank: 4, title: "Persona 4 Revival", platform: "PS5", votes: 392 },
-      { rank: 5, title: "Metroid Ravenous", platform: "NS2", votes: 260 },
-      { rank: 6, title: "Xenoblade Genesis", platform: "NS2", votes: 239 },
-      { rank: 7, title: "Kirby and the World Beyond", platform: "NS2", votes: 186 },
-      { rank: 8, title: "Resident Evil Veronica", platform: "マルチ", votes: 180 },
-      { rank: 9, title: "Persona 6", platform: "NS2", votes: 154 },
-      { rank: 10, title: "Romancing Saga 3: Destinies United", platform: "—", votes: 138 }
+      { rank: 1, title: "Pokemon Winds / Waves", platform: "NS2", votes: 636 },
+      { rank: 2, title: "Persona 6", platform: "PS5", votes: 469 },
+      { rank: 3, title: "Persona 4 Revival", platform: "PS5", votes: 403 },
+      { rank: 4, title: "Final Fantasy 7 Revelation", platform: "PS5", votes: 382 },
+      { rank: 5, title: "Kirby and the World Beyond", platform: "NS2", votes: 254 },
+      { rank: 6, title: "Metroid Ravenous", platform: "NS2", votes: 249 },
+      { rank: 7, title: "Xenoblade Genesis", platform: "NS2", votes: 233 },
+      { rank: 8, title: "Persona 6", platform: "NS2", votes: 164 },
+      { rank: 9, title: "Stranger Than Heaven", platform: "—", votes: 140 },
+      { rank: 10, title: "Kingdom Hearts IV", platform: "—", votes: 138 }
     ]
   },
 
@@ -20915,8 +21024,23 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    headline: "12-19 夜の部：Jump Festa 2027 初日、日方主導の新作スマホ発表は確認できず。個人開発スタジオ STUDIO INARI の和風ホラー『晩夏 / BANKA』（12-25 iOS／Android・29言語）を漏収補完（update 1）し、条目 336 → 337。",
+    headline: "12-20 朝の部：JF2027 初日、『SAKAMOTO DAYS POCKET』（韓国 PIED PIXELS 開発）発表・事前登録開始で新規 1。集英社ゲームズ『封神演義』『呪術廻戦 RUMBLE』のステージ情報で update 2。条目 337 → 338。",
     history: [
+      {
+        at: "2026-12-20 09:00",
+        scene: "定時巡検（12-20 朝の部・実実行 09:20）",
+        items: [
+          "【結論】増分区間＝12-19 19:13（前場コミット 68bd004）〜12-20 09:20（日本時間 20:13〜10:20）。Jump Festa 2027 初日の夕方〜2日目前の朝。条目 337 → 338（新規 1・更新 2）。",
+          "【新規・スマホ】『SAKAMOTO DAYS POCKET（サカポケ）』（PIED PIXELS＝韓国・ソウル／開発：QUEST SEVEN studio）＝12-19 のジャンプフェスタ 2027 で発表され、日本語の Google Play で Android の事前登録を開始した。TV アニメ『SAKAMOTO DAYS』（鈴木祐斗／集英社）を原作に、坂本太郎・朝倉シンらを編成して敵の大群と戦うチームバトル。キャラクターごとの必殺技、アニメの名場面を追体験する「アニメストーリー」、ボスモード、PvP モードを収録し、縦持ち・横持ちの両方に対応する。事前登録は 5 万〜30 万人の段階報酬（ダイヤ 500／1,000／1,500／SR 陸少糖／3,000／FINAL で SSR 選抜キャラ選択チケット I）。配信時期・価格は未発表、iOS 版の案内はない。中資紅線には該当しないが日本企業の自社作ではないため caution に明記し、収録可否はユーザー裁定の余地がある（12-15 の Com2uS『桃源暗鬼』と同じ扱い）。",
+          "【更新・コンソール】『HOSHiN ENGi Re:surrection（封神演義 Re:surrection）』（集英社ゲームズ／開発 LASTWONDER）＝12-19 16:15 の JF2027 特設ステージで第 2 弾トレーラーを公開。桃辰＝戸谷菊之介、朱雀童子＝伊瀬結陸、新ボス「龍王」＝中屋和宏（藤崎竜 描き下ろし）の 3 名を発表した。会場では世界初の一般試遊を実施し、申公豹との戦いを遊べる。2027 年発売（Switch 2／PS5／Steam）。",
+          "【更新・コンソール】『呪術廻戦 RUMBLE: SURVIVATON』（集英社ゲームズ／開発 poncle）＝12-19 の JF2027 ステージでパンダと東堂葵のプレイアブル参戦を発表し、キャラクター紹介トレーラーを公開。パンダは基礎攻撃「Knuckle Breaker」と必殺「Gorilla Mode」、東堂葵は基礎「武術」と必殺「Boogie Woogie」を持ち、発売時点から使用可能（会場試遊版では未実装）。2027 年発売。",
+          "【見送り・口径】12-19 の夕方〜12-20 朝、日方主導の新規スマホ発表は上記 1 件のみ。中資案件 2 件（既裁定の中資製スマホの世界展開 1 件＝JF2027 で正式発表、上海拠点スタジオの新作カード RPG 1 件）は資本帰属どおり対象外とし、社名・作品名は記載しない。在営作品のアップデート・セール・グッズ・アニメ／TCG の新情報（NARUTO の新カードゲーム等）は条目化せず。『鬼滅の刃 血風剣戟モバイル』の JF2027 スーパーステージは 12-20 14:40〜15:10 で本場時点は未実施。",
+          "【漏収核查】4Gamer トップ・gamebiz トップ・ファミ通トップ・AppBank 12-19 分を照合し、IP 別に呪術廻戦・SAKAMOTO DAYS・NARUTO・封神演義・鬼滅の刃・チェンソーマン・幽☆遊☆白書を確認。新規の日方スマホは SAKAMOTO DAYS POCKET のみ。『チェンソーマン デビルクラッシュ』は初出 06-19 で窓外の従来裁定を維持。",
+          "【期待榜】週刊ファミ通 12-19 付の読者期待榜を GoNintendo 経由で確認し mostWanted を更新（1 位『Pokémon Winds / Waves』636 票、2 位『Persona 6』PS5 469、3 位『Persona 4 Revival』403、4 位『FF7 Revelation』382、5 位『Kirby and the World Beyond』254、6 位『Metroid Ravenous』249、7 位『Xenoblade Genesis』233、8 位『Persona 6』NS2 164、9 位『Stranger Than Heaven』140、10 位『Kingdom Hearts IV』138）。",
+          "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で不変、map.js は meta.asOf を 2026-12-20 に更新（新規会社なし・新規条目は既存社の PIED PIXELS ではなく map 対象外のため games カウントの変動なし）。geo-check 111 件・要確認 0。",
+          "【次場】12-20 ジャンプフェスタ 2027 2日目（『鬼滅の刃 血風剣戟モバイル』スーパーステージ 14:40〜15:10、集英社ゲームズ『封神演義』『呪術廻戦 RUMBLE』試遊 2日目）、12-21『ポーカークイーンズ』配信、12-22『鳴潮』Ver.4.0、12-25『晩夏 / BANKA』配信。"
+        ]
+      },
       {
         at: "2026-12-19 19:00",
         scene: "定時巡検（12-19 夜の部・実実行 19:10）",
@@ -20930,20 +21054,6 @@ window.OBSERVATORY = {
           "【次場】12-20 ジャンプフェスタ 2027 2日目（『鬼滅の刃 血風剣戟モバイル』スーパーステージ、『呪術廻戦 RUMBLE: SURVIVATON』試遊、『幽☆遊☆白書 頂上武術会』会場特典 2日目）、12-21『ポーカークイーンズ』配信、12-22『鳴潮』Ver.4.0、12-25『晩夏 / BANKA』配信。"
         ]
       },
-      {
-        at: "2026-12-19 09:00",
-        scene: "定時巡検（12-19 朝の部・実実行 09:20）",
-        items: [
-          "【結論】増分区間＝12-18 19:10（前場コミット a92814a 19:07）〜12-19 09:20（日本時間 12-18 20:10〜12-19 10:20）。条目 335 → 336（新規 1・更新 1）。新規・更新とも純スマホ 1 本ずつで、年末進行の朝の部としては新作スマホの発表が 1 件出た。",
-          "【新規・スマホ】『幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-』（株式会社AKLAS LABO）＝12-18 19:00 に作品初公開・App Store／Google Play で事前登録開始。TV アニメ『幽☆遊☆白書』を題材にした最大 5 人の前衛／後衛編成バトル RPG で、SP 必殺技カットイン、ベース装備＋「妖錬カード」による装備生成、描き下ろしイラストを収録。事前登録報酬は 3 万〜15 万人の段階制（霊照石・11 連ガチャ券・★3 浦飯幽助、20 万人は COMING SOON）。12-19・20 のジャンプフェスタ 2027 会場でオリジナルステッカー全 4 種を配布。配信時期は未発表、配信元 AKLAS LABO は 2026-07-15 設立・資本金 100 万円（東京都港区六本木）、開発担当は未公表。",
-          "【更新・スマホ】『リリコレ - Release of Recollection - ～失われた女神の力を求めて～』（EXNOA／DMM GAMES）＝12-17 17:00 に事前登録サイトを公開して事前登録を開始（前場・前々場で未反映だった分を補完）。毎日最大 10 回の事前登録ガチャ、条件達成でジュエル最大 9,400 個、主題歌は KOTOKO「Iris〜アイリス〜」、メインストーリーは作家 FUNA 書き下ろし。対応は PC（ブラウザ／DMM GAMES PLAYER）とスマホ（DMM GAMES STORE／GAMES STORE）。配信時期は未発表のまま。",
-          "【見送り・口径】『チェンソーマン デビルクラッシュ』（GOODROID／サイバーエージェント子会社）は 12-18 20:00 の特番で初情報と世界同時事前登録を開始したが、作品の初出は 2026-06-19（MAPPA 15 周年発表）で観測窓外のため新規条目としない（従来の裁定を維持）。『Summer Pockets Sunnyside Stories』（既収録・12-18 発売）、PC 小規模作『UNIZONE City Race』『Dig In』『Summit's Wrong』、パチスロアプリ、在営作品のアップデートは条目化なし。中資資本案件は社名・作品名とも記載しない。",
-          "【漏収核查】4Gamer（12-18 20:00〜12-19 朝）・gamebiz・AppBank 12-18/19・ファミ通・PR TIMES「スマホゲーム」タグを照合。IP 別に鬼滅の刃・呪術廻戦・ONE PIECE・ハイキュー!!・ブルーロック・東京リベンジャーズ・チェンソーマン・幽☆遊☆白書を確認し、幽☆遊☆白書の新作スマホを新規収録。ジャンプフェスタ 2027 は 12-19 開幕で、本場時点は開場前。",
-          "【期待榜】週刊ファミ通 12-19 付の読者期待榜は新しい一次集計を確認できず、mostWanted は 12-12 付（『Pokémon Winds and Waves』588 票首位）のまま据え置き。",
-          "【会社地図】会社の増減 0。地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で不変、map.js は meta.asOf を 2026-12-19 に更新。新規条目の AKLAS LABO は companies／extra 未登録のため地図追加を見送り（会社概要の一次源は取得済み）。全社 games 機械再計算でドリフト 0。geo-check 111 件・要確認 0。",
-          "【次場】12-19・20 ジャンプフェスタ 2027（『鬼滅の刃 血風剣戟モバイル』『幽☆遊☆白書 頂上武術会』会場特典、集英社ゲームズ『封神演義 逆命承天』ステージ 12-19 16:15）、12-21『ポーカークイーンズ』配信、12-22『鳴潮』Ver.4.0、年末年始セール。"
-        ]
-      }
     ]
   }
 };
