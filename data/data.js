@@ -16,7 +16,7 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-21T09:14:00+08:00",
+    updatedAt: "2026-12-21T19:20:00+08:00",
     edition: "2026-12-21",
     window: "2026-10-21 ~ 2026-12-21（滚动最近 2 个月）",
     sources: [
@@ -20909,7 +20909,137 @@ window.OBSERVATORY = {
         "作業用アドベンチャー",
         "発売日決定"
       ]
-    }
+    },
+    {
+      id: "kabaneri-kyou-no-chikai",
+      company: "CTW Inc.",
+      companyJp: "CTW株式会社（G123）",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-21（発表・事前登録開始）",
+      capturedAt: "2026-12-21",
+      title: {
+        jp: "甲鉄城のカバネリ 鋼の誓い",
+        cn: "甲铁城的卡巴内瑞 钢之誓约（官方简中未公布）",
+        en: "Kabaneri of the Iron Fortress: Oathbound"
+      },
+      genre: "タワーディフェンス（ブラウザ／基本無料）",
+      platforms: ["iOS", "Android", "PC（ブラウザ）"],
+      release: "配信日未定（事前登録受付中）",
+      releasePrecision: "未定",
+      summary: "CTW 于 2026-12-21 在免下载网页游戏平台 G123 公布 TV 动画《甲鉄城のカバネリ》的授权新作并开启事前登录，恰逢动画开播 10 周年。玩法为塔防：玩家随装甲蒸汽机关车「甲鉄城」巡行各地，在沿途各驿迎击卡巴内，生駒、無名、来栖、菖蒲等 10 名以上角色登场，通过强化装备与培养同伴提升战力。基本免费、内含道具课金，手机／平板／PC 浏览器直接可玩。配信日与事前登录特典均未公布，同步举办可抽 Amazon 礼品卡的「甲鉄城乗車キャンペーン」（至 2027-01-20）。",
+      highlight: "【12-21 発表・事前登録開始】CTW が G123 で TV アニメ『甲鉄城のカバネリ』の新作ブラウザゲームを発表し、事前登録の受付を始めた。アニメ放送 10 周年の節目に、甲鉄城と仲間たちを守り抜くタワーディフェンスとして配信する。　生駒・無名・来栖・菖蒲ら 10 名以上が登場予定。事前登録は公式 X・LINE・Discord と G123 公式から行え、配信日・特典は未発表。",
+      mobile: {
+        status: "事前登録受付中（配信日未定）",
+        os: ["iOS", "Android", "PC（ブラウザ）"],
+        monetization: "基本無料（ゲーム内アイテム課金制）",
+        preReg: {
+          open: true,
+          since: "2026-12-21 〜（公式 X のフォロー、公式 LINE の友だち追加、公式 Discord への参加、G123 公式 X・LINE のいずれかで受付）",
+          reward: "公式発表なし（特典の詳細は後日公式 SNS で告知）"
+        },
+        developer: "CTW株式会社",
+        publisher: "CTW株式会社（G123）",
+        region: "日本（G123 の公式ゲームページで事前登録を受付中）",
+        distribution: "ブラウザ配信（G123。ダウンロード・会員登録不要で、スマートフォン・タブレット・PC の Web ブラウザからプレイ）",
+        payment: [],
+        ipSource: "TV アニメ『甲鉄城のカバネリ』（2016 年 4 月放送、WIT STUDIO 制作、監督：荒木哲郎）。カバネリ製作委員会ほかの許諾による G123 のライセンス作品",
+        series: "2016 年放送の TV アニメ『甲鉄城のカバネリ』（全 12 話）と、劇場版『甲鉄城のカバネリ 海門決戦』（2019 年）。2026 年は放送 10 周年で、記念プロジェクト『甲鉄城の十年旅路』が展開中。過去には DMM GAMES の『甲鉄城のカバネリ -乱- 始まる軌跡』（2018 年配信開始・2021 年サービス終了）があった",
+        features: [
+          "甲鉄城と仲間たちを守り抜くタワーディフェンス。装甲蒸気機関車で各地の駅を巡り、行く先々で押し寄せるカバネを迎撃する",
+          "生駒・無名・来栖・菖蒲らアニメの人気キャラクター 10 名以上が登場予定",
+          "装備の強化や仲間の育成で戦力を高めながら各ステージを攻略する",
+          "ゲームオリジナルストーリーで展開し、アニメ本編の核心に触れるネタバレはほとんどないと公式が説明する",
+          "G123 のブラウザ配信でダウンロード不要。スマートフォン・タブレット・PC の Web ブラウザからそのまま遊べる"
+        ],
+        synopsis: "近世から近代へ移り変わる頃の極東の島国・日ノ本。不死の怪物カバネの脅威にさらされる人々を乗せた装甲蒸気機関車「甲鉄城」が各地を巡る。プレイヤーは甲鉄城と仲間たちを守り抜きながら、行く先々の駅で押し寄せるカバネを迎え撃っていく。",
+        cast: "公式発表なし（生駒・無名・来栖・菖蒲らアニメのキャラクター 10 名以上が登場予定）"
+      },
+      news: [
+        { source: "4Gamer.net（2026-12-21 18:49 発表・事前登録開始／初報 PV・キャンペーン）", url: "https://www.4gamer.net/games/068/G106888/20261221033/" },
+        { source: "G123 公式ゲームページ（甲鉄城のカバネリ 鋼の誓い・事前登録受付中）", url: "https://s.g123.jp/zjls0s6c" },
+        { source: "Anime News Wire（2026-12-21 英語報道：ブラウザ向けタワーディフェンス・放送 10 周年）", url: "https://animenewswire.com/news/kabaneri-of-the-iron-fortress-oathbound-tower-defense-ten-years-on" }
+      ],
+      videos: [
+        { label: "4Gamer.net 記事（初報 PV・画面写真）", platform: "媒体", url: "https://www.4gamer.net/games/068/G106888/20261221033/" },
+        { label: "G123 公式ゲームページ（作品紹介・事前登録）", platform: "官方站", url: "https://s.g123.jp/zjls0s6c" }
+      ],
+      hype: {
+        score: 40,
+        signals: [
+          "TV アニメ放送 10 周年の節目に発表された CTW／G123 の IP ライセンス作品。2016 年放送当時からの根強い人気に依拠する",
+          "G123 のブラウザ配信でダウンロード・会員登録が不要。スマートフォンと PC の両方から触れられる入口の広さが強み",
+          "国内報道は 4Gamer が 12-21 18:49 に報じたのが最初で、事前登録者数・配信日・特典は未公表のため具体的な数値シグナルはない",
+          "同 IP は 2018 年に DMM GAMES の『甲鉄城のカバネリ -乱- 始まる軌跡』が配信された実績がある"
+        ]
+      },
+      tags: ["手游", "ブラウザ配信", "タワーディフェンス", "アニメIP", "甲鉄城のカバネリ", "G123", "CTW", "事前登録受付中"]
+    },
+    {
+      id: "card-werewolf-buzzrow-academy",
+      company: "GIGABIT GAME LAB",
+      companyJp: "GIGABIT GAME LAB（ギガビットゲームラボ）",
+      bucket: "new",
+      platformClass: "multi",
+      announceDate: "2026-12-21（配信・発売開始）",
+      capturedAt: "2026-12-21",
+      title: {
+        jp: "カードデッキ人狼ゲーム～私立バズロウ学園－１人で遊べる心理戦",
+        cn: "单人卡牌狼人：私立爆狼学园（官方简中名）",
+        en: "Card Werewolf: Buzzrow Academy"
+      },
+      genre: "1人用カード人狼×デッキ構築×学園アドベンチャー",
+      platforms: ["iOS", "Android", "PC（Steam / Epic Games Store）"],
+      release: "2026-12-21",
+      releasePrecision: "日",
+      summary: "GIGABIT GAME LAB 的《单人卡牌狼人：私立爆狼学园》2026-12-21 在 iOS／Android（基本免费、含广告）与 PC（Steam／Epic，买断 800 日元、无广告）同步推出。舞台是培养主播的寄宿学园「私立爆狼学园」，转学生凑在白天会议中打出「怀疑」「袒护」「附和」等话语卡牌，找出「黑化」学生送进「排毒室」。操作只有「跳过」与「出牌」，发言过多反会被投出局。会议从 5 人起步，最多扩至 15 人、7 种身份；放学后与 14 位主播同学交流可解锁新卡牌，信任跨轮回继承。",
+      highlight: "【12-21 配信・発売開始】GIGABIT GAME LAB の 1 人用カード人狼『私立バズロウ学園』が iOS／Android（基本無料・広告あり）と PC（Steam／Epic、買い切り 800 円）で同時に配信・発売された。　操作は「送る」と「切る」の 2 つだけで、会議は 5 人から最大 15 人・7 役職に拡大。14 人の配信者クラスメイトとの信頼はループを超えて引き継がれる。",
+      mobile: {
+        status: "正式サービス中（2026-12-21 配信開始）",
+        os: ["iOS", "Android"],
+        monetization: "基本プレイ無料（広告あり。買い切りで広告を非表示にするアプリ内課金あり。PC 版は買い切り 800 円・広告と追加課金なし）",
+        preReg: {
+          open: false,
+          since: "2026-11-25 〜 2026-12-21（App Store の予約注文・Google Play の事前登録で受付）",
+          reward: "公式発表なし"
+        },
+        developer: "GIGABIT GAME LAB（ギガビットゲームラボ）",
+        publisher: "GIGABIT GAME LAB（ギガビットゲームラボ）",
+        region: "日本／海外（日本語・英語・スペイン語・韓国語・繁体字中国語の 5 言語。PC 版は簡体字中国語など追加言語にも対応）",
+        distribution: "App Store／Google Play（iOS・Android）、Steam・Epic Games Store（Windows PC）",
+        payment: [],
+        ipSource: "オリジナル IP（開発・発売：GIGABIT GAME LAB）",
+        series: "GIGABIT GAME LAB の 13 作目。同スタジオは『Word Shooting Quiz』『Water Melon style 3D puzzle』『Escape Game - Mystery Temple』などのスマートフォン向けタイトルを手がけてきた",
+        features: [
+          "発言をカードに置き換えた 1 人用カード人狼。操作は黙って聞く「送る」と、カードで口を挟む「切る」の 2 つだけ",
+          "手札は《疑う》《かばう》《同調する》などの言葉カード。いつ・誰に差し込むかで議論の流れが変わる",
+          "しゃべりすぎると反感を買い、推理が正しくても投票で脱落する。発言量のコントロールが心理戦の核心",
+          "会議は 5 人・2 役職から始まり、ループを重ねて最大 15 人・7 役職へ拡大。自分が「闇落ち」側になるループもある",
+          "14 人の配信者クラスメイトとの放課後の交流で専用ストーリーと新カードを入手。築いた信頼はループを超えて引き継がれる"
+        ],
+        synopsis: "配信者を育てる全寮制の学園「私立バズロウ学園」に転入した主人公・ミナトは、カードのパックを開けるだけの弱小配信者。学園では承認欲求に呑まれた「闇落ち」した生徒が夜ごとに誰かを炎上させ、引退に追い込もうとしている。昼の会議で闇落ちを見つけ出し「デトックスルーム」へ送って休ませることが、みんなを守るただひとつの方法だが、勝っても負けても気がつくとまた同じ朝に戻ってしまう。",
+        cast: "公式発表なし"
+      },
+      news: [
+        { source: "ギガビットゲームラボ 公式サイト（作品ページ：2026-12-21 配信・料金・対応機種）", url: "https://gigabitgamelab.com/games/buzzrow" },
+        { source: "Steam ストアページ（Card Werewolf: Buzzrow Academy・2026-12-21 発売、トレーラー）", url: "https://store.steampowered.com/app/5633030/Card_Werewolf_Buzzrow_Academy/" },
+        { source: "巴哈姆特 GNN（2026-11-25 事前登録開始・2026-12-21 配信決定の報道）", url: "https://gnn.gamer.com.tw/detail.php?sn=315541" }
+      ],
+      videos: [
+        { label: "Steam ストアページ（ゲームプレイトレーラー・スクリーンショット）", platform: "Steam", url: "https://store.steampowered.com/app/5633030/Card_Werewolf_Buzzrow_Academy/" },
+        { label: "公式サイト（特設ページ・PV）", platform: "官方站", url: "https://gigabitgamelab.com/games/buzzrow" }
+      ],
+      hype: {
+        score: 32,
+        signals: [
+          "1 人で遊べるカード人狼という独自形式で、人数集め・通話・文字入力のハードルをなくした設計",
+          "開発・発売は横浜拠点のインディースタジオ GIGABIT GAME LAB。国内大手メディアの一次報道は限定的で、海外メディアの取材が中心",
+          "基本無料のモバイル版と買い切り 800 円の PC 版を同日展開し、PC 版は Steam 実績・クラウドセーブに対応",
+          "事前登録者数・ダウンロード数などの数値は非公表"
+        ]
+      },
+      tags: ["跨平台", "カードゲーム", "人狼", "デッキ構築", "インディー", "GIGABIT GAME LAB", "配信中"]
+    },
   ],
   /* ---------------------------------------------------------
    * C. 厂商监测名单 — 按用户指定清单建档（50 社 + 40 社补充）
@@ -21023,7 +21153,7 @@ window.OBSERVATORY = {
         { name: "株式会社アークシステムワークス", short: "Arc System Works", status: "covered", gameIds: ["marvel-tokon-fighting-souls", "qliphah-in-providences-shadow", "blazblue-centralfiction-ps5", "demons-night-fever"], note: "『MARVEL Tōkon: Fighting Souls』を開発（販売は PlayStation Publishing）。『BLAZBLUE CENTRALFICTION』PS5 版は自社 IP の機種追加として 2026-10-10 に発表。2026-10-22 には新川宗平（元日本一ソフトウェア社長）プロデュース、ドリコム×SuperNiche 開発の新規 SRPG『DEMONS' NIGHT FEVER』を発売する" },
         { name: "株式会社集英社ゲームズ", short: "Shueisha Games", status: "covered", gameIds: ["unme", "jujutsu-kaisen-rumble-survivaton", "hoshin-engi-re-surrection", "atmosfar", "bakudo", "nightmare-operator"], note: "集英社のゲームパブリッシングブランド。新作『UN:Me』に加え、『呪術廻戦 RUMBLE: SURVIVATON』（開発：poncle）を 2027 年に発売延期。TGS2026 は 5 号館 05-C10 で両作の体験版を出展。2026-10-10 には、同ブランドが発行する空中サバイバル『ATMOSFAR』（開発：Apog Labs＝スウェーデン、PC 早期アクセス 2026-10-29 予定）を追記した" },
         { name: "BOUNTYKINDS SOLUTIONS INC.", short: "BOUNTYKINDS", status: "covered", gameIds: ["exe-arena"], note: "2022年設立。同名のブロックチェーンゲーム『Bountykinds』を運営。『EXE ARENA』は2026年10月リリース予定で TGS2025・2026 と2年連続出展（所在地・資本関係は未確認）" },
-      { name: "CTW株式会社", short: "CTW", status: "covered", gameIds: ["shakugan-no-shana-blaze-edge", "scimagic-g123", "chiisana-mori-gochisouya", "isekai-nonbiri-nouka-dreamy-life"], note: "ダウンロード不要のブラウザゲームプラットフォーム「G123」を運営。アニメ IP を題材にした放置型 RPG を継続的に投入しており、9/14 に『灼眼のシャナ ブレイズエッジ』を 4 言語で同時配信開始。9/15 には G123 では珍しい自社オリジナル IP『サイマジック 魔法世界のバグ、科学で直します！』の事前登録を開始し、IP ライセンス依存からの脱却を試す" },
+      { name: "CTW株式会社", short: "CTW", status: "covered", gameIds: ["shakugan-no-shana-blaze-edge", "kabaneri-kyou-no-chikai", "scimagic-g123", "chiisana-mori-gochisouya", "isekai-nonbiri-nouka-dreamy-life"], note: "ダウンロード不要のブラウザゲームプラットフォーム「G123」を運営。アニメ IP を題材にした放置型 RPG を継続的に投入しており、9/14 に『灼眼のシャナ ブレイズエッジ』を 4 言語で同時配信開始。9/15 には G123 では珍しい自社オリジナル IP『サイマジック 魔法世界のバグ、科学で直します！』の事前登録を開始し、IP ライセンス依存からの脱却を試す" },
       { name: "株式会社Plott", short: "Plott", status: "covered", gameIds: ["blackchannel-blaze-road", "karekore-mirror-rush"], note: "ゲームの企画・開発を手がけてきたスタジオが自社パブリッシングへ広げた事例。YouTube アニメ『ブラックチャンネル』（チャンネル登録者 130 万人超、小学館）の初のスマートフォンゲーム化を 9/14 に配信開始" },
       { name: "株式会社KADOKAWA", short: "KADOKAWA", status: "covered", gameIds: ["konosuba-machisuba", "yushakei-game-of-the-goddess"], note: "指定 50 社には含まれないが、IP ホルダー自身が企画・配信を主導するスマホ新作『この素晴らしい世界に祝福を！～この愛すべき街に繁栄を！～』（まちすば、iOS・Android・PC／DMM GAMES）が窓内で発表されたため補充監視に追加。原作小説はシリーズ累計 1,000 万部超。2026-10-05 に発売時期が 2027 年 2 月へ延期された。 2026-10-10 には、同社が国内パブリッシングを担うスマホ新作『勇者刑に処す -Game of the GODDESS-』（開発：韓国の VIC GAME STUDIOS）を追記した。" },
         { name: "株式会社アートプレイ", short: "ArtPlay", status: "covered", gameIds: ["bloodstained-scarlet-engagement"], note: "『Bloodstained』シリーズを手がける五十嵐孝司（IGA）の開発スタジオ。発売は 505 Games が担当するが、IP と開発は日本側が主導しており、TGS2026 の Xbox 放送で新作のゲームプレイ映像が公開されたため補充監視に追加" },
@@ -21122,8 +21252,22 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    "headline": "12-21 朝の部：新規スマホ発表なし。配信日を迎えた『グリザイア 集結の百果』と『ポーカークイーンズ』を配信開始で更新し、SAKAMOTO DAYS POCKET の配信元・対応 OS を gamebiz 報道で補正（新規 0・更新 3）。",
+    "headline": "12-21 夜の部：CTW が G123 で『甲鉄城のカバネリ 鋼の誓い』を発表し事前登録開始、GIGABIT GAME LAB の『私立バズロウ学園』も配信開始（新規 2）。",
     "history": [
+      {
+        "at": "2026-12-21 19:00",
+        "scene": "定時巡検（12-21 夜の部・実実行 19:00）",
+        "items": [
+          "【結論】増分区間＝12-21 09:14（前場コミット 4d4577b）〜12-21 19:00（日本時間 10:14〜20:00）。条目 339 → 341（新規 2＝スマホ系 2／更新 0）。日方主導の新規スマホ発表を 2 件収録した。",
+          "【新規・スマホ】『甲鉄城のカバネリ 鋼の誓い』（CTW／G123）＝12-21 18:49 の 4Gamer 報道で発表。TV アニメ放送 10 周年の節目に、甲鉄城と仲間たちを守り抜くタワーディフェンスとして G123 でブラウザ配信する。生駒・無名・来栖・菖蒲ら 10 名以上が登場予定で、基本無料・アイテム課金、スマートフォン・タブレット・PC のブラウザからプレイできる。事前登録は公式 X・LINE・Discord と G123 公式から受付中で、配信日・特典は未発表。Amazon ギフトカードが当たる「甲鉄城乗車キャンペーン」を 2027-01-20 まで開催。bucket=new（初出が窓内 12-21）。",
+          "【新規・跨平台】『カードデッキ人狼ゲーム～私立バズロウ学園－１人で遊べる心理戦』（GIGABIT GAME LAB／横浜）＝12-21 に iOS／Android（基本無料・広告あり、買い切りで広告非表示）と PC（Steam／Epic Games Store、買い切り 800 円・無広告）で配信・発売開始。1 人用カード人狼 × デッキ構築の学園アドベンチャーで、操作は「送る」「切る」の 2 つだけ。会議は 5 人・2 役職から最大 15 人・7 役職に拡大し、14 人の配信者クラスメイトとの信頼はループを超えて引き継がれる。初出は 2026-11-25 の事前登録開始（窓内）のため bucket=new、platformClass=multi。",
+          "【見送り・口径】4Gamer（12-21 10:53）が報じた新作スマホ対戦ゲームは中資開発のため口径どおり対象外とし、社名・作品名は記載しない。『グランブルーファンタジー』のサービス再開（12-21 14:00 予定）は在営作品の運営継続のため対象外。『呪術廻戦 RUMBLE: SURVIVATON』のパンダ・東堂葵参戦と『封神演義 逆命承天』の新ボス・キャスト発表は 12-19・20 の JF2027 発表で既存条目に収録済みのため更新なし。『Vampire Party』（poncle）など海外スタジオの新作、Steam ウィンターセール・各種アップデート情報も対象外。",
+          "【漏収核查】4Gamer 12-21 の全 33 記事（19:40 まで）・AppBank 12-21 分・ファミ通新着・gamebiz を照合し、IP 別に鬼滅の刃・呪術廻戦・ONE PIECE・ハイキュー!!・チェンソーマン・甲鉄城のカバネリを確認。12-21 の新規の日方主導スマホは『甲鉄城のカバネリ 鋼の誓い』の 1 本で、配信開始を迎えた『私立バズロウ学園』を加えた 2 件を収録した。",
+          "【期待榜】週刊ファミ通の次回一次集計（12-26 付見込み）は未確認。mostWanted は 12-19 付を据え置き。",
+          "【会社地図】会社の増減 0、地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で不変。map.js は変更なし（meta.asOf は既に 2026-12-21）。CTW の extra に新規 id を追加、新規の GIGABIT GAME LAB は 50 社・extra とも未登録のため追加せず。全社 games 再計算でドリフト 0、geo-check 111 件・要確認 0。",
+          "【次場】12-22『鳴潮』Ver.4.0 と『ゼルダの伝説』Direct 2026.12.22、12-25『晩夏 / BANKA』配信、2027-01-11『義妹生活 Days with My Lo-Fi Sister』発売。"
+        ]
+      },
       {
         "at": "2026-12-21 09:00",
         "scene": "定時巡検（12-21 朝の部・実実行 09:10）",
@@ -21137,20 +21281,6 @@ window.OBSERVATORY = {
           "【期待榜】次の一次集計（12-26 付）は未確認。mostWanted は 12-19 付を据え置き。",
           "【会社地図】会社の増減 0、地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で不変。map.js は meta.asOf を 2026-12-21 に更新。新規会社なし・games 再計算でドリフト 0。geo-check 111 件・要確認 0。",
           "【次場】12-22『鳴潮』Ver.4.0 と『ゼルダの伝説』Direct 2026.12.22、12-25『晩夏 / BANKA』配信、2027-01-11『義妹生活 Days with My Lo-Fi Sister』発売。"
-        ]
-      },
-      {
-        "at": "2026-12-20 19:00",
-        "scene": "定時巡検（12-20 夜の部・実実行 19:00）",
-        "items": [
-          "【結論】増分区間＝12-20 09:22（前場コミット d6effae）〜12-20 19:00（日本時間 10:22〜20:00）。Jump Festa 2027 2日目。条目 338 → 339（新規 1＝PC・更新 0）。日方主導の新規スマホ発表はなし。",
-          "【新規・PC】『義妹生活 Days with My Lo-Fi Sister』（株式会社テイルポットの創作ブランド Minstrel）＝12-20、Steam 向け作業用アドベンチャーの発売日が 2027-01-11（税込 1,500 円）に決定し、最新トレーラーを公開。初出は 2026-10-22 のゲーム化発表（観測窓の内側）で bucket=new。CAMPFIRE のクラウドファンディングは目標 1,000 万円に対し 1,450 万円超で達成し、読売栞（CV：鈴木みのり）の追加 DLC 制作が決定（2027 年夏頃目標）。綾瀬沙季（CV：中島由貴）の 3D 映像とフルボイス、KU100 バイノーラル録音の添い寝モード、原作者・三河ごーすと書き下ろしのオリジナルストーリーを収録する。",
-          "【見送り・口径】12-19 に初出し 12-20 に実機映像が公開された新作カードバトル RPG（PC・iOS・Android、2027 年配信）は、上海拠点スタジオによる中資資本の案件のため対象外とし、社名・作品名は記載しない。",
-          "【継続裁定】『チェンソーマン デビルクラッシュ』（GOODROID、12-18 に全世界で事前登録開始）は 12-20 の JF2027 ステージで 2027 年夏配信と MAPPA 制作のオープニング映像（テーマ曲：MAXIMUM THE HORMONE）を発表したが、初出 2026-06-19（MAPPA 15 周年発表会）が観測窓の左端 2026-10-20 より前のため、従来裁定どおり条目化しない。中資開発・日系大手配信の既存スマホ対戦ゲームの世界展開発表も口径どおり対象外（社名・作品名は記載しない）。",
-          "【漏収核查】4Gamer RSS（12-20 は 12:10 まで）・AppBank 12-20 分・gamebiz 12-20 分（20:02 まで）・ファミ通 12-20 分を照合し、IP 別に鬼滅の刃・チェンソーマン・呪術廻戦・SAKAMOTO DAYS・封神演義・幽☆遊☆白書を確認。新規の日方スマホはなし。『鬼滅の刃 血風剣戟モバイル』は 12-20 14:40〜15:10 の JF2027 スーパーステージが実施されたが、公式サイトの最新情報・国内主要メディアに新規発表の記載はなく条目更新なし。『こちら葛飾区亀有公園前派出所～両さんの商店街物語～』（集英社ゲームズ）の新キャラクター発表は、本体初出 2025-12-20（窓外）への内容更新のため対象外。",
-          "【期待榜】週刊ファミ通 12-19 付（mostWanted asOf 2026-12-19）より新しい一次集計なし → 据え置き。",
-          "【会社地図】会社の増減 0、地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で不変、map.js は変更なし（meta.asOf は既に 2026-12-20）。新規条目の株式会社テイルポットは 50 社・extra・地図とも未登録のため追加なし。全社 games を機械再計算してドリフト 0、geo-check 111 件・要確認 0。",
-          "【次場】12-21『ポーカークイーンズ』配信、12-22『鳴潮』Ver.4.0 と『ゼルダの伝説』Direct 2026.12.22、12-25『晩夏 / BANKA』配信、2027-01-11『義妹生活 Days with My Lo-Fi Sister』発売。"
         ]
       }
     ]
