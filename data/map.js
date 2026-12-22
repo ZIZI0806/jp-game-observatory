@@ -24,7 +24,7 @@
 
 window.OBSERVATORY_MAP = {
   meta: {
-    asOf: "2026-12-21",
+    asOf: "2026-12-22",
     count: 101,
     onMap: 91,
     outsideTokyo: 10,
@@ -1310,7 +1310,7 @@ window.OBSERVATORY_MAP = {
       addr: "大阪府大阪市浪速区難波中2-10-70 パークスタワー17F", pref: "大阪府",
       lat: 34.662411, lng: 135.501251, hqLat: 34.662411, hqLng: 135.501251, precision: "block",
       officeKind: "out", officeLabel: "本社", hqAddr: "大阪府大阪市浪速区難波中2-10-70 パークスタワー17F",
-      logo: null, games: 2,
+      logo: null, games: 3,
       match: ["ビジュアルアーツ", "VisualArts", "VISUAL ARTS"],
       top: {"t":"CLANNAD","b":"ブランド Key の代表作"},
       eq: [
