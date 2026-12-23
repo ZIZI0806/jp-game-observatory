@@ -16,9 +16,9 @@
 window.OBSERVATORY = {
 
   meta: {
-    updatedAt: "2026-12-22T09:45:00+08:00",
-    edition: "2026-12-22",
-    window: "2026-10-22 ~ 2026-12-22（滚动最近 2 个月）",
+    updatedAt: "2026-12-23T09:25:00+08:00",
+    edition: "2026-12-23",
+    window: "2026-10-23 ~ 2026-12-23（滚动最近 2 个月）",
     sources: [
       { name: "Famitsu (週刊ファミ通)", url: "https://www.famitsu.com/" },
       { name: "AppBank ゲーム", url: "https://www.appbank.net/category/game" },
@@ -11044,7 +11044,7 @@ window.OBSERVATORY = {
       id: "nintendo-switch-sports-resort",
       company: "Nintendo",
       companyJp: "任天堂株式会社",
-      bucket: "new",
+      bucket: "update",
       platformClass: "console",
       announceDate: "2026-06-09（Nintendo Direct で 2026-10-22 発売を発表）",
       capturedAt: "2026-10-22",
@@ -11101,7 +11101,7 @@ window.OBSERVATORY = {
       id: "demons-night-fever",
       company: "Arc System Works（開発：Drecom × SuperNiche）",
       companyJp: "株式会社アークシステムワークス（開発：株式会社ドリコム／SuperNiche LLC）",
-      bucket: "new",
+      bucket: "update",
       platformClass: "console",
       announceDate: "2026-09-13（Nintendo eShop で予約受付開始・テーマ曲「Dropout」の新 PV 公開）",
       capturedAt: "2026-10-22",
@@ -11889,7 +11889,7 @@ window.OBSERVATORY = {
       id: "beyond-the-dark-nightwatch",
       company: "Q-Games",
       companyJp: "株式会社Q-Games",
-      bucket: "new",
+      bucket: "update",
       platformClass: "console",
       announceDate: "2026-10-22（Nintendo Switch 2 版を発売）",
       capturedAt: "2026-10-22",
@@ -11942,7 +11942,7 @@ window.OBSERVATORY = {
       id: "danmachi-frontier-zero",
       company: "enish",
       companyJp: "株式会社enish",
-      bucket: "new",
+      bucket: "update",
       platformClass: "multi",
       announceDate: "2026-10-22",
       capturedAt: "2026-10-26",
@@ -12063,63 +12063,6 @@ window.OBSERVATORY = {
       tags: ["主机", "推理ADV", "リメイク", "ジー・モード", "新作発表"]
     },
     {
-      id: "gimai-seikatsu-lo-fi",
-      company: "Minstrel（株式会社テイルポット）／ 開発：Neilo Inc.",
-      companyJp: "株式会社テイルポット（クリエイティブブランド「Minstrel」）／ 開発：Neilo Inc.",
-      bucket: "new",
-      platformClass: "pc",
-      announceDate: "2026-10-22（制作発表・Steam ストアページ公開）",
-      capturedAt: "2026-10-23",
-      title: { jp: "義妹生活 Days with My Lo-Fi Sister", cn: "义妹生活 Days with My Lo-Fi Sister（官方未公布简中译名）", en: "Days with My Lo-Fi Sister" },
-      genre: "作業用アドベンチャー（作業支援×コミュニケーション）",
-      platforms: ["PC (Steam)"],
-      release: "2026年冬（予定）",
-      releasePrecision: "季",
-      summary: "角川 MF 文库 J 轻小说《义妹生活》（系列累计 130 万部）的游戏化作品，由 テイルポット 新设创作品牌 Minstrel 发行，2026 年冬季在 Steam 上线，定价 1,500 日元（含税）。原作者三河ごーすと亲自负责剧本与制作指挥：玩家学习或工作时与义妹绫濑沙季（CV：中岛由贵）视频通话，随累计作业时间解锁游戏原创剧情。沙季台词由原作者新写，沿用动画版声优全语音；另收录 Lo-Fi 乐曲与动画版剧伴、可导入自有音乐、番茄钟／ToDo／备忘录，环境音用雅马哈 ViReal 麦克风与立体音响技术收录，还有以 KU100 双耳录音的「陪睡」模式。开发由 Neilo 负责。",
-      highlight: "【2026-10-22 制作発表】テイルポットの新ブランド Minstrel 第 1 弾として、MF 文庫 J『義妹生活』のゲーム化『義妹生活 Days with My Lo-Fi Sister』が発表され、Steam ストアページが公開された。2026 年冬発売予定・1,500 円（税込）で、原作者 三河ごーすと がシナリオと制作指揮を担当。綾瀬沙季（CV：中島由貴）とのビデオ通話を眺めながら勉強や仕事ができ、累計作業時間に応じて書き下ろしストーリーが解放される。　ポモドーロタイマー・ToDo・メモを備え、環境音はヤマハの ViReal マイクと Sound xR Core で立体収録、添い寝モードは KU100 のバイノーラル収録。読売栞（CV：鈴木みのり）との追加 DLC を目指すクラウドファンディングが 10-27 19 時から 45 日間実施予定。",
-      console: {
-        status: "2026 年冬 発売予定（Steam ストアページ公開済み・ウィッシュリスト受付中）",
-        os: ["Windows (Steam)"],
-        monetization: "買い切り 1,500 円（税込）。追加 DLC（読売栞）はクラウドファンディングの達成状況により制作",
-        developer: "Neilo Inc.",
-        publisher: "Minstrel（株式会社テイルポット）",
-        region: "日本",
-        distribution: "ダウンロード（Steam）",
-        stores: ["Steam"],
-        features: [
-          "原作者 三河ごーすと がシナリオと制作指揮を担当。沙季のセリフは原作者書き下ろしで、テレビアニメ版と同じ中島由貴のフルボイス",
-          "作業時間の累積に応じてゲームオリジナルの物語が解放。季節イベントや誕生日の会話も用意",
-          "ポモドーロタイマー・ToDo リスト・メモを搭載し、実作業の支援ツールとしても使える",
-          "音楽・環境音・窓の外の風景を選んで作業環境を構築。手持ちの音楽ファイルのインポートにも対応",
-          "添い寝モードはダミーヘッドマイク KU100 によるバイノーラル収録。1 人プレイ専用"
-        ],
-        synopsis: "親の再婚で義理の兄妹になった浅村悠太と綾瀬沙季。ゲームではプレイヤーが沙季とビデオ通話をつなぎながら、勉強や仕事、くつろぎの時間を一緒に過ごす。机に向かう時間が積み重なるほど、沙季との会話と物語が少しずつ深まっていく。",
-        ipSource: "三河ごーすと『義妹生活』（イラスト：Hiten、KADOKAWA MF 文庫 J）。シリーズ累計 130 万部、テレビアニメ化もされた作品",
-        series: "テイルポットのクリエイティブブランド Minstrel の第 1 弾タイトル。同社は小説・漫画・ゲーム・音声作品・映像を横断する IP 制作会社",
-        cast: "綾瀬沙季：中島由貴。追加 DLC では読売栞：鈴木みのり（クラウドファンディング達成が前提）"
-      },
-      news: [
-        { source: "ファミ通.com（制作発表・原作者の関与・クラウドファンディング）", url: "https://www.famitsu.com/article/202610/91798" },
-        { source: "Steam ストアページ（発売時期・対応言語・開発元）", url: "https://store.steampowered.com/app/5175020/" },
-        { source: "Minstrel 公式サイト", url: "https://minstrel-official.com/" }
-      ],
-      videos: [
-        { label: "Steam ストアページ（トレーラー）", platform: "Steam", url: "https://store.steampowered.com/app/5175020/" },
-        { label: "Minstrel 公式サイト（ブランド情報）", platform: "官方站", url: "https://minstrel-official.com/" },
-        { label: "ファミ通.com 記事（メインビジュアルとゲーム画面）", platform: "媒体", url: "https://www.famitsu.com/article/202610/91798" }
-      ],
-      hype: {
-        score: 44,
-        signals: [
-          "原作はシリーズ累計 130 万部・テレビアニメ化済みで、原作ファンの母数が既に存在する",
-          "原作者がシナリオと制作指揮を自ら担当する点が、IP ゲーム化としては異例の関与度として報じられた",
-          "「作業用」ジャンルは『ちるキャン△』など同週の類似作が複数あり、Steam 上で比較されやすい",
-          "価格 1,500 円の小規模タイトルで、Famitsu 期待榜などの国内指標には登場しない見込み"
-        ]
-      },
-      tags: ["主机", "PC", "作業用ADV", "IP改编", "KADOKAWA", "Steam", "新作発表"]
-    },
-    {
       id: "maburavu-garden-mellow-days",
       company: "DESK GARDEN PROJECT ／ aNCHOR",
       companyJp: "DESK GARDEN PROJECT（販売：株式会社aNCHOR）",
@@ -12180,7 +12123,7 @@ window.OBSERVATORY = {
       id: "gozen-niji-no-koukanshu",
       company: "Poppin Games Japan",
       companyJp: "ポッピンゲームズジャパン株式会社（共同：株式会社Tokyo hammock）",
-      bucket: "new",
+      bucket: "update",
       platformClass: "mobile",
       announceDate: "2026-10-22（App Store／Google Play にて配信開始）",
       capturedAt: "2026-10-23",
@@ -12237,7 +12180,7 @@ window.OBSERVATORY = {
       id: "tsumimi-jikan",
       company: "灯白社",
       companyJp: "株式会社灯白社",
-      bucket: "new",
+      bucket: "update",
       platformClass: "pc",
       announceDate: "2026-10-22（Steam にて発売）",
       capturedAt: "2026-10-23",
@@ -13186,7 +13129,7 @@ window.OBSERVATORY = {
       id: "pixel-invisible",
       company: "Code and DESIGN",
       companyJp: "株式会社Code and DESIGN",
-      bucket: "new",
+      bucket: "update",
       platformClass: "mobile",
       announceDate: "2026-10-22（App Store 配信開始／11-03 に正式リリースを報道）",
       capturedAt: "2026-11-03",
@@ -20821,10 +20764,10 @@ window.OBSERVATORY = {
       tags: ["新作発表", "手游", "アニメIP", "SAKAMOTO DAYS", "事前登録受付中"]
     },
     {
-      "id": "gimai-seikatsu-lofi-sister",
+      "id": "gimai-seikatsu-lo-fi",
       "company": "Minstrel（株式会社テイルポット）",
       "companyJp": "株式会社テイルポット（クリエイティブブランド Minstrel）",
-      "bucket": "new",
+      "bucket": "update",
       "platformClass": "pc",
       "announceDate": "2026-12-20（発売日 2027-01-11 決定・最新トレーラー公開）",
       "capturedAt": "2026-12-20",
@@ -20865,7 +20808,7 @@ window.OBSERVATORY = {
         "ipSource": "三河ごーすとのライトノベル『義妹生活』（KADOKAWA・MF文庫J 刊、イラスト：Hiten）を原作とする TV アニメのゲーム化。原作者・三河ごーすとが本作のシナリオと制作指揮を担当する。",
         "series": "TV アニメ『義妹生活』（2024 年 7 月〜9 月放送）。義理の兄妹が少しずつ距離を縮めていく日常を描くライトノベルシリーズ",
         "cast": "綾瀬沙季：中島由貴／読売栞：鈴木みのり（追加 DLC）",
-        "caution": "初出は 2026-10-22（Steam ストアページ公開・ゲーム化発表、観測窓の左端 2026-10-20 より内側）で bucket=new。12-20 の発売日 2027-01-11 決定と最新トレーラー公開を収録。企画・制作・販売は株式会社テイルポットのクリエイティブブランド Minstrel。原作小説は KADOKAWA・MF文庫J 刊。事前登録者数などは未公表。"
+        "caution": "初出は 2026-10-22（Steam ストアページ公開・ゲーム化発表）で、観測窓の左端 2026-10-23 より前のため bucket=update。12-20 の発売日 2027-01-11 決定と最新トレーラー公開を収録。企画・制作・販売は株式会社テイルポットのクリエイティブブランド Minstrel。原作小説は KADOKAWA・MF文庫J 刊。事前登録者数などは未公表。"
       },
       "news": [
         {
@@ -21226,6 +21169,302 @@ window.OBSERVATORY = {
         "インディー"
       ],
       caution: "公式サイトは JavaScript 依存のため、価格・仕様・キャストは gamebiz の報道と公式 OP ムービー标题で確認した。12-04 より体験版を配信しており、12-18 に正式発売済み。"
+    },
+    {
+      id: "eleven-box",
+      company: "BOX合同会社",
+      companyJp: "BOX合同会社",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-21（配信日 12-26 決定・App Store 予約受付開始）",
+      capturedAt: "2026-12-23",
+      title: {
+        jp: "11Box（イレブンボックス）",
+        cn: "11Box（官方简中未公布）",
+        en: "11Box"
+      },
+      genre: "サッカークラブ経営シミュレーション",
+      platforms: [
+        "iOS",
+        "Android"
+      ],
+      release: "2026-12-26（iOS 版を国内 App Store で配信予定。Android 版は配信日未定・Google Play で事前登録受付中）",
+      releasePrecision: "日",
+      summary: "BOX合同会社于 2026-12-21 宣布，足球俱乐部经营模拟游戏《11Box》将于 12-26 上午 0 时在日本 App Store 发售，980 日元买断制，已开启预约；Android 版在 Google Play 开展事前登录、日期未定。玩家从第 3 级别联赛、仅有 1,000 座席球场的小俱乐部起步，亲自负责训练、转会谈判、战术安排与球场扩建（最多 60,000 席），目标成为世界顶级俱乐部；还可兼任海外俱乐部或多国国家队主帅。世界 8 国的城市可选作主场，俱乐部名、队徽与球衣可自定义，比赛以 3D 实时演绎并可下达换人与个别指示。",
+      highlight: "【12-21 配信日決定】BOX合同会社がサッカークラブ経営シミュレーション『11Box（イレブンボックス）』を 12-26 午前 0 時に国内 App Store で発売すると発表、980 円（税込・買い切り）で予約受付中。　Android 版は Google Play で事前登録受付中・配信日未定。3 部リーグ・1,000 席のスタジアムから世界の頂点を目指す。",
+      mobile: {
+        status: "配信予定（2026-12-26：iOS 版。Android 版は配信日未定・事前登録受付中）",
+        os: [
+          "iOS",
+          "Android"
+        ],
+        monetization: "買い切り 980 円（税込）。本編は追加課金なしで最後までプレイ可能、一部の追加要素（ゴール後のパフォーマンス、ユース選手の登録、チームの編集など）は別売りのアプリ内課金",
+        preReg: {
+          open: true,
+          since: "2026-12-21（App Store で予約受付開始／Google Play で事前登録受付中）",
+          reward: "なし（予約・事前登録特典の記載なし）"
+        },
+        developer: "BOX合同会社",
+        publisher: "BOX合同会社",
+        region: "日本（日本語）",
+        distribution: "App Store（iPhone・iPad／iOS 15.0 以降、2026-12-26 午前 0 時配信開始予定）／Google Play（Android 版、配信日未定・事前登録受付中）",
+        ipSource: "オリジナル IP（登場するクラブおよび選手はすべて架空）",
+        series: "新規オリジナル作品（シリーズなし）",
+        features: [
+          "日本・イングランド・スペイン・イタリア・ドイツ・フランス・ブラジル・アルゼンチンの 8 か国からホームタウンの街を選び、クラブ名・エンブレム・ユニフォームを自由に設定できる",
+          "3 部リーグの 1,000 席スタジアムからスタートし、クラブの成長に合わせて最大 60,000 席まで拡張。サポーター増加に伴い周辺の街並みも変化する",
+          "練習での選手育成、移籍市場での補強、ユースからの若手昇格を組み合わせてチーム編成。3D の試合中はリアルタイムで攻守の切替や選手交代、個別指示、ハーフタイムの戦術変更を指示できる",
+          "監督として実績を積むと海外クラブの指揮や各国代表監督への就任も可能。代表監督就任後はクラブ監督を兼任しながら世界大会優勝を目指す",
+          "App Store の年齢区分は 4 歳以上。開発元の BOX合同会社はレーシングゲーム『JockeyBox』や『BOX THIS LAP: Racing Manager』を手がけたゲームメーカー"
+        ],
+        synopsis: "自分の街にサッカークラブを設立し、3 部リーグの小さなクラブを世界の頂点へ導くサッカークラブ経営シミュレーション。選手の育成、移籍交渉、戦術、スタジアムの増築までをプレイヤー自身が担い、試合は 3D で展開される。",
+        cast: "公式発表なし（登場するクラブ・選手はすべて架空）"
+      },
+      news: [
+        {
+          source: "gamebiz（2026-12-22：12-26 国内 App Store リリース・980 円買い切り・Android は事前登録受付中）",
+          url: "https://gamebiz.jp/news/437096"
+        },
+        {
+          source: "BOX合同会社 プレスリリース（2026-12-21：発売日・価格・ゲーム特長・開発元情報）",
+          url: "https://www.prerele.com/releases/detail/55869"
+        },
+        {
+          source: "App Store ストアページ『11Box』（予約受付中・iOS 15.0 以降）",
+          url: "https://apps.apple.com/jp/app/11box/id6839872428"
+        },
+        {
+          source: "Google Play ストアページ『11Box』（Android 版・事前登録受付中）",
+          url: "https://play.google.com/store/apps/details?id=jp.boxllc.elevenbox"
+        }
+      ],
+      videos: [
+        {
+          label: "App Store ストアページ（プレビュー映像・スクリーンショット）",
+          platform: "App Store",
+          url: "https://apps.apple.com/jp/app/11box/id6839872428"
+        },
+        {
+          label: "Google Play ストアページ（プレビュー映像・スクリーンショット）",
+          platform: "Google Play",
+          url: "https://play.google.com/store/apps/details?id=jp.boxllc.elevenbox"
+        },
+        {
+          label: "11Box 公式サイト",
+          platform: "官方站",
+          url: "https://ipsbox-io.github.io/11box-pages/"
+        }
+      ],
+      hype: {
+        score: 26,
+        signals: [
+          "開発元の BOX合同会社は日本と香港の App Store 有料レーシングランキング 1 位を獲得した『JockeyBox』を手がけた小規模スタジオで、サッカー経営ジャンルへの参入は本作が初",
+          "国内の一次報道は gamebiz（12-22）と自社プレスリリース（12-21）が中心。事前登録者数・予約数などの数値シグナルは非公表",
+          "980 円買い切り＋一部追加要素のアプリ内課金という買い切りモデルで、運営型ではないため継続的な話題形成は限定的",
+          "Famitsu 期待榜や大手ゲームメディアのレビューには未登場で、SNS 上の話題量も小さい"
+        ]
+      },
+      tags: [
+        "手游",
+        "サッカー",
+        "経営シミュレーション",
+        "買い切り",
+        "新作発表",
+        "配信予定"
+      ]
+    },
+    {
+      id: "drum-hits",
+      company: "株式会社GENIT",
+      companyJp: "株式会社GENIT",
+      bucket: "new",
+      platformClass: "mobile",
+      announceDate: "2026-12-22（配信開始を発表）",
+      capturedAt: "2026-12-23",
+      title: {
+        jp: "ドラムヒッツ！",
+        cn: "Drum Hits!（官方简中未公布）",
+        en: "Drum Hits!"
+      },
+      genre: "音楽ゲーム（ドラムリズムゲーム）",
+      platforms: [
+        "iOS",
+        "Android"
+      ],
+      release: "2026年12月（配信開始済み）",
+      releasePrecision: "月",
+      summary: "神户的音乐游戏开发公司株式会社GENIT（代表：堀江良，累计下载 835 万次）于 2026-12-22 宣布在 App Store 与 Google Play 推出鼓类节奏游戏《ドラムヒッツ！》。画面下方排列军鼓、桶鼓、落地鼓、底鼓、踩镲与钹，随音符下落用双手拇指敲击即可演奏 J-POP、动画歌曲与 vocaloid 曲目，踩镲开闭与 rim shot 音色随音符区分，也有按住不放的 fill 长音符。收录 15 种鼓组、120 种以上贴纸与 4 种音符皮肤，难度分 EASY／HARD／MASTER 三档，乐曲经 JASRAC 与 NexTone 授权。基本免费（含广告），一次买断 2,500 日元可去除广告，支持 iOS 15.0 以上的 iPhone／iPad 与 Android。",
+      highlight: "【12-22 配信開始】神戸の音楽ゲーム専業・株式会社GENIT がスマホ向けドラム音ゲー『ドラムヒッツ！』を App Store／Google Play で配信開始。　基本無料（広告あり・広告非表示の買い切り 2,500 円）。J-POP・アニソンを両手の親指で叩き、ドラムセットは全 15 種から着せかえ。",
+      mobile: {
+        status: "配信中（2026年12月 配信開始）",
+        os: [
+          "iOS",
+          "Android"
+        ],
+        monetization: "基本無料（広告あり）。広告を消す買い切りの課金 2,500 円",
+        preReg: {
+          open: false,
+          since: "事前登録なし（2026年12月に直接配信開始）",
+          reward: "なし"
+        },
+        developer: "株式会社GENIT",
+        publisher: "株式会社GENIT",
+        region: "日本（日本語）",
+        distribution: "App Store（iPhone・iPad／iOS 15.0 以上）／Google Play",
+        ipSource: "オリジナル IP（収録楽曲は JASRAC・NexTone の許諾を得て使用。キャラクター IP なし）",
+        series: "シリーズなし（GENIT の音楽ゲーム『メロディ』『あにまらいぶ』に続く新作）",
+        features: [
+          "画面下にスネア・タム・フロアタム・バスドラム・ハイハット・シンバルが並び、落ちてくるノーツに合わせて両手の親指で叩いて演奏する",
+          "J-POP やアニソン、ボカロ曲など人気曲をドラムで演奏可能。ハイハットのオープン・クローズやリムショットの音もノーツに応じて鳴り分ける",
+          "演奏で集めたコインでドラムセットを全 15 種から着せかえ。ノーツや背景のスキン 4 種、120 種以上のステッカーも入手できる",
+          "難易度は EASY・HARD・MASTER の 3 段階。ノーツの速さ・ミラー・打面ごとの音量・タイミング補正を設定できる",
+          "放課後の部室や下北沢・大阪のライブハウスなど会場ごとのステージミッションやログインスタンプ、コイン 1.5 倍のボーナス曲を用意"
+        ],
+        synopsis: "スマートフォンの中でドラムセットを叩く音楽ゲーム。落ちてくるノーツに合わせて両手の親指で叩き、好きな曲をドラムで演奏する感覚を味わえる。",
+        cast: "公式発表なし（キャラクター・ストーリー要素のない音楽ゲーム）"
+      },
+      news: [
+        {
+          source: "PR TIMES（株式会社GENIT 2026-12-22：配信開始・価格・特長・会社概要）",
+          url: "https://prtimes.jp/main/html/rd/p/000000009.000053939.html"
+        },
+        {
+          source: "App Store ストアページ『ドラムヒッツ！』",
+          url: "https://apps.apple.com/jp/app/id6747164109"
+        },
+        {
+          source: "Google Play ストアページ『ドラムヒッツ！』",
+          url: "https://play.google.com/store/apps/details?id=jp.genit.drumgame"
+        },
+        {
+          source: "ドラムヒッツ！ 公式サイト",
+          url: "https://drumhits.genit.jp/"
+        }
+      ],
+      videos: [
+        {
+          label: "ドラムヒッツ！ 公式 YouTube チャンネル",
+          platform: "YouTube",
+          url: "https://www.youtube.com/@drumhits_jp"
+        },
+        {
+          label: "App Store ストアページ（プレビュー映像・スクリーンショット）",
+          platform: "App Store",
+          url: "https://apps.apple.com/jp/app/id6747164109"
+        },
+        {
+          label: "Google Play ストアページ（プレビュー映像・スクリーンショット）",
+          platform: "Google Play",
+          url: "https://play.google.com/store/apps/details?id=jp.genit.drumgame"
+        }
+      ],
+      hype: {
+        score: 20,
+        signals: [
+          "開発元 GENIT は音楽ゲーム専門の小規模メーカーで累計 835 万ダウンロード（2025 年時点）の実績。事前登録なしの直接配信で、事前登録者数などの数値シグナルはない",
+          "PR TIMES と公式サイト・ストアページが一次情報。国内大手ゲームメディアの独立記事は確認されていない",
+          "JASRAC・NexTone 許諾の既存 J-POP・アニソンを収録するが、独自 IP・キャラクター要素はなく話題性は限定的",
+          "基本無料＋広告、2,500 円の広告非表示課金という個人向けアプリ型の収益設計"
+        ]
+      },
+      tags: [
+        "手游",
+        "音楽ゲーム",
+        "リズムゲーム",
+        "ドラム",
+        "配信中"
+      ]
+    },
+    {
+      id: "kousai-toshi",
+      company: "株式会社ビジュアルアーツ（Key）",
+      companyJp: "株式会社ビジュアルアーツ（ゲームブランド「Key」）",
+      bucket: "update",
+      platformClass: "pc",
+      announceDate: "2026-12-22（Steam 版リリース）",
+      capturedAt: "2026-12-23",
+      title: {
+        jp: "虹彩都市（こうさいとし）",
+        cn: "虹彩都市（官方简中未公布）",
+        en: "Kousai Toshi"
+      },
+      genre: "キネティックノベル（近未来サイバーサスペンス）",
+      platforms: [
+        "PC (Steam)"
+      ],
+      release: "2026-12-22（Steam 版リリース。PC パッケージ版・DL 版は 2025-11-28 発売済み）",
+      releasePrecision: "日",
+      summary: "株式会社ビジュアルアーツ旗下品牌 Key 的视觉小说《虹彩都市》于 2026-12-21〜22 在 Steam 开始发售，通常价 1,980 日元（含税），2027-01-04 10:59 前举行 20% 发售促销，优惠价 1,584 日元。Steam 版支持日语、英语、简体中文三种界面（语音仅日语）。本作最早于 2025-11-28 发售 PC 版，以植入眼内镜片「Plant」后现实与 AR 重叠的近未来为舞台：ADONIS 公司网络犯罪对策第一课搜查官喰木紫苑因神秘硬件「チートPlant」事件被左迁至边境 OCTA 支部，在幼時生活的小镇与已成为 AR 立绘的青梅竹马一華百花重逢。剧本松山刚、插画 KEI、音乐制作人折户伸治，OP 为 nonoc 演唱的「GAZE」。",
+      highlight: "【12-22 Steam 版リリース】ビジュアルアーツが Key のキネティックノベル『虹彩都市』を Steam で販売開始。　通常 1,980 円・2027-01-04 10:59 まで 20% オフの 1,584 円。日本語・英語・簡体字中国語の 3 言語表示に対応（音声は日本語のみ）。2025-11-28 発売の PC 版は窓外のため、窓内の Steam 版リリースを構造的展開として収録。",
+      console: {
+        status: "発売中（Steam 版 2026-12-22 リリース／PC 版 2025-11-28 発売）",
+        os: [
+          "Windows 11 / 10"
+        ],
+        monetization: "買い切り。Steam 版 1,980 円（税込）、2027-01-04 10:59 まで 20% オフの 1,584 円。パッケージ初回限定版 5,280 円、豪華限定版 10,780 円、DL デジタル特典版 2,280 円",
+        developer: "株式会社ビジュアルアーツ（Key）",
+        publisher: "株式会社ビジュアルアーツ（Key）",
+        region: "日本（音声は日本語のみ。Steam 版は日本語・英語・簡体字中国語の 3 言語表示に対応）",
+        distribution: "Steam（ダウンロード販売）",
+        stores: [
+          "Steam"
+        ],
+        features: [
+          "眼内レンズ「Plant」で現実と AR を重ねて見ることができるようになった近未来を舞台に、サイバー犯罪と幼馴染との交流を描くキネティックノベル",
+          "ADONIS 社サイバー犯罪対策第一課の捜査官・喰木紫苑は、あらゆるセキュリティを無効化する「チートPlant」を巡る事件に巻き込まれ、幼少期を過ごした辺境の OCTA 支部へ左遷される",
+          "シナリオは松山剛、イラストは KEI、音楽プロデューサーは折戸伸治、ディレクターは yucchi、プロデューサーは丘野塔也が担当",
+          "一華百花（CV：寺澤百花）、喰木紫苑（CV：伊東健人）、乙原瑠璃乃（CV：大和田仁美）、薄野尾花（CV：Marika）、クロサンドラ・サマーキャンドル（CV：湯浅かえで）、芍薬根々（CV：松本沙羅）らが出演",
+          "Steam 版は日本語・英語・簡体字中国語の 3 言語に対応（音声は日本語のみ）。OP 主題歌は nonoc の「GAZE」（作詞：川田まみ／作曲：中沢伴行）"
+        ],
+        synopsis: "眼内レンズ「Plant」により現実と AR が重なる近未来。ADONIS 社の捜査官・喰木紫苑は正体不明のハードウェア「チートPlant」の事件で辺境の OCTA 支部へ左遷され、幼少期を過ごした町で子供の頃に病死したはずの友達「百花」と再会する。",
+        ipSource: "オリジナル IP（Key の完全新作キネティックノベル）",
+        series: "Key のキネティックノベル作品（『LUNARiA -Virtualized Moonchild-』の松山剛・折戸伸治らが参加）",
+        cast: "一華百花：寺澤百花／喰木紫苑：伊東健人／乙原瑠璃乃：大和田仁美／薄野尾花：Marika／クロサンドラ・サマーキャンドル：湯浅かえで／芍薬根々：松本沙羅／青年：河西健吾／ダフォデイル：黒田崇矢"
+      },
+      news: [
+        {
+          source: "4Gamer.net（2026-12-22：Steam で販売開始・1,980 円・1 月 4 日まで 20% オフ）",
+          url: "https://www.4gamer.net/games/930/G093046/20261222048/"
+        },
+        {
+          source: "gamebiz（2026-12-22：Steam 版リリース・3 言語対応・ローンチセール・キャスト）",
+          url: "https://gamebiz.jp/news/437101"
+        },
+        {
+          source: "Key 公式サイト『虹彩都市』（作品情報・スタッフ・キャラクター）",
+          url: "https://key.visualarts.gr.jp/kinetic/augment_protocol/"
+        }
+      ],
+      videos: [
+        {
+          label: "Key 公式サイト『虹彩都市』（PV・キャラクター紹介）",
+          platform: "官方站",
+          url: "https://key.visualarts.gr.jp/kinetic/augment_protocol/"
+        },
+        {
+          label: "4Gamer.net 記事（スクリーンショット・画面紹介）",
+          platform: "媒体",
+          url: "https://www.4gamer.net/games/930/G093046/20261222048/"
+        }
+      ],
+      hype: {
+        score: 44,
+        signals: [
+          "2025-11-28 発売の Key キネティックノベル最新作で、『LUNARiA』の松山剛・折戸伸治、初音ミクのデザイナー KEI らが参加する注目作",
+          "Steam 版リリースで日本語に加え英語・簡体字中国語表示に対応し、海外のビジュアルノベルファンにも対象を拡大",
+          "2027-01-04 10:59 まで 20% オフの 1,584 円となるローンチセールを実施",
+          "既存 PC 版の発売から約 1 年後の Steam 展開で、Famitsu 期待榜など国内指標には登場しない"
+        ]
+      },
+      tags: [
+        "主机PC",
+        "ビジュアルノベル",
+        "Key",
+        "ビジュアルアーツ",
+        "Steam",
+        "配信中"
+      ],
+      caution: "Steam 版の配信開始日は gamebiz が 12-21、4Gamer が 12-22（本日）と記載しており 1 日ずれる。ローンチセールは 12-21 11:00〜2027-01-04 10:59 の 20% オフ 1,584 円。本体（PC パッケージ／DL 版）は 2025-11-28 発売済みで観測窓の外、窓内の Steam 版リリースを構造的展開として bucket=update で記録する。"
     }
   ],
   /* ---------------------------------------------------------
@@ -21312,7 +21551,7 @@ window.OBSERVATORY = {
           { name: "株式会社イザナギゲームズ", short: "IzanagiGames", status: "covered", gameIds: ["akiba-lost"], note: "『AKIBA LOST』（2026-09-17 発売、日本テレビ／AX-ON との共同製作）を建卡。実写 ADV を軸に据える独立系で、日本テレビと組んでドラマ先行→ゲームという順序を取った点が特徴" },
           { name: "株式会社インティ・クリエイツ", short: "Inti Creates", status: "covered", gameIds: ["azure-striker-gunvolt-triangle-ns2"], note: "『蒼き雷霆 ガンヴォルト トライアングル エディション』（2025-07-24 発売）の Nintendo Switch 2 Edition を 2026-10-22 に発売。新規シナリオ「蒼き雷霆 ガンヴォルト GX」を同梱し、PS5／Steam 版には同日 1,500 円の DLC として配信する" },
           { name: "ポリゴンマジック株式会社", short: "Polygon Magic", status: "watch" },
-          { name: "株式会社ビジュアルアーツ", short: "VisualArts", status: "covered", gameIds: ["summer-pockets-sunnyside-stories", "itsuwari-no-alice-retold-tale", "tekkai-josai-no-haika"], note: "京都・大阪を拠点とする老舗ビジュアルノベルメーカーで、ブランド「Key」を擁する。9/26 に Key の新作『Summer Pockets Sunnyside Stories』（2026-12-18、Windows 11 向け日本語版）の発売日と 3 形態の価格・特典を公式サイトで発表。11-27 には社内チーム team Aeca 名義の『偽りのアリス -Retold Tale-』（旧スマホゲームのノベルゲーム化）を Steam で発売した" }
+          { name: "株式会社ビジュアルアーツ", short: "VisualArts", status: "covered", gameIds: ["summer-pockets-sunnyside-stories", "itsuwari-no-alice-retold-tale", "tekkai-josai-no-haika", "kousai-toshi"], note: "京都・大阪を拠点とする老舗ビジュアルノベルメーカーで、ブランド「Key」を擁する。9/26 に Key の新作『Summer Pockets Sunnyside Stories』（2026-12-18、Windows 11 向け日本語版）の発売日と 3 形態の価格・特典を公式サイトで発表。11-27 には社内チーム team Aeca 名義の『偽りのアリス -Retold Tale-』（旧スマホゲームのノベルゲーム化）を Steam で発売した" }
         ]
       }
     ],
@@ -21439,34 +21678,35 @@ window.OBSERVATORY = {
    * E. 更新履歴（直近 2 回の観測のみ）
    * ------------------------------------------------------- */
   digest: {
-    "headline": "12-22 朝の部：新規の日方スマホ発表なし。窓内の漏収から単語帳×ローグライク『ネオスタ』（12-25 配信予定）と、ビジュアルアーツ『鉄廻城砦の灰花』（12-18 発売）を補完収録（新規 2）。",
+    "headline": "12-23 朝の部：BOX『11Box』（12-26 iOS 発売）と GENIT『ドラムヒッツ！』の新規スマホ 2 件、Key『虹彩都市』Steam 版を収録。窓スライドで 6 件を update 補正し重複 1 件を統合。",
     "history": [
+      {
+        "at": "2026-12-23 09:00",
+        "scene": "定時巡検（12-23 朝の部・実実行 09:25）",
+        "items": [
+          "【結論】増分区間＝12-22 09:45（前場 meta.updatedAt）〜12-23 09:25。条目 343 → 345（新規 2＝スマホ系 2／主机PC 0、更新 1＝PC 1）。加えて窓スライド（左端 10-23）に伴い初出・本体リリースが 2026-10-22 の 6 条目を bucket=new→update に補正し、重複していた『義妹生活 Days with My Lo-Fi Sister』の 2 条目を 1 件に統合した。",
+          "【新規・スマホ】『11Box（イレブンボックス）』（BOX合同会社）＝12-21 にプレスリリースと App Store 予約受付を開始、gamebiz が 12-22 に報道。12-26 午前 0 時に国内 App Store で 980 円（税込・買い切り）で発売、Android 版は Google Play で事前登録受付中・配信日未定。3 部リーグ・1,000 席のスタジアムから世界の頂点を目指すサッカークラブ経営シミュレーションで、8 か国からホームタウンを選択、3D の試合中にリアルタイム采配、スタジアムは最大 60,000 席まで拡張できる。開発元は『JockeyBox』『BOX THIS LAP: Racing Manager』のゲームメーカー。",
+          "【新規・スマホ】『ドラムヒッツ！』（株式会社GENIT／兵庫県神戸市）＝12-22 に App Store／Google Play で配信開始。画面のドラムセットを両手の親指で叩く音楽ゲームで、J-POP・アニソン・ボカロ曲を収録（JASRAC・NexTone 許諾）。基本無料（広告あり）、広告非表示の買い切り 2,500 円。ドラムセット 15 種・ステッカー 120 種以上・難易度 3 段階（EASY／HARD／MASTER）。GENIT は音楽ゲーム専業で累計 835 万ダウンロード。",
+          "【更新・PC】『虹彩都市』（株式会社ビジュアルアーツ／Key）＝Steam 版を 12-21〜22 にリリース。通常 1,980 円、2027-01-04 10:59 まで 20% オフの 1,584 円。日本語・英語・簡体字中国語の 3 言語表示（音声は日本語のみ）に対応。シナリオ松山剛・イラスト KEI・音楽プロデューサー折戸伸治。本体（PC 版）は 2025-11-28 発売で窓外のため、窓内の Steam 版リリースを構造的展開として bucket=update で収録した。",
+          "【補正】窓の左端が 10-23 に移動したことに伴い、初出・本体リリースが 2026-10-22 の『Beyond the Dark: ナイトウォッチ』『ダンジョンに出会いを求めるのは間違っているだろうか フロンティア・ゼロ』『午前2時の交換手』『つみみじかん 狂オシイホド愛シテル』『Pixel Invisible - かくれんぼ対戦』『義妹生活 Days with My Lo-Fi Sister』を bucket=new→update に補正。『義妹生活』は 10-22 初出と 12-20 発売日決定の 2 条目が重複していたため、旧 id に統合して 1 件に整理した。",
+          "【見送り・口径】12-22 夕〜12-23 朝の新規スマホは上記 2 件。『リ・ストーリー: 思い出修理屋』iOS／Android 版（tinyBuild＝米国発行）と『God Save Birmingham』（Devolver Digital）は日方資本でないため対象外、『ひとりあそび』体験版（DRECOM CREATORS STUDIO／Plameta Keeper、2027 年発売予定の Steam タイトル）は PC・体験版段階のため見送り。『モンスター宿屋 Monsterest』『Risen Isles』『B.O.D.E.』などの Steam 新作は海外開発のため対象外。『Détente: 勢力均衡』『音鳴るほうへ』は開発・資本を一次確認できないため見送り。中資資本の案件は確認されなかった。",
+          "【漏収核查】4Gamer 12-22 全記事・gamebiz 12-22〜12-23 朝・AppBank 12-22〜12-23 朝・PR TIMES「スマホゲーム」新着・ファミ通を照合。IP 別に鬼滅の刃・呪術廻戦・ONE PIECE・ハイキュー!!・チェンソーマン・SAKAMOTO DAYS・甲鉄城のカバネリ・デジモンを確認（DIGIMON ALYSION は既存条目で 11-24 配信済み）。新規の日方主導スマホは上記 2 件の漏収なし。",
+          "【期待榜】週刊ファミ通の次回集計（12-26 付見込み）は未確認。mostWanted は 12-19 付を据え置き。",
+          "【会社地図】会社の増減 0（BOX合同会社・株式会社GENIT は 50 社リスト・extra とも未登録のため追加せず）、地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で不変。map.js は meta.asOf を 2026-12-23 に更新し、visual-arts の games を 3→4 に再計算。geo-check 111 件・要確認 0。",
+          "【次場】12-25『ネオスタ』正式配信、12-26『11Box』iOS 配信・ファミ通期待榜（12-26 付見込み）、2027-01-11『義妹生活 Days with My Lo-Fi Sister』発売。"
+        ]
+      },
       {
         "at": "2026-12-22 09:00",
         "scene": "定時巡検（12-22 朝の部・実実行 09:45）",
         "items": [
-          "【結論】増分区間＝12-21 19:20（前場 19:00 場の meta.updatedAt）〜12-22 09:45。条目 341 → 343（新規 2＝スマホ系 1／PC 1、既存条目への新規情報の更新 0）。12-21 夜〜12-22 朝に新規の日方主導スマホ発表はなく、ローリング窓内の漏収 2 件を補完収録した。また窓の左端が 10-22 に動いたことに伴い、本体が 2026-10-21 配信済みの既存条目 1 件（『式霊の書』）を bucket=new→update に補正した（新規情報の追加以外の整備）。",
-          "【新規・スマホ】『ネオスタ - 単語帳・暗記 × ローグライク』（株式会社ブリコラージュ）＝12-18 に Google Play でオープンβテストを開始、12-25 に iOS／Android で正式配信予定。カードを敵にドラッグして攻撃すると自作の単語本から出題され、正解で威力が上がり努力値を獲得。間隔反復（忘却曲線対応）で復習回を自動調整し、全 5 ステージのローグライク×デッキ構築バトルに 59 種のカードと 79 種のアビリティを収録する。基本無料（アプリ内課金・広告あり）、日本語インターフェース。初出・正式配信が窓内のため bucket=new。",
-          "【新規・漏収 PC】『鉄廻城砦の灰花』（株式会社ビジュアルアーツ／VISUAL ARTS Scripts 第 2 弾）＝12-18 発売。シナリオ道具小路・イラスト chibi、主題歌は亜咲花「シュンライ・ハナビラ」。2400 年代の廃墟「鉄廻城砦」で考古学者ユウマ＝クゼが遺物回収を依頼され、死を望む少女ハイカと出会う物語。パッケージ初回限定版 5,280 円、DL 通常版 1,200 円、電子画集付き DL 豪華版 1,500 円（DLsite／DMM GAMES／アニメイトゲームス）。12-04 から体験版を配信。12-18 の前場で拾えていなかった窓内の漏収として収録した。",
-          "【見送り・口径】12-21 夜〜12-22 朝は日方主導の新規スマホ発表なし。4Gamer の PC 新作（Ghosts of the Mountain Pass 体験版、Raft 拡張、Night Portable 等）は海外・小規模 PC のため対象外。WEBZEN（韓国）の『GATE OF GATES』プレイレポートと『ディフェンスゲームの暴君になった: LAST STAGE』コミケ 109 出展は韓国資本のため対象外。『鳴潮』Ver.4.0（12-22 更新）は在営作品の大型バージョン更新、『アルネの事件簿 Case.1』重製版は PC 既存作のリメイクのため条目化せず。中資資本の案件は確認されなかった。",
-          "【漏収核查】4Gamer 12-21 19:00〜12-22 10:00、gamebiz 12-21、AppBank 12-21、Gamer 12-21 夜、Game Watch を照合。ファミ通「12月発売スマホ新作ゲーム」（12-06）の掲載 5 作（ウィズジェネレーション／三國志 戦棋版／初音ミク ぐらふぃコレクション Re:Merge／白銀の城／混血のカレコレ ミラーラッシュ）は全件収録済みを確認。IP 別に鬼滅の刃・呪術廻戦・ONE PIECE・ハイキュー!!・チェンソーマン・甲鉄城のカバネリを確認したが、新規の日方主導スマホは見つからず。窓内の漏収 2 件を補完収録した。",
-          "【期待榜】週刊ファミ通の次回一次集計（12-26 付見込み）は未確認。mostWanted は 12-19 付を据え置き。",
-          "【会社地図】会社の増減 0、地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で不変。map.js は meta.asOf を 2026-12-22 に更新し、visual-arts の games を 2→3 に再計算（全社再計算で他の変動 0）。新規 2 作の会社は既存登録（ビジュアルアーツ）または未登録（ブリコラージュ）で extra 追加なし。geo-check 111 件・要確認 0。",
-          "【次場】12-22 夜『ゼルダの伝説』Direct（映画）の反応、12-25『ネオスタ』正式配信・『晩夏 / BANKA』配信、12-26 ファミ通期待榜、2027-01-11『義妹生活 Days with My Lo-Fi Sister』発売。"
-        ]
-      },
-      {
-        "at": "2026-12-21 19:00",
-        "scene": "定時巡検（12-21 夜の部・実実行 19:00）",
-        "items": [
-          "【結論】増分区間＝12-21 09:14（前場コミット 4d4577b）〜12-21 19:00（日本時間 10:14〜20:00）。条目 339 → 341（新規 2＝スマホ系 2／更新 0）。日方主導の新規スマホ発表を 2 件収録した。",
-          "【新規・スマホ】『甲鉄城のカバネリ 鋼の誓い』（CTW／G123）＝12-21 18:49 の 4Gamer 報道で発表。TV アニメ放送 10 周年の節目に、甲鉄城と仲間たちを守り抜くタワーディフェンスとして G123 でブラウザ配信する。生駒・無名・来栖・菖蒲ら 10 名以上が登場予定で、基本無料・アイテム課金、スマートフォン・タブレット・PC のブラウザからプレイできる。事前登録は公式 X・LINE・Discord と G123 公式から受付中で、配信日・特典は未発表。Amazon ギフトカードが当たる「甲鉄城乗車キャンペーン」を 2027-01-20 まで開催。bucket=new（初出が窓内 12-21）。",
-          "【新規・跨平台】『カードデッキ人狼ゲーム～私立バズロウ学園－１人で遊べる心理戦』（GIGABIT GAME LAB／横浜）＝12-21 に iOS／Android（基本無料・広告あり、買い切りで広告非表示）と PC（Steam／Epic Games Store、買い切り 800 円・無広告）で配信・発売開始。1 人用カード人狼 × デッキ構築の学園アドベンチャーで、操作は「送る」「切る」の 2 つだけ。会議は 5 人・2 役職から最大 15 人・7 役職に拡大し、14 人の配信者クラスメイトとの信頼はループを超えて引き継がれる。初出は 2026-11-25 の事前登録開始（窓内）のため bucket=new、platformClass=multi。",
-          "【見送り・口径】4Gamer（12-21 10:53）が報じた新作スマホ対戦ゲームは中資開発のため口径どおり対象外とし、社名・作品名は記載しない。『グランブルーファンタジー』のサービス再開（12-21 14:00 予定）は在営作品の運営継続のため対象外。『呪術廻戦 RUMBLE: SURVIVATON』のパンダ・東堂葵参戦と『封神演義 逆命承天』の新ボス・キャスト発表は 12-19・20 の JF2027 発表で既存条目に収録済みのため更新なし。『Vampire Party』（poncle）など海外スタジオの新作、Steam ウィンターセール・各種アップデート情報も対象外。",
-          "【漏収核查】4Gamer 12-21 の全 33 記事（19:40 まで）・AppBank 12-21 分・ファミ通新着・gamebiz を照合し、IP 別に鬼滅の刃・呪術廻戦・ONE PIECE・ハイキュー!!・チェンソーマン・甲鉄城のカバネリを確認。12-21 の新規の日方主導スマホは『甲鉄城のカバネリ 鋼の誓い』の 1 本で、配信開始を迎えた『私立バズロウ学園』を加えた 2 件を収録した。",
-          "【期待榜】週刊ファミ通の次回一次集計（12-26 付見込み）は未確認。mostWanted は 12-19 付を据え置き。",
-          "【会社地図】会社の増減 0、地図は 101 社（hq 80／branch 11／out 10、onMap 91・outsideTokyo 10・hqPlotted 101）で不変。map.js は変更なし（meta.asOf は既に 2026-12-21）。CTW の extra に新規 id を追加、新規の GIGABIT GAME LAB は 50 社・extra とも未登録のため追加せず。全社 games 再計算でドリフト 0、geo-check 111 件・要確認 0。",
-          "【次場】12-22『鳴潮』Ver.4.0 と『ゼルダの伝説』Direct 2026.12.22、12-25『晩夏 / BANKA』配信、2027-01-11『義妹生活 Days with My Lo-Fi Sister』発売。"
+          "【結論】増分区間＝12-21 19:20（前場 meta.updatedAt）〜12-22 09:45。条目 341 → 343（新規 2＝スマホ系 1／PC 1、既存条目への新規情報の更新 0）。12-21 夜〜12-22 朝に新規の日方主導スマホ発表はなく、ローリング窓内の漏収 2 件を補完収録した。また窓の左端が 10-22 に動いたことに伴い、本体が 2026-10-21 配信済みの既存条目 1 件（『式霊の書』）を bucket=new→update に補正した。",
+          "【新規・スマホ】『ネオスタ - 単語帳・暗記 × ローグライク』（株式会社ブリコラージュ）＝12-18 に Google Play でオープンβテストを開始、12-25 に iOS／Android 正式配信予定。59 種のカードと 79 種のアビリティを収録、基本無料（アプリ内課金・広告あり）。",
+          "【新規・漏収 PC】『鉄廻城砦の灰花』（株式会社ビジュアルアーツ／VISUAL ARTS Scripts 第 2 弾）＝12-18 発売。初回限定版 5,280 円・DL 通常版 1,200 円・DL 豪華版 1,500 円。",
+          "【見送り・口径】12-21 夜〜12-22 朝の新規の日方主導スマホはなし。海外・小規模 PC、韓国資本の作品、在営作品の大型アップデートは条目化せず。中資資本の案件は確認されなかった。",
+          "【漏収核查】4Gamer・gamebiz・AppBank・Gamer・Game Watch を照合。ファミ通「12月発売スマホ新作ゲーム」掲載 5 作は全件収録済みを確認。窓内の漏収 2 件を補完収録した。",
+          "【期待榜】mostWanted は 12-19 付を据え置き。",
+          "【会社地図】地図は 101 社で不変。visual-arts の games を 2→3 に再計算。geo-check 111 件・要確認 0。"
         ]
       }
     ]
