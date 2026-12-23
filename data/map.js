@@ -748,7 +748,7 @@ window.OBSERVATORY_MAP = {
       addr: "東京都港区芝2-7-17 住友芝公園ビル17F", pref: "東京都",
       lat: 35.652313, lng: 139.749939, hqLat: 35.652313, hqLng: 139.749939, precision: "block",
       officeKind: "hq", officeLabel: "本社",
-      logo: "assets/logo/ctw.ico", games: 6,
+      logo: "assets/logo/ctw.ico", games: 8,
       match: ["CTW"],
       top: {"t":"G123（ブラウザゲーム基盤）","b":"同社の主力プラットフォーム"},
       eq: [
